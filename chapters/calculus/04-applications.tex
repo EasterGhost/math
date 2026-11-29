@@ -26,20 +26,20 @@
 \label{fig:calculus-monotonicity}
 \end{figure}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-024}
 求\(f(x)=x^3-3x\)的单调区间。再判断\(g(x)=x^3+x\)的单调性，并与第二章不使用导数的判断比较。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-12}
 \mbox{}\par\nobreak
 
-（1）求\(x e^{-x}\)与\(\ln x/x\)的单调区间。
+\exerciseitem{calculus-exercise-11-01}求\(x e^{-x}\)与\(\ln x/x\)的单调区间。
 
-（2）证明\(f(x)=x-\sin x\)在\(\mathbb R\)上严格递增。导数在无穷多个点为零是否妨碍结论？可在任意两点之间选取导数为正的一小段进行比较。
+\exerciseitem{calculus-exercise-11-02}证明\(f(x)=x-\sin x\)在\(\mathbb R\)上严格递增。导数在无穷多个点为零是否妨碍结论？可在任意两点之间选取导数为正的一小段进行比较。
 
-（3）求实数\(a\)的范围，使\(x^3-3ax\)在\(\mathbb R\)上单调不减。
+\exerciseitem{calculus-exercise-11-03}求实数\(a\)的范围，使\(x^3-3ax\)在\(\mathbb R\)上单调不减。
 
-（4）（2024年新课标I卷第6题改编）设
+\exerciseitem{calculus-exercise-11-04}（2024年新课标I卷第6题改编）设
 \begin{equation*}
  f(x)=\begin{cases}-x^2-2ax-a,&x<0,\\ e^x+\ln(x+1),&x\ge0.\end{cases}
 \end{equation*}
@@ -69,27 +69,27 @@
 
 在开区间或无界区间上，还应研究端部行为。例如\(x+1/x\)在\(x=1\)处取得最小值\(2\)，在\((0,1)\)上递减、\((1,+\infty)\)上递增；两端均趋于正无穷，故没有最大值。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-025}
 求\(f(x)=x^3-3x\)在\([0,2]\)与\([0,3]\)上的最值。再求\(g(x)=\ln x-x\)在\((0,+\infty)\)上的极值和最值，比较两种范围下的研究步骤。
 \end{example}
 
-\begin{example}[2024年新课标II卷第16题]
+\begin{example}[2024年新课标II卷第16题]\label{q:calculus-example-026}
 已知\(f(x)=e^x-ax-a^3\)。
 （1）当\(a=1\)时，求曲线在\((1,f(1))\)处的切线方程；
 （2）若\(f\)有极小值，且极小值小于\(0\)，求\(a\)的取值范围。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-13}
 \mbox{}\par\nobreak
 
-（1）求\(f(x)=x^4-2x^2\)的极值及其在\([-2,1]\)上的最值。
+\exerciseitem{calculus-exercise-12-01}求\(f(x)=x^4-2x^2\)的极值及其在\([-2,1]\)上的最值。
 
-（2）求\(x e^{-x}\)在\([0,+\infty)\)上的最值，并判断哪些值可以取到。
+\exerciseitem{calculus-exercise-12-02}求\(x e^{-x}\)在\([0,+\infty)\)上的最值，并判断哪些值可以取到。
 
-（3）设\(f(x)=x^{1/3}\)。它在原点没有有限导数，是否在原点取得极值？结合\(|x|\)比较。
+\exerciseitem{calculus-exercise-12-03}设\(f(x)=x^{1/3}\)。它在原点没有有限导数，是否在原点取得极值？结合\(|x|\)比较。
 
 \begin{samepage}
-（4）（2024年新课标I卷第10题）设\(f(x)=(x-1)^2(x-4)\)，判断下列结论。
+\exerciseitem{calculus-exercise-12-04}（2024年新课标I卷第10题）设\(f(x)=(x-1)^2(x-4)\)，判断下列结论。
 
 （A）\(x=3\)是\(f\)的极小值点；（B）当\(0<x<1\)时，\(f(x)<f(x^2)\)；（C）当\(1<x<2\)时，\(-4<f(2x-1)<0\)；（D）当\(-1<x<0\)时，\(f(2-x)>f(x)\)。
 \par
@@ -115,30 +115,30 @@
 
 这里先找容易验证的充分条件，再选择取样点。更一般地，要使\(u(x)-v(x)>0\)，可以寻找便于处理的中间数\(c\)，使\(u(x)>c>v(x)\)。这个\(c\)和取样点都由所需的符号关系决定；无需先猜到一个特别巧的数。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-027}
 设\(a>0\)，证明\(e^x-ax^2\)在负半轴上有且只有一个零点，并构造一个含该零点的有限区间。可以先令\(x=-t\)，利用\(e^{-t}<1\)选择使函数值为负的\(t\)。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-028}
 讨论实数\(t\)取不同值时，方程\(x^3-3x=t\)的不同实根个数，并指出根数改变对应的函数图像位置。
 \end{example}
 
 两个图像的交点问题可以写为\(f-g=0\)。有时直接研究差更自然，有时除以一个处处为正的函数，能把参数从变化的表达式中分离出来。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-029}
 讨论方程\(\ln x=kx\)的正实根个数。比较研究\(\ln x-kx\)与研究\(\ln x/x\)的两种组织方式。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-14}
 \mbox{}\par\nobreak
 
-（1）讨论方程\(e^x=ax\)的实根个数。
+\exerciseitem{calculus-exercise-13-01}讨论方程\(e^x=ax\)的实根个数。
 
-（2）证明\(x^3+x=\cos x\)有且只有一个实根，并确定一个长度不超过\(1\)的有根区间。
+\exerciseitem{calculus-exercise-13-02}证明\(x^3+x=\cos x\)有且只有一个实根，并确定一个长度不超过\(1\)的有根区间。
 
-（3）设\(f\)在开区间\(I\)上可导且\(f'\)严格递增。证明\(f\)在\(I\)内至多有两个不同零点。
+\exerciseitem{calculus-exercise-13-03}设\(f\)在开区间\(I\)上可导且\(f'\)严格递增。证明\(f\)在\(I\)内至多有两个不同零点。
 
-（4）（2014年新课标II卷文科第21题）设\(f(x)=x^3-3x^2+ax+2\)，曲线在点\((0,2)\)处的切线与\(x\)轴交点的横坐标为\(-2\)。求\(a\)，并证明当\(k<1\)时，曲线与直线\(y=kx-2\)只有一个交点。
+\exerciseitem{calculus-exercise-13-04}（2014年新课标II卷文科第21题）设\(f(x)=x^3-3x^2+ax+2\)，曲线在点\((0,2)\)处的切线与\(x\)轴交点的横坐标为\(-2\)。求\(a\)，并证明当\(k<1\)时，曲线与直线\(y=kx-2\)只有一个交点。
 \end{exercise}
 
 \subsection{不等式的参数范围}
@@ -154,7 +154,7 @@
 \end{equation*}
 若改为存在\(x>0\)使\(\ln x>ax\)，则条件变为\(a<1/e\)。两个问题使用同一值域，但量词决定了比较方向。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-030}
 求实数\(a\)的范围，使\(x^2-2ax+2\ge0\)对所有\(x\in[0,2]\)成立。比较直接研究含参数函数的最值与把参数分离后研究一个固定函数的两种方法。
 \end{example}
 
@@ -183,14 +183,14 @@
 \end{equation*}
 前者允许选择\(G\)的最大值与全部\(F(x)\)比较，后者则连\(G\)的最小值也必须满足要求。导数负责求出这些最值，量词决定应当比较哪两个最值。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-15}
 \mbox{}\par\nobreak
 
-（1）求\(a\)的范围，使\(\ln x\le a(x-1)\)对所有\(x>0\)成立。
+\exerciseitem{calculus-exercise-14-01}求\(a\)的范围，使\(\ln x\le a(x-1)\)对所有\(x>0\)成立。
 
-（2）分别求\(a\)的范围，使\(e^x-ax\ge0\)对所有实数\(x\)成立，以及使存在实数\(x\)满足\(e^x-ax<0\)。
+\exerciseitem{calculus-exercise-14-02}分别求\(a\)的范围，使\(e^x-ax\ge0\)对所有实数\(x\)成立，以及使存在实数\(x\)满足\(e^x-ax<0\)。
 
-（3）求\(t\)的范围，使对每个\(x\in[1,e]\)，都存在\(y\in[0,1]\)满足\(\ln x-t\le y-y^2\)。
+\exerciseitem{calculus-exercise-14-03}求\(t\)的范围，使对每个\(x\in[1,e]\)，都存在\(y\in[0,1]\)满足\(\ln x-t\le y-y^2\)。
 \end{exercise}
 
 \subsection{含参数函数的讨论}
@@ -202,7 +202,7 @@
 若只研究\([0,1]\)，还需要比较驻点与端点的位置。参数\(a=1\)的意义来自\(\sqrt a=1\)，而不是因为某个代数表达式恰好可以按这个数分类。
 
 % 题号按本地试卷PDF核对；转录汇编的条目编号与试卷有一题偏移。
-\begin{example}[2023年新课标II卷第11题]
+\begin{example}[2023年新课标II卷第11题]\label{q:calculus-example-031}
 若函数\(f(x)=a\ln x+b/x+c/x^2\)（\(a\ne0\)）既有极大值也有极小值，则下列哪些结论正确？
 \begin{equation*}
  \text{A. }bc>0\qquad \text{B. }ab>0\qquad
@@ -214,14 +214,14 @@
 
 导数方程的实根还要放回原定义域。例如在\(x>0\)上，负根不会产生驻点；两个正根合并时，导数也未必变号。因此判别式、根的位置和两侧符号分别回答不同的问题，不能仅凭导数方程有两个实根就断定原函数有两个极值。
 
-\begin{exercise}\label{exs:calculus-parameter-gaokao}
+\begin{exercise}\label{exs:calculus-parameter-gaokao}\label{q:group-5-16}
 \mbox{}\par\nobreak
 
-（1）讨论\(f_a(x)=x^3-3ax\)在\([0,1]\)上的最值，并指出需要分类的参数位置。
+\exerciseitem{calculus-exercise-15-01}讨论\(f_a(x)=x^3-3ax\)在\([0,1]\)上的最值，并指出需要分类的参数位置。
 
-（2）设\(f_a(x)=\ln x-ax\)。讨论其单调性，并判断不同\(a\)下\(f_a(x)=0\)的根数。
+\exerciseitem{calculus-exercise-15-02}设\(f_a(x)=\ln x-ax\)。讨论其单调性，并判断不同\(a\)下\(f_a(x)=0\)的根数。
 
-（3）（2024年新课标I卷第18题）已知\(f(x)=\ln\frac{x}{2-x}+ax+b(x-1)^3\)。
+\exerciseitem{calculus-exercise-15-03}（2024年新课标I卷第18题）已知\(f(x)=\ln\frac{x}{2-x}+ax+b(x-1)^3\)。
 
 \exercisesubitem{1}若\(b=0\)且\(f'(x)\ge0\)，求\(a\)的最小值；
 
@@ -240,7 +240,7 @@
 \end{equation}
 原问题由此变为关于\(t\)的方程。\((u,v)\)未必是切点，不能直接用\(f'(u)\)代替切线斜率。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-032}
 求过点\((0,-1)\)且与\(y=x^2\)相切的所有直线。再求过\((0,b)\)且与\(y=\ln x\)相切的直线，并讨论其条数。
 \end{example}
 
@@ -250,14 +250,14 @@
 \end{equation*}
 两切点可以不同。若要求在公共点相切，还须\(s=t\)且\(f(s)=g(t)\)。几何约束可再联用第四章的曲线方程与向量方法。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-17}
 \mbox{}\par\nobreak
 
-（1）求\(y=e^x\)上平行于\(y=2x\)的切线。
+\exerciseitem{calculus-exercise-16-01}求\(y=e^x\)上平行于\(y=2x\)的切线。
 
-（2）求\(y=x^2\)与\(y=-(x-2)^2\)的公共切线。
+\exerciseitem{calculus-exercise-16-02}求\(y=x^2\)与\(y=-(x-2)^2\)的公共切线。
 
-（3）求实数\(a\)，使\(y=\ln x\)与\(y=ax^2\)有公共点，且在该公共点处切线相同。
+\exerciseitem{calculus-exercise-16-03}求实数\(a\)，使\(y=\ln x\)与\(y=ax^2\)有公共点，且在该公共点处切线相同。
 \end{exercise}
 
 \subsection{最优化问题}
@@ -266,23 +266,23 @@
 
 例如，用长为\(L\)的材料围成矩形，一边为\(x\)，另一边为\(L/2-x\)，面积为\(A(x)=x(L/2-x)\)，其中\(0<x<L/2\)。由\(A'(x)=L/2-2x\)，面积先增后减，在\(x=L/4\)处取得最大值。这个结论也可以用配方或均值不等式得到；导数把同一种研究推进到更一般的目标函数。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-033}
 在半径为\(R\)的圆内作内接矩形，求面积的最大值。若改为在半轴长为\(a,b\)的椭圆内作边平行于坐标轴的内接矩形，怎样结合伸缩变换与导数研究？
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-034}
 从边长为\(L\)的正方形纸板四角各剪去一个边长为\(x\)的小正方形，再折成无盖长方体盒。建立体积关于\(x\)的函数，求体积最大时的\(x\)。
 \end{example}
 
 约束使目标量同时受到几个相反方向的影响：盒子变高时，底面也在缩小。把它们写进同一个函数，才能比较总体变化。结果还应符合原量纲：所有长度放大为原来的\(k\)倍时，面积与体积分别放大为\(k^2\)、\(k^3\)倍。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-18}
 \mbox{}\par\nobreak
 
-（1）制作一个体积为\(V>0\)的无盖圆柱容器，侧面与底面的单位面积成本相同。求用料最少时的底面半径与高的关系。
+\exerciseitem{calculus-exercise-17-01}制作一个体积为\(V>0\)的无盖圆柱容器，侧面与底面的单位面积成本相同。求用料最少时的底面半径与高的关系。
 
-（2）在曲线\(y=1/x\)的第一象限部分上取点\(P\)，使\(P\)到原点的距离最小。求\(P\)，并解释为什么可以改为研究距离的平方。
+\exerciseitem{calculus-exercise-17-02}在曲线\(y=1/x\)的第一象限部分上取点\(P\)，使\(P\)到原点的距离最小。求\(P\)，并解释为什么可以改为研究距离的平方。
 
-（3）设\(a>0\)，点\(A=(0,a)\)、\(B=(1,0)\)。在\(x\)轴上取\(P=(t,0)\)，\(0\le t\le1\)，求\(|AP|+\tfrac12|PB|\)的最小值。驻点不在研究区间内时，应怎样完成判断？
+\exerciseitem{calculus-exercise-17-03}设\(a>0\)，点\(A=(0,a)\)、\(B=(1,0)\)。在\(x\)轴上取\(P=(t,0)\)，\(0\le t\le1\)，求\(|AP|+\tfrac12|PB|\)的最小值。驻点不在研究区间内时，应怎样完成判断？
 \end{exercise}
 \endgroup

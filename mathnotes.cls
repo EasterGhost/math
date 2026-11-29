@@ -34,9 +34,17 @@
 \newtheorem{exercise}{习题}[chapter]
 \AddToHook{env/exercise/begin}{\setlength{\parindent}{0pt}}
 
+% 引用小题时带上题组号；题面只印组内序号。
+\newcounter{expart}[exercise]
+\renewcommand{\theexpart}{\theexercise（\arabic{expart}）}
+\providecommand{\theHexpart}{}
+\renewcommand{\theHexpart}{\theHexercise.\arabic{expart}}
+\newcommand{\stepquestionpart}[1]{%
+  \refstepcounter{expart}\label{q:#1}}
+\newcommand{\exerciseitem}[1]{（\stepquestionpart{#1}\arabic{expart}）}
 % 整组选做使用 exercise 的 [选做] 标题；整题与局部附问分别标记。
 \newcommand{\optionalexerciseitem}[1]{%
-  \mbox{（#1）\textsuperscript{*}}\nobreak\hspace{.25em}}
+  \mbox{（\stepquestionpart{#1}\arabic{expart}）\textsuperscript{*}}\nobreak\hspace{.25em}}
 \newcommand{\optionalexercisepart}[1]{\mbox{（*）#1}}
 \newcommand{\exercisesubitem}[1]{%
   \ensuremath{\mathrm{(\romannumeral#1)}}\nobreak\hspace{.25em}}

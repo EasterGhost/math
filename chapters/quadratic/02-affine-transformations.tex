@@ -43,7 +43,7 @@
 \end{equation}
 这时\((x,y)\)与\((x',y')\)表示两个点在同一坐标系中的坐标。求像图形的方程，需要由像点恢复原来的点，再代入原方程。
 
-\begin{example}\label{ex:quadratic-translation-distinction}
+\begin{example}\label{ex:quadratic-translation-distinction}\label{q:quadratic-example-005}
 圆\(\Gamma\)的方程为\((x-2)^2+(y+1)^2=4\)。分别求下列方程，并比较它们的几何意义：
 
 （1）以\((1,2)\)为新原点，坐标轴方向不变时，\(\Gamma\)在新坐标系中的方程；
@@ -105,7 +105,7 @@
 
 一般的仿射变换不保持长度和夹角。例如，将横坐标伸长为原来的\(2\)倍，纵坐标不变，横、纵两方向的单位线段会有不同的像长；原来方向为\((1,1)\)、\((1,-1)\)的两条垂直直线，其像的方向为\((2,1)\)、\((2,-1)\)，不再垂直。
 
-\begin{example}\label{ex:quadratic-affine-three-points}
+\begin{example}\label{ex:quadratic-affine-three-points}\label{q:quadratic-example-006}
 求将\(O(0,0)\)、\(A(1,0)\)、\(B(0,1)\)分别变为\(O'(1,-1)\)、\(A'(3,0)\)、\(B'(2,1)\)的仿射变换。若\(M\)是\(AB\)的中点，求\(M\)的像，并写出直线\(AB\)的像的方程。
 \end{example}
 
@@ -147,7 +147,7 @@
     K^{-1}=\left[\begin{matrix}S^{-1}&-S^{-1}t\\0&1\end{matrix}\right] .
 \end{equation*}
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-007}
 先沿向量\((1,-2)\)平移，再绕原点逆时针旋转\(90^\circ\)。用三阶矩阵表示这一复合变换及其逆变换，并与交换两步次序后的结果比较。
 \end{example}
 
@@ -189,42 +189,42 @@
 
 将一次表达式代入二次方程，所得方程至多为二次。其二次部分也不会全部消失：若代入后至多为一次，再作逆代换，仍至多为一次，不可能恢复原来的二次方程。因此所得方程仍是二元二次方程。由点与像点的一一对应，它的实解集恰好是原曲线的像。
 
-\begin{example}\label{ex:quadratic-parabola-shear}
+\begin{example}\label{ex:quadratic-parabola-shear}\label{q:quadratic-example-008}
 将曲线\(y=x^2\)依次作如下变换：先沿向量\((1,2)\)平移，再作错切\(x'=x+y\)、\(y'=y\)。求最后得到的曲线方程，并求原曲线上点\((1,1)\)的像。
 \end{example}
 
 \newpage
-\begin{exercise}
+\begin{exercise}\label{q:group-4-3}
 \mbox{}
 
-（1）以\((2,-1)\)为新原点，再将坐标轴逆时针旋转\(45^\circ\)。写出同一点的新旧坐标关系，并求点\((3,0)\)的新坐标。
+\exerciseitem{quadratic-exercise-03-01}以\((2,-1)\)为新原点，再将坐标轴逆时针旋转\(45^\circ\)。写出同一点的新旧坐标关系，并求点\((3,0)\)的新坐标。
 
-（2）设新旧坐标满足\(x=(u-v)/\sqrt2\)、\(y=(u+v)/\sqrt2\)。求\(xy=1\)在新坐标系中的方程，并说明新坐标轴在原坐标系中的位置。
+\exerciseitem{quadratic-exercise-03-02}设新旧坐标满足\(x=(u-v)/\sqrt2\)、\(y=(u+v)/\sqrt2\)。求\(xy=1\)在新坐标系中的方程，并说明新坐标轴在原坐标系中的位置。
 
-（3）判断下列坐标表达是否给出仿射变换；若是，写出逆变换：\\
+\exerciseitem{quadratic-exercise-03-03}判断下列坐标表达是否给出仿射变换；若是，写出逆变换：\\
 \exercisesubitem{1}\(x'=2x+y+1\)，\(y'=x+y-1\)；\\
 \exercisesubitem{2}\(x'=x+2y\)，\(y'=2x+4y+1\)；\\
 \exercisesubitem{3}\(x'=x+y^2\)，\(y'=y\)。
 
-（4）在错切变换\(x'=x+2y\)、\(y'=y\)下，求正方形\(O(0,0)\)、\(A(1,0)\)、\(B(1,1)\)、\(C(0,1)\)四个顶点的像。比较变换前后的边长、对角线中点与面积。
+\exerciseitem{quadratic-exercise-03-04}在错切变换\(x'=x+2y\)、\(y'=y\)下，求正方形\(O(0,0)\)、\(A(1,0)\)、\(B(1,1)\)、\(C(0,1)\)四个顶点的像。比较变换前后的边长、对角线中点与面积。
 
-（5）设\(G\)是\(\triangle ABC\)的重心。证明：任意仿射变换都将\(G\)变为\(\triangle A'B'C'\)的重心。
+\exerciseitem{quadratic-exercise-03-05}设\(G\)是\(\triangle ABC\)的重心。证明：任意仿射变换都将\(G\)变为\(\triangle A'B'C'\)的重心。
 
-（6）证明：给定两组三个不共线的点\(A,B,C\)与\(A',B',C'\)，存在唯一的仿射变换将前一组点依次变为后一组点。
+\exerciseitem{quadratic-exercise-03-06}证明：给定两组三个不共线的点\(A,B,C\)与\(A',B',C'\)，存在唯一的仿射变换将前一组点依次变为后一组点。
 
-（7）将圆\(x^2+y^2=4\)先沿横坐标方向伸长为原来的\(2\)倍，再沿向量\((-1,3)\)平移，求像曲线的方程。
+\exerciseitem{quadratic-exercise-03-07}将圆\(x^2+y^2=4\)先沿横坐标方向伸长为原来的\(2\)倍，再沿向量\((-1,3)\)平移，求像曲线的方程。
 
-（8）对曲线\(xy=1\)，分别求关于直线\(y=x\)镜像、绕原点逆时针旋转\(90^\circ\)后所得曲线的方程。
+\exerciseitem{quadratic-exercise-03-08}对曲线\(xy=1\)，分别求关于直线\(y=x\)镜像、绕原点逆时针旋转\(90^\circ\)后所得曲线的方程。
 
-（9）将曲线\(y=x^2\)作变换\(x'=2x+1\)、\(y'=3y-2\)。求像曲线的方程，并求原曲线上横坐标在\([0,1]\)内的部分的像。
+\exerciseitem{quadratic-exercise-03-09}将曲线\(y=x^2\)作变换\(x'=2x+1\)、\(y'=3y-2\)。求像曲线的方程，并求原曲线上横坐标在\([0,1]\)内的部分的像。
 
-（10）设\(x=u+v+1\)、\(y=u-v-2\)。将\((x-1)^2+(y+2)^2=8\)化为\(u,v\)的方程。新坐标的两个正方向是否垂直？每个坐标单位在原平面中的长度是多少？
+\exerciseitem{quadratic-exercise-03-10}设\(x=u+v+1\)、\(y=u-v-2\)。将\((x-1)^2+(y+2)^2=8\)化为\(u,v\)的方程。新坐标的两个正方向是否垂直？每个坐标单位在原平面中的长度是多少？
 
-（11）在错切变换\(x'=x+y\)、\(y'=y\)下，求单位圆的像方程，并验证像曲线关于原点成中心对称。原圆的一对垂直直径的像是否仍然垂直？
+\exerciseitem{quadratic-exercise-03-11}在错切变换\(x'=x+y\)、\(y'=y\)下，求单位圆的像方程，并验证像曲线关于原点成中心对称。原圆的一对垂直直径的像是否仍然垂直？
 
-\optionalexerciseitem{12}将错切变换\(x'=x+2y+1\)、\(y'=y-1\)写成高维线性表示，求其逆矩阵，并分别计算它对\((0,0,1)^T\)与\((0,1,0)^T\)的作用。
+\optionalexerciseitem{quadratic-exercise-03-12}将错切变换\(x'=x+2y+1\)、\(y'=y-1\)写成高维线性表示，求其逆矩阵，并分别计算它对\((0,0,1)^T\)与\((0,1,0)^T\)的作用。
 
-\optionalexerciseitem{13}设三阶可逆矩阵给出的线性变换将平面\(z=1\)映到自身。证明它的末行必为\((0,0,1)\)，并说明它在该平面上诱导一个仿射变换。
+\optionalexerciseitem{quadratic-exercise-03-13}设三阶可逆矩阵给出的线性变换将平面\(z=1\)映到自身。证明它的末行必为\((0,0,1)\)，并说明它在该平面上诱导一个仿射变换。
 \end{exercise}
 \newpage
 
@@ -255,27 +255,27 @@
 
 {\kaiti{}*\quad 在矩阵语言中，\(ad-bc=\det S\)，因此\(|\det S|\)是线性部分的面积倍率。若使用有向面积，其倍率就是\(\det S\)；行列式的正负还记录了平面定向是否改变。}
 
-\begin{example}\label{ex:quadratic-inscribed-square-area}
+\begin{example}\label{ex:quadratic-inscribed-square-area}\label{q:quadratic-example-009}
 单位圆内接正方形的顶点为\((1,0)\)、\((0,1)\)、\((-1,0)\)、\((0,-1)\)。将整个图形作变换\(x'=2x+y+1\)、\(y'=x+2y-1\)，求像曲线的方程及像四边形的面积，并比较变换前后四边形与曲线所围区域的面积比。
 \end{example}
 
 \newpage
-\begin{exercise}
+\begin{exercise}\label{q:group-4-4}
 \mbox{}
 
 \begin{samepage}
-（1）分别求下列变换的面积倍率：\\
+\exerciseitem{quadratic-exercise-04-01}分别求下列变换的面积倍率：\\
 \exercisesubitem{1}\(x'=3x+2\)、\(y'=-2y+1\)；\\
 \exercisesubitem{2}\(x'=x+2y\)、\(y'=2x+y\)；\\
 \exercisesubitem{3}\(x'=x\cos\theta-y\sin\theta\)、\(y'=x\sin\theta+y\cos\theta\)。
 \par
 \end{samepage}
 
-（2）一个三角形的面积为\(5\)。先作\(x'=x+3y\)、\(y'=y\)，再将横坐标缩为原来的\(1/2\)，纵坐标伸长为原来的\(4\)倍。求最后所得三角形的面积。
+\exerciseitem{quadratic-exercise-04-02}一个三角形的面积为\(5\)。先作\(x'=x+3y\)、\(y'=y\)，再将横坐标缩为原来的\(1/2\)，纵坐标伸长为原来的\(4\)倍。求最后所得三角形的面积。
 
-（3）设\(A,B,C\)不共线，\(P\)为平面上一点。证明：仿射变换保持\(\triangle PAB\)与\(\triangle ABC\)的面积比。结合分比关系，说明三角形中线将面积平分这一性质为什么在变换后仍成立。
+\exerciseitem{quadratic-exercise-04-03}设\(A,B,C\)不共线，\(P\)为平面上一点。证明：仿射变换保持\(\triangle PAB\)与\(\triangle ABC\)的面积比。结合分比关系，说明三角形中线将面积平分这一性质为什么在变换后仍成立。
 
-（4）三条中线将一个三角形分成六个小三角形。先在方便的坐标下证明它们等面积，再用仿射变换将结论推广到任意三角形。
+\exerciseitem{quadratic-exercise-04-04}三条中线将一个三角形分成六个小三角形。先在方便的坐标下证明它们等面积，再用仿射变换将结论推广到任意三角形。
 \end{exercise}
 
 \subsection{二次方程的齐次化}
@@ -302,7 +302,7 @@
 \end{equation}
 所有项都变为二次项，这一操作称为{\heiti{}齐次化}。所得方程可以先给出交点的方向，再通过原直线确定交点。两个二次方程是在保留直线条件时等价的，单独的齐次方程通常表示另一个点集。
 
-\begin{example}\label{ex:quadratic-line-homogenization}
+\begin{example}\label{ex:quadratic-line-homogenization}\label{q:quadratic-example-010}
 求曲线\(x^2+2y^2=9\)与直线\(x+y=3\)的交点。用直线条件将二次方程齐次化，先求交点的坐标比，再求坐标。
 \end{example}
 
@@ -323,20 +323,20 @@
 \end{equation}
 所以辅助变量不仅补齐次数，还使原平面上的点\((x/z,y/z)\)与三元齐次表达联系起来。前面的直线齐次化，正是以\(z=lx+my\)代入式\eqref{eq:quadratic-homogeneous-polynomial}。这些表达将在后面的曲线系、切线与极线中继续使用。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-5}
 \mbox{}
 
-（1）用齐次化求圆\(x^2+y^2=10\)与直线\(x+3y=10\)的交点，并解释所得齐次方程为什么是一条重直线。
+\exerciseitem{quadratic-exercise-05-01}用齐次化求圆\(x^2+y^2=10\)与直线\(x+3y=10\)的交点，并解释所得齐次方程为什么是一条重直线。
 
-（2）求曲线\(xy=2\)与直线\(x+y=3\)的交点。分别用直接消元与齐次化计算，比较所得方程。
+\exerciseitem{quadratic-exercise-05-02}求曲线\(xy=2\)与直线\(x+y=3\)的交点。分别用直接消元与齐次化计算，比较所得方程。
 
-（3）写出\(x^2+2xy-3y^2+4x-2y+1=0\)对应的三元二次齐次方程，分别写出\(z=1\)、\(z=0\)时的方程，并求\(z=0\)时的解。
+\exerciseitem{quadratic-exercise-05-03}写出\(x^2+2xy-3y^2+4x-2y+1=0\)对应的三元二次齐次方程，分别写出\(z=1\)、\(z=0\)时的方程，并求\(z=0\)时的解。
 
-（4）设\(Q\)由\(\Phi\)按式\eqref{eq:quadratic-homogeneous-polynomial}得到。若\(Q(r,s,t)=0\)且\(t\ne0\)，证明\((r/t,s/t)\)在原曲线上。反过来，由原曲线上的一点，可以得到哪些满足\(Q=0\)的三元坐标？
+\exerciseitem{quadratic-exercise-05-04}设\(Q\)由\(\Phi\)按式\eqref{eq:quadratic-homogeneous-polynomial}得到。若\(Q(r,s,t)=0\)且\(t\ne0\)，证明\((r/t,s/t)\)在原曲线上。反过来，由原曲线上的一点，可以得到哪些满足\(Q=0\)的三元坐标？
 
-（5）求圆\(x^2+y^2-2x=0\)与直线\(x+y=2\)的交点。利用直线条件将一次项补成二次项，并将所得齐次方程因式分解。
+\exerciseitem{quadratic-exercise-05-05}求圆\(x^2+y^2-2x=0\)与直线\(x+y=2\)的交点。利用直线条件将一次项补成二次项，并将所得齐次方程因式分解。
 
-（6）用齐次化讨论直线\(x+y=t\)（\(t\ne0\)）与单位圆的实交点个数。
+\exerciseitem{quadratic-exercise-05-06}用齐次化讨论直线\(x+y=t\)（\(t\ne0\)）与单位圆的实交点个数。
 \end{exercise}
 
 \newpage
@@ -383,26 +383,26 @@
 将右端按块展开，恰好得到式\eqref{eq:quadratic-affine-matrix-coefficients}。完整二次式的合同变换将平移与线性部分统一起来，也把普通路线中的坐标代入与\ref{subsec:quadratic-homogeneous-linear-representation}节的高维线性表示联系起来。
 
 \begin{samepage}
-\begin{example}\label{ex:quadratic-matrix-substitution}
+\begin{example}\label{ex:quadratic-matrix-substitution}\label{q:quadratic-example-011}
 将圆\(x^2+y^2=1\)作坐标代换\(x=u+v+1\)、\(y=v\)。分别由直接代入、式\eqref{eq:quadratic-affine-matrix-coefficients}和完整齐次矩阵计算新方程，并比较三种计算。
 \end{example}
 \end{samepage}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-6}
 \mbox{}
 
-（1）设\(q(x,y)=x^2+2xy+3y^2\)。作代换\(x=u-v\)、\(y=v\)，分别用代入与矩阵乘法求新二次型，并写出新旧矩阵间的合同关系。
+\exerciseitem{quadratic-exercise-06-01}设\(q(x,y)=x^2+2xy+3y^2\)。作代换\(x=u-v\)、\(y=v\)，分别用代入与矩阵乘法求新二次型，并写出新旧矩阵间的合同关系。
 
-（2）设\(q(X)=X^THX\)正定，\(S\)可逆。证明二次型\(U^TS^THSU\)也正定，并说明可逆条件在证明中的作用。
+\exerciseitem{quadratic-exercise-06-02}设\(q(X)=X^THX\)正定，\(S\)可逆。证明二次型\(U^TS^THSU\)也正定，并说明可逆条件在证明中的作用。
 
-（3）对\(\Phi(x,y)=x^2+2y^2-4x+4y+1\)，求使新方程没有一次项的平移\(X=U+t\)。分别用配方与式\eqref{eq:quadratic-affine-matrix-coefficients}验证结果。
+\exerciseitem{quadratic-exercise-06-03}对\(\Phi(x,y)=x^2+2y^2-4x+4y+1\)，求使新方程没有一次项的平移\(X=U+t\)。分别用配方与式\eqref{eq:quadratic-affine-matrix-coefficients}验证结果。
 
-（4）写出\(xy-1=0\)的完整齐次矩阵，再用逆时针旋转\(45^\circ\)的坐标代换计算\(M'\)，与4.2.4节的结果比较。
+\exerciseitem{quadratic-exercise-06-04}写出\(xy-1=0\)的完整齐次矩阵，再用逆时针旋转\(45^\circ\)的坐标代换计算\(M'\)，与4.2.4节的结果比较。
 
-（5）若\(H\)对应的对称双线性型为\(b\)，\(H'=S^THS\)对应的为\(b'\)，证明\(b'(U,V)=b(SU,SV)\)。据此说明\(b'(U,V)=0\)与变换后的两个向量之间有什么关系。
+\exerciseitem{quadratic-exercise-06-05}若\(H\)对应的对称双线性型为\(b\)，\(H'=S^THS\)对应的为\(b'\)，证明\(b'(U,V)=b(SU,SV)\)。据此说明\(b'(U,V)=0\)与变换后的两个向量之间有什么关系。
 
-（6）设\(H_1,H_2,H_3\)为同阶实对称矩阵。证明：\(H_1\)与自身合同；若\(H_1\)与\(H_2\)合同，则\(H_2\)与\(H_1\)合同；若\(H_1\)与\(H_2\)、\(H_2\)与\(H_3\)分别合同，则\(H_1\)与\(H_3\)合同。
+\exerciseitem{quadratic-exercise-06-06}设\(H_1,H_2,H_3\)为同阶实对称矩阵。证明：\(H_1\)与自身合同；若\(H_1\)与\(H_2\)合同，则\(H_2\)与\(H_1\)合同；若\(H_1\)与\(H_2\)、\(H_2\)与\(H_3\)分别合同，则\(H_1\)与\(H_3\)合同。
 
-（7）设\(q(x,y)=x^2/4+y^2\)，变换\(T(x,y)=(-2y,x/2)\)的矩阵为\(S\)。求\(q\)的对称矩阵\(H\)，验证\(S^THS=H\)，并说明曲线\(q=1\)在\(T\)下保持不变。这个变换是否保持通常的长度与夹角？它是否保持由\(q\)确定的内积？
+\exerciseitem{quadratic-exercise-06-07}设\(q(x,y)=x^2/4+y^2\)，变换\(T(x,y)=(-2y,x/2)\)的矩阵为\(S\)。求\(q\)的对称矩阵\(H\)，验证\(S^THS=H\)，并说明曲线\(q=1\)在\(T\)下保持不变。这个变换是否保持通常的长度与夹角？它是否保持由\(q\)确定的内积？
 \end{exercise}
 \newpage

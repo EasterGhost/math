@@ -3,7 +3,7 @@
 \section{二次曲线的化简、分类与几何结构}
 
 % ITEM: quadratic-example-012
-\solutionitem{quadratic-example-012}{例4.12}
+\notesexample{quadratic-example-012}
 通过旋转与平移化简方程\(5x^2-6xy+5y^2-8x-8y=0\)，写出所用的新旧坐标关系，并画出曲线的示意图。
 \solutionanswer
 原式二次部分是 \((x+y)^2+4(y-x)^2\)，一次项也只含 \(x+y\)。因此直接配成
@@ -23,36 +23,36 @@
 
 
 % ITEM: quadratic-example-013
-\solutionitem{quadratic-example-013}{例4.13}
+\notesexample{quadratic-example-013}
 分别求\(x^2+2xy+2y^2-2x=0\)与\(x^2-2xy+y^2-x-y=0\)的中心；若不存在，说明原因。选择适当坐标，将两个方程分别化简。
 \solutionanswer
 第一式配方得 \((x+y-1)^2+(y+1)^2=2\)。取 \(u=x+y-1,\ v=y+1\)，即为圆形方程 \(u^2+v^2=2\)。中心 \(u=v=0\) 对应原坐标 \((2,-1)\)。第二式本来就是 \((x-y)^2=x+y\)。取 \(u=x-y,\ v=x+y\)，即为抛物线 \(v=u^2\)，没有对称中心。两处坐标变换均可逆，因而保持中心对称关系。
 
 
 % ITEM: quadratic-example-014
-\solutionitem{quadratic-example-014}{例4.14 *}
-对例4.12中的方程，求二次部分的特征值与单位特征向量，利用矩阵计算中心及化简后的完整方程，并与旋转、配方的结果比较。
+\notesexample[ *]{quadratic-example-014}
+对例\ref*{notes-q:quadratic-example-012}中的方程，求二次部分的特征值与单位特征向量，利用矩阵计算中心及化简后的完整方程，并与旋转、配方的结果比较。
 \solutionanswer
 二次部分矩阵\(H=\left(\begin{smallmatrix}5&-3\\-3&5\end{smallmatrix}\right)\)的特征值为\(2,8\)，对应单位特征向量分别为\((1,1)/\sqrt2\)和\((-1,1)/\sqrt2\)。记\(L=(-8,-8)^T\)，由\(2HC+L=0\)得中心\(C=-H^{-1}L/2=(2,2)^T\)。平移\(X=C+\xi\)后，常数为\(C^THC+L^TC=-16\)。
 取以上单位特征向量为列组成正交矩阵\(S\)，再令\(\xi=S(U,V)^T\)，有\(S^THS=\operatorname{diag}(2,8)\)，所以完整方程为\(2U^2+8V^2=16\)。对应\(U=(x+y-4)/\sqrt2,V=(y-x)/\sqrt2\)，与旋转、配方所得坐标及方程完全相同。
 
 
 % ITEM: quadratic-example-015
-\solutionitem{quadratic-example-015}{例4.15}
+\notesexample{quadratic-example-015}
 讨论\(x^2+2txy+y^2=1\)随实参数\(t\)变化时的曲线类型，并在\(t=0,1,2\)时分别写出简化后的方程。
 \solutionanswer
 令\(u=(x+y)/\sqrt2,v=(y-x)/\sqrt2\)，得到\((1+t)u^2+(1-t)v^2=1\)。\(|t|<1\)为椭圆（\(t=0\)为圆），\(|t|=1\)为两平行直线，\(|t|>1\)为双曲线。\(t=0,1,2\)依次给出\(u^2+v^2=1,2u^2=1,3u^2-v^2=1\)。
 
 
 % ITEM: quadratic-example-016
-\solutionitem{quadratic-example-016}{例4.16}
+\notesexample{quadratic-example-016}
 分别构造判别式相同的三个二次方程，使它们表示椭圆、单点与空集；再构造两个二次方程，使它们分别表示抛物线与两条平行直线，且都有\(\Delta=0\)。
 \solutionanswer
 取\(x^2+2y^2=t\)，判别式都是\(\Delta=-8\)。令\(t=1,0,-1\)，依次得到椭圆、单点\((0,0)\)和空集。再取\(y^2=x\)与\(y^2=1\)，两者都有\(\Delta=0\)，前者是抛物线，后者是两条平行直线\(y=\pm1\)。
 
 
 % ITEM: quadratic-exercise-07-01
-\solutionitem{quadratic-exercise-07-01}{习题4.7（1）}
+\notesexercise{quadratic-exercise-07-01}
 将\(x^2+2xy+y^2-2x+2y=0\)化为不含交叉项和常数项的方程，写出坐标关系。
 \par
 \solutionanswer
@@ -60,7 +60,7 @@
 
 
 % ITEM: quadratic-exercise-07-02
-\solutionitem{quadratic-exercise-07-02}{习题4.7（2）}
+\notesexercise{quadratic-exercise-07-02}
 将\(3x^2+2xy+3y^2-8=0\)化简，并求曲线上点到原点距离的最大值与最小值。
 \par
 \solutionanswer
@@ -68,7 +68,7 @@
 
 
 % ITEM: quadratic-exercise-07-03
-\solutionitem{quadratic-exercise-07-03}{习题4.7（3）}
+\notesexercise{quadratic-exercise-07-03}
 对\(x^2+2xy+y^2-4x-4y+3=0\)，求式\textup{(4.48)}的全部解，并说明这些点与曲线的关系。
 \par
 
@@ -86,15 +86,15 @@
 
 
 % ITEM: quadratic-exercise-07-04
-\solutionitem{quadratic-exercise-07-04}{习题4.7（4）}
-对例4.12中的方程，分别采用先旋转后平移、先求中心再旋转的顺序化简，比较所得坐标关系与方程。
+\notesexercise{quadratic-exercise-07-04}
+对例\ref*{notes-q:quadratic-example-012}中的方程，分别采用先旋转后平移、先求中心再旋转的顺序化简，比较所得坐标关系与方程。
 \par
 \solutionanswer
 先旋转时取\(u=(x+y)/\sqrt2,v=(y-x)/\sqrt2\)，方程为\(2(u-2\sqrt2)^2+8v^2=16\)，再令\(U=u-2\sqrt2,V=v\)。先平移时取\(\xi=x-2,\eta=y-2\)，再令\(U=(\xi+\eta)/\sqrt2,V=(\eta-\xi)/\sqrt2\)。两条路线最终完全相同，均为\(U^2/8+V^2/2=1\)。
 
 
 % ITEM: quadratic-exercise-07-05
-\solutionitem{quadratic-exercise-07-05}{习题4.7（5）}
+\notesexercise{quadratic-exercise-07-05}
 分别判断\(x^2+y^2=0\)、\(x^2-y^2=0\)、\(x^2=4\)、\((x-y-1)^2=0\)、\(x^2+y^2=-1\)、\(x^2=-1\)的图形，并比较后两个方程。
 \par
 \solutionanswer
@@ -102,7 +102,7 @@
 
 
 % ITEM: quadratic-exercise-07-06
-\solutionitem{quadratic-exercise-07-06}{习题4.7（6）}
+\notesexercise{quadratic-exercise-07-06}
 讨论\(x^2+y^2-2x+4y+t=0\)随\(t\)变化时的曲线类型。
 \par
 \solutionanswer
@@ -112,7 +112,7 @@
 
 
 % ITEM: quadratic-exercise-07-07
-\solutionitem{quadratic-exercise-07-07}{习题4.7（7）}
+\notesexercise{quadratic-exercise-07-07}
 对\(x^2-2xy+y^2+dx+ey+f=0\)，按\(d+e\)是否为零分类；当\(d+e=0\)时，再讨论\(f\)的影响。
 \par
 \solutionanswer
@@ -120,7 +120,7 @@
 
 
 % ITEM: quadratic-exercise-07-08
-\solutionitem{quadratic-exercise-07-08}{习题4.7（8）}
+\notesexercise{quadratic-exercise-07-08}
 求经过\((0,0)\)、\((1,0)\)、\((0,1)\)、\((1,1)\)、\((2,3)\)的二次曲线方程，并判断类型。
 \par
 \solutionanswer
@@ -128,7 +128,7 @@
 
 
 % ITEM: quadratic-exercise-07-09
-\solutionitem{quadratic-exercise-07-09}{习题4.7（9）}
+\notesexercise{quadratic-exercise-07-09}
 若五个给定点中有三点共线，一定不能唯一确定二次曲线吗？考察其中恰有三点共线、另两点均不在该直线上的情形。
 \par
 \solutionanswer
@@ -136,7 +136,7 @@
 
 
 % ITEM: quadratic-exercise-07-10
-\solutionitem{quadratic-exercise-07-10}{习题4.7（10）}
+\notesexercise{quadratic-exercise-07-10}
 将\(x^2+4xy+5y^2=1\)通过可逆一次坐标代换化为单位圆方程。这个代换是否保持长度与夹角？再用旋转化简，与前一种方法比较。
 \par
 \solutionanswer
@@ -144,7 +144,7 @@
 
 
 % ITEM: quadratic-exercise-07-11
-\solutionitem{quadratic-exercise-07-11}{习题4.7（11）}
+\notesexercise{quadratic-exercise-07-11}
 证明非退化实二次曲线至多有一个对称中心，并说明两条平行直线组成的图形为什么可以有无穷多个中心。
 \par
 \solutionanswer
@@ -152,7 +152,7 @@
 
 
 % ITEM: quadratic-exercise-07-12
-\solutionitem{quadratic-exercise-07-12}{习题4.7（12）}
+\notesexercise{quadratic-exercise-07-12}
 求以\((1,-1)\)为中心，且经过\((3,-1)\)、\((1,0)\)、\((2,0)\)的二次曲线方程，并判断类型。
 \par
 \solutionanswer
@@ -160,7 +160,7 @@
 
 
 % ITEM: quadratic-exercise-07-13
-\solutionitem{quadratic-exercise-07-13}{习题4.7（13） *}
+\notesexercise[ *]{quadratic-exercise-07-13}
 求\(q(x,y)=2x^2+2xy+2y^2\)的特征方向与标准形，并用标准形证明\(q\)正定。
 \par
 \solutionanswer
@@ -172,7 +172,7 @@ q=3u^2+v^2.
 
 
 % ITEM: quadratic-exercise-07-14
-\solutionitem{quadratic-exercise-07-14}{习题4.7（14） *}
+\notesexercise[ *]{quadratic-exercise-07-14}
 设实二阶对称矩阵\(H\)的两个特征值分别为\(\lambda_1,\lambda_2\)。证明\(\lambda_1+\lambda_2=A+C\)、\(\lambda_1\lambda_2=AC-B^2/4\)，并说明正定性与这两个特征值的关系。
 \par
 \solutionanswer
@@ -184,7 +184,7 @@ q=3u^2+v^2.
 
 
 % ITEM: quadratic-exercise-07-15
-\solutionitem{quadratic-exercise-07-15}{习题4.7（15） *}
+\notesexercise[ *]{quadratic-exercise-07-15}
 设\(H\)不可逆而\(2Ht+L=0\)有解。证明解集是一条直线，并在\(q(x,y)=(x+y)^2\)上举例说明。
 \par
 \solutionanswer
@@ -192,7 +192,7 @@ q=3u^2+v^2.
 
 
 % ITEM: quadratic-example-017
-\solutionitem{quadratic-example-017}{例4.17 *}
+\notesexample[ *]{quadratic-example-017}
 分别求\(x^2+4y^2=4\)、\(x^2-4y^2=4\)、\(y=x^2\)的\(H\)与\(M\)的秩。给出前两条曲线在复数范围内的一个可逆坐标代换，并说明为什么不能用同类代换将第三条曲线变成前两条曲线。
 \solutionanswer
 三式的\((\operatorname{rank}H,\operatorname{rank}M)\)依次为\((2,3),(2,3),(1,3)\)。完整齐次矩阵分别为
@@ -206,7 +206,7 @@ q=3u^2+v^2.
 
 
 % ITEM: quadratic-exercise-08-01
-\solutionitem{quadratic-exercise-08-01}{习题4.8（1） *}
+\notesexercise[ *]{quadratic-exercise-08-01}
 将\(2u^2+3v^2\)、\(2u^2-3v^2\)、\(2u^2\)分别通过实可逆线性代换化为系数只含\(1,-1,0\)的形式，记录各自的正负系数个数与秩。
 \par
 \solutionanswer
@@ -222,7 +222,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-02
-\solutionitem{quadratic-exercise-08-02}{习题4.8（2） *}
+\notesexercise[ *]{quadratic-exercise-08-02}
 比较\(x^2+y^2+1=0\)、\(x^2+y^2=0\)、\(x^2+1=0\)的\(H\)与\(M\)的秩，并在复数范围内判断能否分解为一次因子的乘积。
 \par
 \solutionanswer
@@ -230,7 +230,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-03
-\solutionitem{quadratic-exercise-08-03}{习题4.8（3） *}
+\notesexercise[ *]{quadratic-exercise-08-03}
 证明\(u^2+v^2\)与\(u^2-v^2\)在实数范围内不合同，在复数范围内却合同。
 \par
 \solutionanswer
@@ -238,7 +238,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-04
-\solutionitem{quadratic-exercise-08-04}{习题4.8（4） *}
+\notesexercise[ *]{quadratic-exercise-08-04}
 若一个二次方程整体乘以\(-1\)，其矩阵的正负系数个数如何变化？曲线是否变化？据此说明分类二次型与分类方程的实解集有什么区别。
 \par
 \solutionanswer
@@ -246,7 +246,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-05
-\solutionitem{quadratic-exercise-08-05}{习题4.8（5） *}
+\notesexercise[ *]{quadratic-exercise-08-05}
 比较\(x^2+y^2=1\)与\(x^2-y^2=1\)的\(H\)、\(M\)的秩。仅凭这两个秩能否判断它们仿射等价？再利用二次部分的符号结构作出判断。
 \par
 \solutionanswer
@@ -254,7 +254,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-06
-\solutionitem{quadratic-exercise-08-06}{习题4.8（6） *}
+\notesexercise[ *]{quadratic-exercise-08-06}
 代换\(x=u\)、\(y=iv\)将复曲线\(x^2+y^2=1\)化为\(u^2-v^2=1\)。原实圆上哪些点对应实双曲线上的点？据此解释复化后等价与实仿射等价的区别。
 \par
 \solutionanswer
@@ -262,7 +262,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-08-07
-\solutionitem{quadratic-exercise-08-07}{习题4.8（7） *}
+\notesexercise[ *]{quadratic-exercise-08-07}
 对方程\(x^2+y^2-2tx+1=0\)，讨论实参数\(t\)变化时完整齐次矩阵\(M\)的秩与实图形的类型，并说明代数退化发生在何时。
 \par
 \solutionanswer
@@ -270,14 +270,14 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-example-018
-\solutionitem{quadratic-example-018}{例4.18}
+\notesexample{quadratic-example-018}
 对椭圆\(x^2/4+y^2=1\)，求斜率为\(1\)的弦所对应的直径，并求与这条直径共轭的直径。比较两条直径的夹角与圆中相应的结论。
 \solutionanswer
 弦方向为 \((1,1)\)，弦中点所在直径为 \(x/4+y=0\)，方向可取 \((4,-1)\)。反过来，方向为 \((4,-1)\) 的弦对应的直径为 \(4x/4-y=0\)，即 \(y=x\)。两条直径分别是这两条直线在椭圆内的部分。它们所成锐角的余弦为 \((4-1)/\sqrt{2\cdot17}=3/\sqrt{34}\)；在圆中，共轭直径则互相垂直。
 
 
 % ITEM: quadratic-exercise-09-01
-\solutionitem{quadratic-exercise-09-01}{习题4.9（1）}
+\notesexercise{quadratic-exercise-09-01}
 求椭圆\(x^2/9+y^2/4=1\)的水平弦与竖直弦分别对应的直径。
 \par
 \solutionanswer
@@ -285,7 +285,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-02
-\solutionitem{quadratic-exercise-09-02}{习题4.9（2）}
+\notesexercise{quadratic-exercise-09-02}
 求抛物线\(y=x^2\)上斜率为\(2\)的弦中点的轨迹，明确轨迹与整条直径的区别。
 \par
 \solutionanswer
@@ -293,7 +293,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-03
-\solutionitem{quadratic-exercise-09-03}{习题4.9（3）}
+\notesexercise{quadratic-exercise-09-03}
 对椭圆\(x^2/a^2+y^2/b^2=1\)，推导两条斜率均存在的共轭直径之间的斜率关系。对双曲线\(x^2/a^2-y^2/b^2=1\)作同样的研究。
 \par
 \solutionanswer
@@ -301,7 +301,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-04
-\solutionitem{quadratic-exercise-09-04}{习题4.9（4）}
+\notesexercise{quadratic-exercise-09-04}
 将圆作变换\(x'=2x+y\)、\(y'=y\)。证明原圆的一对垂直直径变为像曲线的一对共轭直径，并说明一般的仿射变换为什么保持共轭直径关系。
 \par
 \solutionanswer
@@ -309,7 +309,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-05
-\solutionitem{quadratic-exercise-09-05}{习题4.9（5）}
+\notesexercise{quadratic-exercise-09-05}
 椭圆的任意两条互相垂直的直径是否一定共轭？分别讨论圆与非圆椭圆。
 \par
 \solutionanswer
@@ -317,7 +317,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-06
-\solutionitem{quadratic-exercise-09-06}{习题4.9（6）}
+\notesexercise{quadratic-exercise-09-06}
 求椭圆\(x^2/4+y^2=1\)上以\((1,1/2)\)为中点的弦所在直线，并求弦长。
 \par
 \solutionanswer
@@ -325,7 +325,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-09-07
-\solutionitem{quadratic-exercise-09-07}{习题4.9（7）}
+\notesexercise{quadratic-exercise-09-07}
 求双曲线\(xy=1\)上以\((2,1)\)为中点的弦所在直线及两个端点。若中点改为\((1,1)\)，这样的弦是否存在？说明理由。
 \par
 \solutionanswer
@@ -333,7 +333,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-example-019
-\solutionitem{quadratic-example-019}{例4.19 *}
+\notesexample[ *]{quadratic-example-019}
 设\(q(x,y)=2x^2+2xy+2y^2\)。求\(d=(1,0)\)的共轭方向，再求与自身的共轭方向垂直的所有方向，并联系\(q=1\)的对称轴解释结果。
 \solutionanswer
 当 \(d=(1,0)\) 时，共轭条件为 \(2e_1+e_2=0\)，故共轭方向可取 \((1,-2)\)。
@@ -346,7 +346,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-10-01
-\solutionitem{quadratic-exercise-10-01}{习题4.10（1） *}
+\notesexercise[ *]{quadratic-exercise-10-01}
 对\(q(x,y)=x^2-y^2\)，分别求\((1,0)\)、\((1,2)\)、\((1,1)\)在\(b\)下的共轭方向。最后一种情形与前两种有什么不同？
 \par
 \solutionanswer
@@ -354,7 +354,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-10-02
-\solutionitem{quadratic-exercise-10-02}{习题4.10（2） *}
+\notesexercise[ *]{quadratic-exercise-10-02}
 设\(H\)可逆、\(d\ne0\)，且\(q(d)\ne0\)。证明\(d\)与其共轭方向线性无关。若\(q(d)=0\)，共轭方向又是什么？
 \par
 \solutionanswer
@@ -362,7 +362,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-10-03
-\solutionitem{quadratic-exercise-10-03}{习题4.10（3） *}
+\notesexercise[ *]{quadratic-exercise-10-03}
 设\(S\)可逆，证明\(q'(u)=q(Su)\)的共轭方向经\(S\)映射后，成为\(q\)的共轭方向。结合弦中点说明这一结论的几何意义。
 \par
 \solutionanswer
@@ -370,7 +370,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-10-04
-\solutionitem{quadratic-exercise-10-04}{习题4.10（4） *}
+\notesexercise[ *]{quadratic-exercise-10-04}
 对\(x^2+2xy+2y^2-2x=0\)，写出\(H\)、\(L\)，利用双线性型求水平弦所对应的直径，并验证它经过曲线的中心。
 \par
 \solutionanswer
@@ -378,7 +378,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-10-05
-\solutionitem{quadratic-exercise-10-05}{习题4.10（5） *}
+\notesexercise[ *]{quadratic-exercise-10-05}
 设二元二次型\(q\)不定且非退化，\(d,e\)线性无关并满足\(b(d,e)=0\)。以\(d,e\)为基写出\(q\)的表达式，并证明\(q(d)q(e)<0\)。
 \par
 \solutionanswer
@@ -386,14 +386,14 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-example-020
-\solutionitem{quadratic-example-020}{例4.20}
+\notesexample{quadratic-example-020}
 求\(x^2-2xy-3y^2-2x+10y-7=0\)的中心与两条渐近线，并求两条渐近线的夹角。
 \solutionanswer
 中心条件给出\((2,1)\)。令\(u=x-2,v=y-1\)，方程成为\((u-3v)(u+v)=4\)，故渐近线为\(x-3y+1=0,x+y-3=0\)。两线夹角的余弦为\(1/\sqrt5\)，故夹角为\(\arccos(1/\sqrt5)\)。
 
 
 % ITEM: quadratic-exercise-11-01
-\solutionitem{quadratic-exercise-11-01}{习题4.11（1）}
+\notesexercise{quadratic-exercise-11-01}
 求\((x-1)^2/4-(y+2)^2/9=1\)的中心与渐近线。
 \par
 \solutionanswer
@@ -401,7 +401,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-02
-\solutionitem{quadratic-exercise-11-02}{习题4.11（2）}
+\notesexercise{quadratic-exercise-11-02}
 求\(xy-2x+y-3=0\)的渐近线，并以平移后的坐标说明曲线各部分相对渐近线的位置。
 \par
 \solutionanswer
@@ -409,7 +409,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-03
-\solutionitem{quadratic-exercise-11-03}{习题4.11（3）}
+\notesexercise{quadratic-exercise-11-03}
 （据2014年北京卷理科第11题）双曲线 \(C\) 经过 \((2,2)\)，与 \(y^2/4-x^2=1\) 的渐近线相同。求 \(C\) 及其渐近线的方程。若只给渐近线，能否确定 \(C\)？
 \par
 \solutionanswer
@@ -417,7 +417,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-04
-\solutionitem{quadratic-exercise-11-04}{习题4.11（4）}
+\notesexercise{quadratic-exercise-11-04}
 证明抛物线\(y=x^2\)没有直线渐近线。先考察竖直线，再对任意非竖直线使用点到直线的距离公式。
 \par
 \solutionanswer
@@ -425,7 +425,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-05
-\solutionitem{quadratic-exercise-11-05}{习题4.11（5）}
+\notesexercise{quadratic-exercise-11-05}
 设双曲线在中心坐标下的方程为\(q(X)=1\)。证明任一条渐近线与双曲线没有公共点，并说明平行于渐近线的直线为什么至多有一个交点。
 \par
 \solutionanswer
@@ -433,7 +433,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-06
-\solutionitem{quadratic-exercise-11-06}{习题4.11（6）}
+\notesexercise{quadratic-exercise-11-06}
 求\((x-y)(2x+y)=3\)的两条渐近线。设曲线上一点到两条渐近线的距离分别为\(d_1,d_2\)，证明\(d_1d_2\)为常数，并求其值。
 \par
 \solutionanswer
@@ -441,7 +441,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-07
-\solutionitem{quadratic-exercise-11-07}{习题4.11（7）}
+\notesexercise{quadratic-exercise-11-07}
 讨论\(xy+tx+y+1=0\)随实参数\(t\)变化时的曲线类型。非退化时，求中心与渐近线；退化时，写出两个一次因子，并联系此前的渐近线解释。
 \par
 \solutionanswer
@@ -449,7 +449,7 @@ U=\sqrt2\,u,\quad V=\sqrt3\,v
 
 
 % ITEM: quadratic-exercise-11-08
-\solutionitem{quadratic-exercise-11-08}{习题4.11（8）}
+\notesexercise{quadratic-exercise-11-08}
 证明双曲线\(x^2/a^2-y^2/b^2=1\)除\(y=\pm(b/a)x\)外没有其他直线渐近线。可从曲线上点到一般直线\(lx+my+n=0\)的距离出发。
 \par
 \solutionanswer

@@ -13,7 +13,16 @@
 }
 \setcounter{tocdepth}{1}
 
-% 每个题目的稳定标识用于书签；题号、题面和解答均在同一节源码中维护。
+% 正文的原生交叉引用决定显示号；解答册保留独立的 PDF 书签目标。
+\usepackage{xr}
+\externaldocument[notes-]{main}
+\newcommand{\notesanswer}[3]{%
+  \IfRefUndefinedExpandable{notes-q:#3}%
+    {\PackageError{solutions}{Missing lecture label q:#3}%
+       {Build main.tex first; then check the label in the lecture notes.}}{}%
+  \solutionitem{#3}{#1\getrefnumber{notes-q:#3}#2}}
+\newcommand{\notesexample}[2][]{\notesanswer{例}{#1}{#2}}
+\newcommand{\notesexercise}[2][]{\notesanswer{习题}{#1}{#2}}
 \newcommand{\solutionitem}[2]{%
   \par\addvspace{12pt}\Needspace{6\baselineskip}%
   \pdfbookmark[2]{#2}{sol-item-#1}%

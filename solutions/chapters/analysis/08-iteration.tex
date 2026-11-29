@@ -5,7 +5,7 @@
 \label{sol:sec:analysis:8}
 
 % ITEM: analysis-fixed-point-proof
-\solutionitem{analysis-fixed-point-proof}{定理1.16的证明（1.8.2）}
+\solutionitem{analysis-fixed-point-proof}{定理\getrefnumber{notes-thm:iter-fixed}的证明（\getrefnumber{notes-loc:analysis-fixed-point-proof}）}
 设\(a\)是\(f \left( x \right)\)的不动点，函数\(f\)在\(a\)的邻域\(\left( a - r , a + r \right)\)中连续且严格单调递增，且在\(\left( a - r , a \right)\)上有\(f \left( x \right) > x\)，而区间\(\left( a , a + r \right)\)上有\(f \left( x \right) < x\)，那么由迭代产生的数列\(x_{n + 1} = f \left( x_{n} \right)\)只要第一项在\(\left( a - r , a + r \right)\)内，且不等于\(a\)，则以后就不会越出这个区间，而且是以\(a\)为极限的严格单调数列。
 \solutionanswer
 若\(a-r<x_1<a\)，由严格递增性及\(f(a)=a\)，有\(x_1<f(x_1)<a\)。归纳可知\(x_n<x_{n+1}<a\)，故各项都留在\([x_1,a]\)内，并严格递增。设极限为\(L\)，则\(x_1\le L\le a\)。由连续性在递推式中取极限，得\(L=f(L)\)。如果\(L<a\)，题设又给出\(f(L)>L\)，矛盾，故\(L=a\)。
@@ -14,7 +14,7 @@
 
 
 % ITEM: analysis-iteration-exercises
-\solutionitem{analysis-iteration-exercises}{例1.24}
+\notesexample{analysis-iteration-exercises}
 完成以下计算或证明：
 
     （1）设\(a > 0 , x_{1} = \sqrt{a} , x_{n + 1} = \sqrt{a + x_{n}} , n \in \mathbb{N}^{*}\)，求\(\lim_{n \to \infty} x_{n}\).

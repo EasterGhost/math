@@ -68,7 +68,7 @@
 \end{equation}
 矩阵与坐标列的乘法规则，就是由线性变换自然导出的。求一个线性变换的矩阵，基本方法也是求各个基向量的像，将它们的坐标按列排列。矩阵表示依赖于基的选择，同一个变换在不同基下的矩阵一般不同。
 
-\begin{example}
+\begin{example}\label{q:vector-basis-images}
 设\(T\)是\(\mathbb{R}^{2}\)上的线性变换，已知\(T \left( 1 , 0 \right) = \left( 1 , 2 \right)\)，\(T \left( 0 , 1 \right) = \left( 3 , - 1 \right)\)，求\(T \left( 2 , 1 \right)\)与\(T\)在标准基下的矩阵。
 \end{example}
 
@@ -167,7 +167,7 @@
 
 矩阵乘法之所以要求左边矩阵的列数等于右边矩阵的行数，是因为前一个变换的像，必须能作为后一个变换的输入。注意，先做\(T\)再做\(S\)，对应的乘积是\(B A\)，次序与复合\(S \circ T\)一致。
 
-\begin{example}
+\begin{example}\label{q:vector-noncommuting-transforms}
 将横坐标伸长为原来的\(2\)倍，纵坐标不变，再绕原点逆时针旋转90°。如果交换这两个变换的次序，结果相同吗？
 \end{example}
 
@@ -266,52 +266,52 @@
 
 {\kaiti{}思考\quad 若\(A , B\)都可逆，证明\(\left( B A \right)^{- 1} = A^{- 1} B^{- 1}\)，并从连续做两个变换、再恢复原向量的过程说明次序为什么如此。}
 
-\begin{exercise}
-（1）判断下列映射是否为\(\mathbb{R}^{2}\)上的线性变换：\\
+\begin{exercise}\label{q:group-3-5}
+\exerciseitem{vector-linear-map-tests}判断下列映射是否为\(\mathbb{R}^{2}\)上的线性变换：\\
 \exercisesubitem{1}\(T \left( x , y \right) = \left( x + 1 , y \right)\)；\\
 \exercisesubitem{2}\(T \left( x , y \right) = \left( x^{2} , y \right)\)；\\
 \exercisesubitem{3}\(T \left( x , y \right) = \left( 2 x - y , x + 3 y \right)\)。
 
-（2）写出下列变换在标准基下的矩阵，并判断是否可逆：\\
+\exerciseitem{vector-geometric-matrices}写出下列变换在标准基下的矩阵，并判断是否可逆：\\
 \exercisesubitem{1}横坐标伸长为原来的\(3\)倍，纵坐标不变；\\
 \exercisesubitem{2}绕原点逆时针旋转90°；\\
 \exercisesubitem{3}正交投影到直线\(y = x\)上；\\
 \exercisesubitem{4}关于直线\(y = - x\)作镜像；\\
 \exercisesubitem{5}\(x^{\prime} = x + 2 y\)，\(y^{\prime} = y\)。
 
-（3）设\(e_{1} = \left( 1 , 0 \right)\)，\(e_{2} = \left( 0 , 1 \right)\)，线性变换\(T\)满足\(T \left( e_{1} \right) = \left( 2 , - 1 \right)\)，\(T \left( e_{2} \right) = \left( 1 , 1 \right)\)。求\(T \left( 3 , 2 \right)\)、\(T\)的矩阵与逆矩阵，并求满足\(T \left( x , y \right) = \left( 1 , 2 \right)\)的向量。
+\exerciseitem{vector-invertible-map-data}设\(e_{1} = \left( 1 , 0 \right)\)，\(e_{2} = \left( 0 , 1 \right)\)，线性变换\(T\)满足\(T \left( e_{1} \right) = \left( 2 , - 1 \right)\)，\(T \left( e_{2} \right) = \left( 1 , 1 \right)\)。求\(T \left( 3 , 2 \right)\)、\(T\)的矩阵与逆矩阵，并求满足\(T \left( x , y \right) = \left( 1 , 2 \right)\)的向量。
 
-（4）对线性映射\(T : \mathbb{R}^{3} \longrightarrow \mathbb{R}^{2}\)，\(T \left( x , y , z \right) = \left( x + z , y + z \right)\)，求矩阵、像与核，并写出方程\(T \left( x , y , z \right) = \left( 1 , 2 \right)\)的全部解。
+\exerciseitem{vector-rectangular-image-kernel}对线性映射\(T : \mathbb{R}^{3} \longrightarrow \mathbb{R}^{2}\)，\(T \left( x , y , z \right) = \left( x + z , y + z \right)\)，求矩阵、像与核，并写出方程\(T \left( x , y , z \right) = \left( 1 , 2 \right)\)的全部解。
 
 \begin{samepage}
-（5）先将平面绕原点逆时针旋转\(\theta\)角，再沿两个坐标方向分别伸缩\(a , b\)倍（\(a , b > 0\)），写出复合变换的矩阵。如果交换次序，什么条件下矩阵相同？
+\exerciseitem{vector-rotation-stretch-order}先将平面绕原点逆时针旋转\(\theta\)角，再沿两个坐标方向分别伸缩\(a , b\)倍（\(a , b > 0\)），写出复合变换的矩阵。如果交换次序，什么条件下矩阵相同？
 \par
 \end{samepage}
 
-（6）证明：投影矩阵满足\(P_{\theta}^{2} = P_{\theta}\)，镜像矩阵满足\(M_{\theta}^{2} = I_{2}\)。从几何上解释这两个等式，并求它们各自的像与核。
+\exerciseitem{vector-projection-reflection-identities}证明：投影矩阵满足\(P_{\theta}^{2} = P_{\theta}\)，镜像矩阵满足\(M_{\theta}^{2} = I_{2}\)。从几何上解释这两个等式，并求它们各自的像与核。
 
-（7）设\(f_{1} = \left( 1 , 1 \right)\)，\(f_{2} = \left( 1 , 2 \right)\)。求旋转90°的变换在这组基下的矩阵，与标准基下的矩阵比较。
+\exerciseitem{vector-rotation-new-basis}设\(f_{1} = \left( 1 , 1 \right)\)，\(f_{2} = \left( 1 , 2 \right)\)。求旋转90°的变换在这组基下的矩阵，与标准基下的矩阵比较。
 
-（8）设\(T\)是\(\mathbb{R}^{2}\)上的线性变换，已知\(T \left( 1 , 1 \right) = \left( 3 , 1 \right)\)，\(T \left( 1 , - 1 \right) = \left( 1 , 3 \right)\)。求\(T \left( 2 , 3 \right)\)与\(T\)在标准基下的矩阵，并判断是否可逆。
+\exerciseitem{vector-nonstandard-basis-data}设\(T\)是\(\mathbb{R}^{2}\)上的线性变换，已知\(T \left( 1 , 1 \right) = \left( 3 , 1 \right)\)，\(T \left( 1 , - 1 \right) = \left( 1 , 3 \right)\)。求\(T \left( 2 , 3 \right)\)与\(T\)在标准基下的矩阵，并判断是否可逆。
 
-（9）设\(T : \mathbb{R}^{4} \longrightarrow \mathbb{R}^{3}\)是线性映射，核的维数为\(2\)。求\(T\)的秩，判断它能否将\(\mathbb{R}^{4}\)映满\(\mathbb{R}^{3}\)。若\(T \left( X \right) = B\)有解，写出全部解的一般形式，并说明独立参数的个数。
+\exerciseitem{vector-rank-and-solutions}设\(T : \mathbb{R}^{4} \longrightarrow \mathbb{R}^{3}\)是线性映射，核的维数为\(2\)。求\(T\)的秩，判断它能否将\(\mathbb{R}^{4}\)映满\(\mathbb{R}^{3}\)。若\(T \left( X \right) = B\)有解，写出全部解的一般形式，并说明独立参数的个数。
 
-（10）对线性变换
+\exerciseitem{vector-parameter-map}对线性变换
 \begin{equation*}
     T \left( x , y , z \right) = \left( x + z , y + z , x + y + t z \right) ,
 \end{equation*}
 讨论\(t\)取何值时\(T\)可逆；不可逆时，求像与核的一组基。对不同的\(t\)，求方程\(T \left( x , y , z \right) = \left( 1 , 1 , 2 \right)\)的全部解。
 
-（11）将单位圆\(x^{2} + y^{2} = 1\)先沿\(x\)轴伸长为原来的\(2\)倍，再绕原点逆时针旋转45°。记像点为\(\left( x^{\prime} , y^{\prime} \right)\)，求变换的矩阵与像曲线的方程，并求原点到像曲线上点的距离的最大值与最小值。
+\exerciseitem{vector-rotated-ellipse}将单位圆\(x^{2} + y^{2} = 1\)先沿\(x\)轴伸长为原来的\(2\)倍，再绕原点逆时针旋转45°。记像点为\(\left( x^{\prime} , y^{\prime} \right)\)，求变换的矩阵与像曲线的方程，并求原点到像曲线上点的距离的最大值与最小值。
 
-（12）设\(T\)是线性空间\(V\)上的线性变换，满足\(T^{2} = T\)。证明：对任意\(v \in V\)，\(T \left( v \right)\)属于像，而\(v - T \left( v \right)\)属于核；像与核的交集只含零向量。由此证明，每个向量都可以唯一地表示为像中的一个向量与核中的一个向量之和。
+\exerciseitem{vector-idempotent-decomposition}设\(T\)是线性空间\(V\)上的线性变换，满足\(T^{2} = T\)。证明：对任意\(v \in V\)，\(T \left( v \right)\)属于像，而\(v - T \left( v \right)\)属于核；像与核的交集只含零向量。由此证明，每个向量都可以唯一地表示为像中的一个向量与核中的一个向量之和。
 
-（13）设\(T \left( x , y \right) = \left( x + y , y \right)\)。分别求直线\(y = x\)的像与原像的方程，并求单位圆的像方程。判断像曲线是否关于坐标轴对称。
+\exerciseitem{vector-shear-images}设\(T \left( x , y \right) = \left( x + y , y \right)\)。分别求直线\(y = x\)的像与原像的方程，并求单位圆的像方程。判断像曲线是否关于坐标轴对称。
 
-（14）设\(S , T\)是有限维空间\(V\)上的线性变换。证明：若\(S \circ T\)可逆，则\(S\)与\(T\)都可逆。指出证明中使用有限维条件的步骤。
+\exerciseitem{vector-invertible-composition}设\(S , T\)是有限维空间\(V\)上的线性变换。证明：若\(S \circ T\)可逆，则\(S\)与\(T\)都可逆。指出证明中使用有限维条件的步骤。
 
-（15）在\(P_{2}\)上规定\(T \left( p \right) \left( x \right) = p \left( x + 1 \right)\)。求\(T\)在基\(1 , x , x^{2}\)下的矩阵与逆变换，并与平面上的平移比较。
+\exerciseitem{vector-polynomial-shift}在\(P_{2}\)上规定\(T \left( p \right) \left( x \right) = p \left( x + 1 \right)\)。求\(T\)在基\(1 , x , x^{2}\)下的矩阵与逆变换，并与平面上的平移比较。
 
-（16）在函数空间\(V = \operatorname{span}\left( \sin x , \cos x \right)\)上规定\(T_{\varphi} \left( f \right) \left( x \right) = f \left( x + \varphi \right)\)。证明它是线性变换，求其在基\(\sin x , \cos x\)下的矩阵、逆变换，并与平面旋转比较。
+\exerciseitem{vector-trigonometric-shift}在函数空间\(V = \operatorname{span}\left( \sin x , \cos x \right)\)上规定\(T_{\varphi} \left( f \right) \left( x \right) = f \left( x + \varphi \right)\)。证明它是线性变换，求其在基\(\sin x , \cos x\)下的矩阵、逆变换，并与平面旋转比较。
 \end{exercise}
 \newpage

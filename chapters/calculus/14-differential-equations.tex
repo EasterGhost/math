@@ -31,18 +31,18 @@
 
 还可以从图像理解式\eqref{eq:calculus-ode-normal-form}。若解的图像经过\((t,y)\)，该处切线斜率就必须是\(F(t,y)\)。因此即使暂时求不出表达式，也可以由\(F\)的符号判断解在哪里上升、在哪里下降。若常数\(c\)满足\(F(t,c)=0\)，则\(y(t)=c\)是一个常值解，也称为{\heiti{}平衡解}。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-086}
 验证\(y=t-1+Ce^{-t}\)满足\(y'=t-y\)，再求其中满足\(y(0)=2\)的解。根据方程判断解的图像在直线\(y=t\)的上、下方分别怎样变化。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-62}
 \mbox{}\par\nobreak
 
-（1）验证\(y=\tan(t+C)\)满足\(y'=1+y^2\)。求其中满足\(y(0)=0\)的解，并写出包含零点、使此解有定义的最大区间。
+\exerciseitem{calculus-exercise-61-01}验证\(y=\tan(t+C)\)满足\(y'=1+y^2\)。求其中满足\(y(0)=0\)的解，并写出包含零点、使此解有定义的最大区间。
 
-（2）某种群满足\(P'=kP\)、\(P(0)=P_0>0\)，经过\(3\)个时间单位数量翻倍。求\(k\)，并求数量达到\(3P_0\)所需的时间。
+\exerciseitem{calculus-exercise-61-02}某种群满足\(P'=kP\)、\(P(0)=P_0>0\)，经过\(3\)个时间单位数量翻倍。求\(k\)，并求数量达到\(3P_0\)所需的时间。
 
-（3）对方程\(y'=y(2-y)\)，求平衡解，并按\(y\)的取值判断解的增减。若只知道\(y(0)=1\)，能否由当前斜率直接断定\(y(1)=2\)？
+\exerciseitem{calculus-exercise-61-03}对方程\(y'=y(2-y)\)，求平衡解，并按\(y\)的取值判断解的增减。若只知道\(y(0)=1\)，能否由当前斜率直接断定\(y(1)=2\)？
 \end{exercise}
 
 \subsection{可分离变量的方程}
@@ -83,20 +83,20 @@
 \end{equation}
 这个函数始终位于\(0\)与\(K\)之间，代回可验证它满足原方程。对\(t\ge0\)，它单调增加并趋于\(K\)。与指数增长相比，变化规律中的容量限制决定了长期行为。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-087}
 环境温度恒为\(20\)，物体温度\(T\)满足\(T'=-k(T-20)\)、\(k>0\)。已知\(T(0)=80\)、\(T(10)=50\)，求温度函数及降到\(35\)所需的时间，并解释它为什么持续下降却不会在有限时间内达到环境温度。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-63}
 \mbox{}\par\nobreak
 
-（1）求初值问题\(y'=2t(1+y^2)\)、\(y(0)=0\)的解，并确定包含零点的最大解区间。
+\exerciseitem{calculus-exercise-62-01}求初值问题\(y'=2t(1+y^2)\)、\(y(0)=0\)的解，并确定包含零点的最大解区间。
 
-（2）求\(y'=y^2\)、\(y(0)=1\)的解及包含零点的最大解区间。再求平衡解，比较它们随时间的变化。
+\exerciseitem{calculus-exercise-62-02}求\(y'=y^2\)、\(y(0)=1\)的解及包含零点的最大解区间。再求平衡解，比较它们随时间的变化。
 
-（3）设\(y\)由式\eqref{eq:calculus-logistic-solution}给出。求\(y''\)，判断增长速度在哪个数量水平最大，并讨论图像的凸性。
+\exerciseitem{calculus-exercise-62-03}设\(y\)由式\eqref{eq:calculus-logistic-solution}给出。求\(y''\)，判断增长速度在哪个数量水平最大，并讨论图像的凸性。
 
-（4）对\(y'=ky(1-y/K)\)，设\(K/2<y_0<K\)。求达到\((y_0+K)/2\)所需的时间，再与从\(y_0\)增长到\(2y_0\)的要求比较，说明容量限制的作用。
+\exerciseitem{calculus-exercise-62-04}对\(y'=ky(1-y/K)\)，设\(K/2<y_0<K\)。求达到\((y_0+K)/2\)所需的时间，再与从\(y_0\)增长到\(2y_0\)的要求比较，说明容量限制的作用。
 \end{exercise}
 
 \subsection{一阶线性微分方程}
@@ -131,22 +131,22 @@
 
 将右端置零所得的方程称为{\heiti{}齐次方程}。若\(y_1,y_2\)满足原方程，则差\(z=y_1-y_2\)满足\(z'+pz=0\)，从而\(z=Ce^{-P}\)。因此其他解都由一个给定解加上齐次解得到；相同初值使差中的常数为零。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-088}
 容器内原有\(100\)升清水，每分钟流入\(2\)升浓度为\(3\)克/升的盐水，同时流出\(2\)升充分混合的溶液。设\(m(t)\)为\(t\)分钟后的盐量，建立初值问题，求\(m(t)\)，并判断盐量是否能在有限时间内达到\(300\)克。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-64}
 \mbox{}\par\nobreak
 
-（1）求\(y'+2y=e^t\)、\(y(0)=0\)的解。
+\exerciseitem{calculus-exercise-63-01}求\(y'+2y=e^t\)、\(y(0)=0\)的解。
 
-（2）求\(ty'+y=t^2\)、\(y(1)=0\)在\(t>0\)上的解，比较直接辨认乘积导数与使用积分因子的计算。
+\exerciseitem{calculus-exercise-63-02}求\(ty'+y=t^2\)、\(y(1)=0\)在\(t>0\)上的解，比较直接辨认乘积导数与使用积分因子的计算。
 
-（3）求\(y'-2ty=2t\)、\(y(0)=1\)的解，并研究它的最小值及图像的对称性。
+\exerciseitem{calculus-exercise-63-03}求\(y'-2ty=2t\)、\(y(0)=1\)的解，并研究它的最小值及图像的对称性。
 
-（4）设\(p,q\)在\([0,T]\)上连续，\(q\ge0\)，且\(y(0)=y_0\)。利用式\eqref{eq:calculus-linear-ode-solution}证明，\(y_0\ge0\)时，解在整个区间上非负；若\(y_0>0\)，则始终为正。
+\exerciseitem{calculus-exercise-63-04}设\(p,q\)在\([0,T]\)上连续，\(q\ge0\)，且\(y(0)=y_0\)。利用式\eqref{eq:calculus-linear-ode-solution}证明，\(y_0\ge0\)时，解在整个区间上非负；若\(y_0>0\)，则始终为正。
 
-（5）设\(f\)连续且满足\(f(x)=1+\int_0^x(2t-f(t))\,dt\)。求\(f\)、它在\([0,2]\)上的最小值及\(\int_0^2 f(x)\,dx\)。从原式说明\(f\)为什么可导。
+\exerciseitem{calculus-exercise-63-05}设\(f\)连续且满足\(f(x)=1+\int_0^x(2t-f(t))\,dt\)。求\(f\)、它在\([0,2]\)上的最小值及\(\int_0^2 f(x)\,dx\)。从原式说明\(f\)为什么可导。
 \end{exercise}
 
 \begingroup
@@ -205,7 +205,7 @@
 \end{equation*}
 由三角函数的合成可知它作周期运动；初始位置与速度共同决定振幅和相位。加入\(ay'\)、\(a>0\)后，若仍有共轭复根，则指数因子\(e^{-at/2}\)使振幅随时间衰减。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-089}
 分别求下列初值问题的解，比较特征根与图像变化的关系：
 \begin{equation*}
  \begin{aligned}
@@ -232,22 +232,22 @@
 \end{equation*}
 \(Be^t\)不能产生右端，但代入\(Bte^t\)后左端为\(-Be^t\)，从而可取\(y_p=-te^t\)。特解提供方程要求的变化，齐次解则保留调节初始状态的自由。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-090}
 求\(y''+y=\sin t\)、\(y(0)=y'(0)=0\)的解。先尝试\(y_p=A\cos t+B\sin t\)，再尝试\(y_p=Ct\cos t\)，比较两次代入的结果，并判断解在\(t\ge0\)时是否有界。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-65}
 \mbox{}\par\nobreak
 
-（1）分别求\(y''-4y=0\)、\(y''-4y'+4y=0\)、\(y''+4y=0\)的通解，说明它们的特征根怎样决定解的形式。
+\exerciseitem{calculus-exercise-64-01}分别求\(y''-4y=0\)、\(y''-4y'+4y=0\)、\(y''+4y=0\)的通解，说明它们的特征根怎样决定解的形式。
 
-（2）求\(y''+4y=0\)、\(y(0)=1\)、\(y'(0)=2\)的解、振幅及最小正周期。证明\((y')^2+4y^2\)为常数，并由它核对振幅。
+\exerciseitem{calculus-exercise-64-02}求\(y''+4y=0\)、\(y(0)=1\)、\(y'(0)=2\)的解、振幅及最小正周期。证明\((y')^2+4y^2\)为常数，并由它核对振幅。
 
-（3）求\(y''+3y'+2y=2\)、\(y(0)=y'(0)=0\)的解，研究它在\(t\ge0\)上的增减与极限。
+\exerciseitem{calculus-exercise-64-03}求\(y''+3y'+2y=2\)、\(y(0)=y'(0)=0\)的解，研究它在\(t\ge0\)上的增减与极限。
 
-（4）分别为\(y''-y=t\)与\(y''-y=e^t\)寻找特解，再写出通解。比较两题中选择试设表达式的依据。
+\exerciseitem{calculus-exercise-64-04}分别为\(y''-y=t\)与\(y''-y=e^t\)寻找特解，再写出通解。比较两题中选择试设表达式的依据。
 
-（5）求\(y''-2y'+y=e^t\)的通解。比较试设\(Be^t\)、\(Bte^t\)、\(Bt^2e^t\)时的结果，说明重根怎样影响特解的选择。
+\exerciseitem{calculus-exercise-64-05}求\(y''-2y'+y=e^t\)的通解。比较试设\(Be^t\)、\(Bte^t\)、\(Bt^2e^t\)时的结果，说明重根怎样影响特解的选择。
 \end{exercise}
 
 \subsection{Euler方法}
@@ -295,21 +295,21 @@
 \end{equation*}
 因此固定终点、不断缩短步长时，近似值趋于精确值。对一般方程，也需要同时控制每步产生的误差和已有误差在后续计算中的传播。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-091}
 \label{ex:calculus-euler-values}
 用Euler方法近似\(y'=t-y\)、\(y(0)=1\)在\(t=1\)处的解，分别取\(h=1/2\)与\(h=1/4\)。再求精确解，比较误差，并画出两条近似折线。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-66}
 \mbox{}\par\nobreak
 
-（1）对\(y'=y\)、\(y(0)=1\)，计算\(h=1,1/2,1/4\)时在\(t=1\)处的近似值。利用\(e^t\)的凸性解释折线为什么位于精确解下方。
+\exerciseitem{calculus-exercise-65-01}对\(y'=y\)、\(y(0)=1\)，计算\(h=1,1/2,1/4\)时在\(t=1\)处的近似值。利用\(e^t\)的凸性解释折线为什么位于精确解下方。
 
-（2）设\(y'=-ky\)、\(y(0)=1\)、\(k>0\)。写出Euler递推的通项，求使所有近似值非负且单调不增的步长范围。再比较\(h=1/(2k)\)与\(h=3/(2k)\)时的变化。
+\exerciseitem{calculus-exercise-65-02}设\(y'=-ky\)、\(y(0)=1\)、\(k>0\)。写出Euler递推的通项，求使所有近似值非负且单调不增的步长范围。再比较\(h=1/(2k)\)与\(h=3/(2k)\)时的变化。
 
-（3）对\(y'=1+t^2\)、\(y(0)=0\)，把\([0,1]\)等分为\(N\)段。写出终点近似值，说明它与左端点矩形求积的关系，并估计误差。
+\exerciseitem{calculus-exercise-65-03}对\(y'=1+t^2\)、\(y(0)=0\)，把\([0,1]\)等分为\(N\)段。写出终点近似值，说明它与左端点矩形求积的关系，并估计误差。
 
-（4）对\(y''+y=0\)、\(y(0)=1\)、\(y'(0)=0\)使用上述递推。证明\(Y_n^2+V_n^2=(1+h^2)^n\)，并与精确解的\(y^2+(y')^2=1\)比较。
+\exerciseitem{calculus-exercise-65-04}对\(y''+y=0\)、\(y(0)=1\)、\(y'(0)=0\)使用上述递推。证明\(Y_n^2+V_n^2=(1+h^2)^n\)，并与精确解的\(y^2+(y')^2=1\)比较。
 \end{exercise}
 \endgroup
 
@@ -413,14 +413,14 @@
 \end{equation*}
 之后，\(L_2:C^2_{t_0,0}\to C[a,b]\)与\(G\)互为逆映射。若初值为一般的\(y_0,v_0\)，再加上具有这两个初值的齐次解即可。这也证明连续右端下二阶常系数初值问题的存在与唯一。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-67}
 \mbox{}\par\nobreak
 
-（1）初始时刻取\(0\)。对\(L_2=(D-\mathrm{Id})^2\)，写出零初值下的逆运算\(G\)。利用分部积分证明\((Gf)(t)=e^tI^2(e^{-t}f(t))\)，其中\((Ig)(t)=\int_0^t g(s)\,ds\)。再取\(f(t)=e^t\)，核对重根情形的特解。
+\exerciseitem{calculus-exercise-66-01}初始时刻取\(0\)。对\(L_2=(D-\mathrm{Id})^2\)，写出零初值下的逆运算\(G\)。利用分部积分证明\((Gf)(t)=e^tI^2(e^{-t}f(t))\)，其中\((Ig)(t)=\int_0^t g(s)\,ds\)。再取\(f(t)=e^t\)，核对重根情形的特解。
 
-（2）设\(p,q\)一阶连续可导。分别计算\((D-M_p)(D-M_q)u\)与\((D-M_q)(D-M_p)u\)，求它们的差，并判断这两个运算何时可以交换。
+\exerciseitem{calculus-exercise-66-02}设\(p,q\)一阶连续可导。分别计算\((D-M_p)(D-M_q)u\)与\((D-M_q)(D-M_p)u\)，求它们的差，并判断这两个运算何时可以交换。
 
-（3）设\(\omega,\nu>0\)。用\(G\)求\(y''+\omega^2y=\sin\nu t\)、\(y(0)=y'(0)=0\)的解，比较\(\nu\ne\omega\)与\(\nu=\omega\)时解的有界性，解释相同频率的持续输入怎样改变运动。
+\exerciseitem{calculus-exercise-66-03}设\(\omega,\nu>0\)。用\(G\)求\(y''+\omega^2y=\sin\nu t\)、\(y(0)=y'(0)=0\)的解，比较\(\nu\ne\omega\)与\(\nu=\omega\)时解的有界性，解释相同频率的持续输入怎样改变运动。
 \end{exercise}
 
 \subsection{逐次逼近*}
@@ -482,15 +482,15 @@
 \end{equation*}
 右端趋零，故\(u=v\)。这从积分关系证明了解的唯一性：初值相同，可能的差在反复累积估计下被压到零。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-68}
 \mbox{}\par\nobreak
 
-（1）对\(y'=2ty\)、\(y(0)=1\)，从\(u_0=1\)出发作逐次积分。证明\(u_n(t)=\sum_{j=0}^nt^{2j}/j!\)，并在\([0,T]\)上给出它逼近精确解的统一误差界。
+\exerciseitem{calculus-exercise-67-01}对\(y'=2ty\)、\(y(0)=1\)，从\(u_0=1\)出发作逐次积分。证明\(u_n(t)=\sum_{j=0}^nt^{2j}/j!\)，并在\([0,T]\)上给出它逼近精确解的统一误差界。
 
-（2）若连续函数\(F\)满足\(|F(t,u)-F(t,v)|\le L|u-v|\)，仿照正文的反复积分估计，证明\([0,T]\)上具有相同初值的两个解相同。指出每次积分怎样产生新的阶乘因子。
+\exerciseitem{calculus-exercise-67-02}若连续函数\(F\)满足\(|F(t,u)-F(t,v)|\le L|u-v|\)，仿照正文的反复积分估计，证明\([0,T]\)上具有相同初值的两个解相同。指出每次积分怎样产生新的阶乘因子。
 
 \begin{samepage}
-（3）对\(y'=2\sqrt{|y|}\)、\(y(0)=0\)，验证任意\(c\ge0\)都给出一个解：\(t\le c\)时取零，\(t>c\)时取\((t-c)^2\)。若从零函数开始逐次积分，会得到哪个解？比较本题的\(F\)与第（2）题的条件。
+\exerciseitem{calculus-exercise-67-03}对\(y'=2\sqrt{|y|}\)、\(y(0)=0\)，验证任意\(c\ge0\)都给出一个解：\(t\le c\)时取零，\(t>c\)时取\((t-c)^2\)。若从零函数开始逐次积分，会得到哪个解？比较本题的\(F\)与第（2）题的条件。
 \end{samepage}
 \end{exercise}
 \endgroup
@@ -513,11 +513,11 @@ Euler方法每一步产生的近似误差，会随递推继续传播。下面分
 \end{equation*}
 固定区间后，误差至多为步长的一个常数倍。局部的二次误差经过许多步累积，成为整体的一次误差；控制增长因子，才能从局部近似得到整个区间上的结论。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-092}
 对\(y'=-y\)、\(y(0)=1\)，用上述估计确定一个步长，使\([0,1]\)上所有网格点的误差都小于\(10^{-2}\)。再由\(Y_n=(1-h)^n\)直接比较，判断一般误差界是否给出了必要的步长要求。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:calculus-exercise-68-01}
 对例\ref{ex:calculus-euler-values}，用Euler误差估计选择步长，再与实际误差比较。
 \end{exercise}
 \endgroup

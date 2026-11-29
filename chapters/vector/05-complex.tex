@@ -69,7 +69,7 @@
 复平面的这种几何表示与复数代数结构的联系，将在下一小节进一步说明。
 
 \begin{samepage}
-\begin{example}
+\begin{example}\label{q:vector-complex-arithmetic}
 （1）计算\(\frac{3 + 4 i}{1 - 2 i}\)，并求它的模。
 \par\nopagebreak[4]
 
@@ -83,14 +83,14 @@
 
 {\kaiti{}思考\quad 分别用复数乘法与旋转变换解释\(i^{2} = - 1\)，并说明乘以\(- i\)对应怎样的变换。}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-3-6}
 \mbox{}\par\nobreak
 
-（1）计算\((1+i)^8\)与\((1-i)/(1+i)\)。
+\exerciseitem{vector-elementary-complex-calculations}计算\((1+i)^8\)与\((1-i)/(1+i)\)。
 
-（2）已知\(z+\overline z=4\)、\(z\overline z=13\)，求\(z\)。
+\exerciseitem{vector-sum-product-conjugate}已知\(z+\overline z=4\)、\(z\overline z=13\)，求\(z\)。
 
-（3）在复平面上画出满足\(|z-1|=|z+1|\)的点集。
+\exerciseitem{vector-perpendicular-bisector}在复平面上画出满足\(|z-1|=|z+1|\)的点集。
 \end{exercise}
 
 \newpage
@@ -139,7 +139,7 @@
 
 以\(1 , i\)作为坐标轴的正向单位向量，就得到前面的复平面表示；模\(\left| z \right| = \sqrt{\left\langle z , z \right\rangle}\)也正好成为这个平面上的长度。
 
-\begin{example}
+\begin{example}\label{q:vector-oblique-complex-basis}
 在实基\(e_1=1,e_2=1+i\)下，求\(i\)的坐标与乘以\(i\)的变换矩阵，验证行列式不变。计算\(\langle e_1,e_2\rangle\)，说明坐标为\((1,0)\)、\((0,1)\)为何不足以判定正交。
 \end{example}
 
@@ -156,19 +156,19 @@
 
 取\(u=i\)，还可以直接计算\(\langle z,iz\rangle=\operatorname{Re}(-i|z|^2)=0\)。因此对非零\(z\)，乘以\(i\)将它变为一个等长且垂直的向量；结合\(1\mapsto i\)，便确定这是逆时针旋转\(90^\circ\)。这个几何结论与前面的代数运算相互对应。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-3-7}
 \mbox{}\par\nobreak
 
-（1）由代数范数的表达式证明平行四边形恒等式
+\exerciseitem{vector-parallelogram-norm}由代数范数的表达式证明平行四边形恒等式
 \begin{equation*}
  N(z+w)+N(z-w)=2N(z)+2N(w).
 \end{equation*}
 
-（2）在基\(e_1=1,e_2=1+i\)下，设\(z=xe_1+ye_2\)、\(w=se_1+te_2\)。写出\(N(z)\)与\(\langle z,w\rangle\)关于\(x,y,s,t\)的表达式，比较它们与标准正交基下的公式。
+\exerciseitem{vector-oblique-norm-inner-product}在基\(e_1=1,e_2=1+i\)下，设\(z=xe_1+ye_2\)、\(w=se_1+te_2\)。写出\(N(z)\)与\(\langle z,w\rangle\)关于\(x,y,s,t\)的表达式，比较它们与标准正交基下的公式。
 
-（3）设\(u\ne0\)。证明乘以\(u\)的变换保持正交关系，并求其逆变换的矩阵。它在什么条件下保持所有向量的长度？
+\exerciseitem{vector-multiplication-isometry}设\(u\ne0\)。证明乘以\(u\)的变换保持正交关系，并求其逆变换的矩阵。它在什么条件下保持所有向量的长度？
 
-（4）将共轭映射\(C(z)=\overline z\)看成实线性变换，求它在基\(1,i\)下的矩阵与行列式。它保持内积吗？能否找到固定复数\(u\)，使\(C(z)=uz\)对所有\(z\)成立？
+\exerciseitem{vector-conjugation-map}将共轭映射\(C(z)=\overline z\)看成实线性变换，求它在基\(1,i\)下的矩阵与行列式。它保持内积吗？能否找到固定复数\(u\)，使\(C(z)=uz\)对所有\(z\)成立？
 \end{exercise}
 
 \newpage
@@ -217,7 +217,7 @@
     \frac{1}{r e^{i \theta}} = \frac{1}{r} e^{- i \theta} .
 \end{equation}
 
-\begin{example}
+\begin{example}\label{q:vector-complex-representations}
 将\(- 1 + i\)，\(\sqrt{3} - i\)，\(- 2 i\)分别写成三角形式与指数形式，并指出它们的主辐角。
 \end{example}
 
@@ -327,16 +327,16 @@
 \end{equation}
 这是一个没有实根的实系数二次因式。因此，实系数多项式可以分解为实一次因式与没有实根的实二次因式的乘积；在复数范围内，每个因式都可以分解到一次。
 
-\begin{example}
+\begin{example}\label{q:vector-polynomial-factorization}
 已知实系数多项式\(P(z)=z^4-4z^3+8z^2-8z+4\)有根\(1+i\)。求它的全部根及各根的重数，并分别在实数与复数范围内分解因式。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-3-8}
 \mbox{}\par\nobreak
 
-（1）不使用连续性，由非实根成共轭对出现，证明每个实系数奇数次多项式至少有一个实根。偶数次多项式的实根总重数有什么特点？
+\exerciseitem{vector-real-polynomial-parity}不使用连续性，由非实根成共轭对出现，证明每个实系数奇数次多项式至少有一个实根。偶数次多项式的实根总重数有什么特点？
 
-（2）设\(P,Q\)的次数都不超过\(n\)，且在\(n+1\)个不同的复数处取值相同。证明\(P=Q\)。
+\exerciseitem{vector-polynomial-identity}设\(P,Q\)的次数都不超过\(n\)，且在\(n+1\)个不同的复数处取值相同。证明\(P=Q\)。
 \end{exercise}
 
 \newpage
@@ -391,7 +391,7 @@
 \end{minipage}
 
 \begin{samepage}
-\begin{example}
+\begin{example}\label{q:vector-complex-powers-roots}
 （1）计算\(\left( 1 + i \right)^{10}\)。
 \par\nopagebreak[4]
 
@@ -446,40 +446,40 @@
 \end{equation}
 同样，\(\left| z - a \right| = \left| z - b \right|\)表示到两点距离相等，即线段\(A B\)的垂直平分线。这些表达式都直接来自所要描述的几何关系。
 
-\begin{example}
+\begin{example}\label{q:vector-equilateral-complex}
 点\(A , B , C\)分别对应\(a = 1 + i\)，\(b = 3 + i\)，\(c = 2 + \left( 1 + \sqrt{3} \right) i\)。用复数的模与辐角证明\(\triangle A B C\)是正三角形，并求其面积。
 \end{example}
-\begin{exercise}
-（1）计算\(\left( 2 - i \right) \left( 1 + 3 i \right)\)，\(\frac{3 + 4 i}{2 - i}\)，\(i^{2026}\)，\(\left( 1 - i \right)^{12}\)。
+\begin{exercise}\label{q:group-3-9}
+\exerciseitem{vector-complex-four-calculations}计算\(\left( 2 - i \right) \left( 1 + 3 i \right)\)，\(\frac{3 + 4 i}{2 - i}\)，\(i^{2026}\)，\(\left( 1 - i \right)^{12}\)。
 
-（2）设\(z\)满足\(\left( 1 + i \right) z + \left( 2 - i \right) \overline{z} = 5 + i\)，求\(z\)。
+\exerciseitem{vector-conjugate-equation}设\(z\)满足\(\left( 1 + i \right) z + \left( 2 - i \right) \overline{z} = 5 + i\)，求\(z\)。
 
-（3）将\(- 1 + \sqrt{3} i\)，\(1 - i\)，\(- 3 i\)分别写成三角形式与指数形式；将\(2 e^{3 \pi i / 4}\)，\(e^{- \pi i / 6}\)写成代数形式。
+\exerciseitem{vector-conversions}将\(- 1 + \sqrt{3} i\)，\(1 - i\)，\(- 3 i\)分别写成三角形式与指数形式；将\(2 e^{3 \pi i / 4}\)，\(e^{- \pi i / 6}\)写成代数形式。
 
-（4）证明\(\operatorname{Re} z = \frac{z + \overline{z}}{2}\)，\(\operatorname{Im} z = \frac{z - \overline{z}}{2 i}\)，并证明\(\left| \left| z_{1} \right| - \left| z_{2} \right| \right| \le \left| z_{1} - z_{2} \right|\)。
+\exerciseitem{vector-real-imag-reverse-triangle}证明\(\operatorname{Re} z = \frac{z + \overline{z}}{2}\)，\(\operatorname{Im} z = \frac{z - \overline{z}}{2 i}\)，并证明\(\left| \left| z_{1} \right| - \left| z_{2} \right| \right| \le \left| z_{1} - z_{2} \right|\)。
 
-（5）设\(z_{1} = 2 e^{5 \pi i / 6}\)，\(z_{2} = 3 e^{\pi i / 3}\)，求\(z_{1} z_{2}\)，\(z_{1} / z_{2}\)的模与主辐角。
+\exerciseitem{vector-product-quotient-arguments}设\(z_{1} = 2 e^{5 \pi i / 6}\)，\(z_{2} = 3 e^{\pi i / 3}\)，求\(z_{1} z_{2}\)，\(z_{1} / z_{2}\)的模与主辐角。
 
-（6）说明变换\(z \mapsto \left( \sqrt{3} + i \right) z\)的几何意义，求逆变换，并说明面积怎样变化。\optionalexercisepart{写出}它在基\(1 , i\)下的矩阵。
+\exerciseitem{vector-complex-similarity}说明变换\(z \mapsto \left( \sqrt{3} + i \right) z\)的几何意义，求逆变换，并说明面积怎样变化。\optionalexercisepart{写出}它在基\(1 , i\)下的矩阵。
 
-（7）以\(1 + i\)为中心，将点\(3 + i\)逆时针旋转\(\pi / 2\)角，求像点的复数。再写出关于过原点、与实轴成\(\pi / 6\)角的直线作镜像的复数表达式。\optionalexercisepart{写出}镜像变换的矩阵。
+\exerciseitem{vector-centered-rotation-reflection}以\(1 + i\)为中心，将点\(3 + i\)逆时针旋转\(\pi / 2\)角，求像点的复数。再写出关于过原点、与实轴成\(\pi / 6\)角的直线作镜像的复数表达式。\optionalexercisepart{写出}镜像变换的矩阵。
 
-（8）用棣莫弗公式推导\(\cos 3 \theta = 4 \cos^{3} \theta - 3 \cos \theta\)与\(\sin 3 \theta = 3 \sin \theta - 4 \sin^{3} \theta\)。
+\exerciseitem{vector-triple-angle}用棣莫弗公式推导\(\cos 3 \theta = 4 \cos^{3} \theta - 3 \cos \theta\)与\(\sin 3 \theta = 3 \sin \theta - 4 \sin^{3} \theta\)。
 
-（9）求\(z^{3} = 8 i\)与\(z^{4} = 16 i\)的全部根，画出它们在复平面上的位置。
+\exerciseitem{vector-complex-root-sets}求\(z^{3} = 8 i\)与\(z^{4} = 16 i\)的全部根，画出它们在复平面上的位置。
 
-（10）设\(\omega = e^{2 \pi i / 5}\)，证明\(1 + \omega + \omega^{2} + \omega^{3} + \omega^{4} = 0\)，并由此求\(\cos \frac{2 \pi}{5}\)的值。
+\exerciseitem{vector-fifth-roots-cosine}设\(\omega = e^{2 \pi i / 5}\)，证明\(1 + \omega + \omega^{2} + \omega^{3} + \omega^{4} = 0\)，并由此求\(\cos \frac{2 \pi}{5}\)的值。
 
-（11）说明下列集合表示什么图形，并写出相应的直角坐标方程：\\
+\exerciseitem{vector-complex-loci}说明下列集合表示什么图形，并写出相应的直角坐标方程：\\
 \exercisesubitem{1}\(\left| z - \left( 1 + i \right) \right| = 2\)；\\
 \exercisesubitem{2}\(\left| z - 1 \right| = \left| z + 1 \right|\)；\\
 \exercisesubitem{3}\(\operatorname{Re} \left( \left( 1 - i \right) z \right) = 1\)。
 
-（12）已知不同的两点\(A , B\)对应复数\(a , b\)。求以\(A B\)为边的两个正三角形的第三个顶点，并求它们的重心。
+\exerciseitem{vector-equilateral-vertices}已知不同的两点\(A , B\)对应复数\(a , b\)。求以\(A B\)为边的两个正三角形的第三个顶点，并求它们的重心。
 
-（13）点\(A , B , C\)分别对应\(1 + i\)，\(4 + i\)，\(2 + 3 i\)。用复数求\(\triangle A B C\)的面积与\(\angle B A C\)的余弦。
+\exerciseitem{vector-triangle-area-angle}点\(A , B , C\)分别对应\(1 + i\)，\(4 + i\)，\(2 + 3 i\)。用复数求\(\triangle A B C\)的面积与\(\angle B A C\)的余弦。
 
-（14）设\(\left| z - 1 \right| = 2\)，求\(\left| z \right|\)的最大值与最小值，并求取到极值时的\(z\)。
+\exerciseitem{vector-circle-distance-extrema}设\(\left| z - 1 \right| = 2\)，求\(\left| z \right|\)的最大值与最小值，并求取到极值时的\(z\)。
 
-\optionalexerciseitem{15}将\(\mathbb{C}\)看成二维实线性空间。证明任意线性变换都可以写成\(T \left( z \right) = \alpha z + \beta \overline{z}\)，其中\(\alpha , \beta \in \mathbb{C}\)。若它在基\(1 , i\)下的矩阵为\(\left[ \begin{smallmatrix}p & q \\ r & s\end{smallmatrix} \right]\)，求\(\alpha , \beta\)。
+\optionalexerciseitem{vector-real-linear-complex-form}将\(\mathbb{C}\)看成二维实线性空间。证明任意线性变换都可以写成\(T \left( z \right) = \alpha z + \beta \overline{z}\)，其中\(\alpha , \beta \in \mathbb{C}\)。若它在基\(1 , i\)下的矩阵为\(\left[ \begin{smallmatrix}p & q \\ r & s\end{smallmatrix} \right]\)，求\(\alpha , \beta\)。
 \end{exercise}

@@ -3,7 +3,7 @@
 \section{极线束的参数方法*}
 
 % ITEM: quadratic-example-110
-\solutionitem{quadratic-example-110}{例4.110 *}
+\notesexample[ *]{quadratic-example-110}
 对椭圆\(x^2/4+y^2=1\)，取\(P(\tau)=(1+\tau,1-\tau)\)。写出极线束的齐次参数表示，求公共点，找出参数无穷远所对应的极点与极线。再将点列改为\(P(\tau)=(\tau,2\tau)\)，比较两个极线束的公共点。
 \solutionanswer
 取\(P([s:t])=[s+t:s-t:s]\)，其极线为
@@ -15,28 +15,28 @@
 
 
 % ITEM: quadratic-exercise-60-01
-\solutionitem{quadratic-exercise-60-01}{习题4.60（1） *}
+\notesexercise[ *]{quadratic-exercise-60-01}
 取单位圆，令\(U=(2,0,1)^T,V=(0,2,1)^T\)。求\(P([s:t])\)与\(l([s:t])\)，找出点列及极线束中的无穷远元素。
 \solutionanswer
 \(P([s:t])=[2s:2t:s+t]\)，\(l([s:t])=(2s,2t,-s-t)^T\)。点列的无穷远点对应\([s:t]=[1:-1]\)，为\([1:-1:0]\)；其极线是\(X-Y=0\)。极线束公共点为\([1:1:2]\)，是有限点，因此线束不包含无穷远直线。另须区分“参数无穷远”：\([0:1]\)仅对应给定有限点\(V=[0:2:1]\)及直线\(2Y-Z=0\)，并不表示几何对象必在无穷远处。
 
 
 % ITEM: quadratic-exercise-60-02
-\solutionitem{quadratic-exercise-60-02}{习题4.60（2） *}
+\notesexercise[ *]{quadratic-exercise-60-02}
 对\(y^2=4x\)，从直线束\(y=mx+1\)出发，求对应极点的轨迹，并补入竖直线所对应的参数。
 \solutionanswer
 取\(Q=Y^2-4XZ\)，其矩阵为\(M=\left(\begin{smallmatrix}0&0&-2\\0&1&0\\-2&0&0\end{smallmatrix}\right)\)。直线\((-m,1,-1)^TX=0\)的极点为\([1:2:m]\)。因此有限普通极点满足\(y=2x\)，其中\(m\ne0\)时为\((1/m,2/m)\)；\(m=0\)补入无穷远点\([1:2:0]\)。直线束的竖直成员为\(X=0\)，对应参数\(m=\infty\)，极点为原点。完整射影轨迹是\(Y=2X\)。
 
 
 % ITEM: quadratic-exercise-60-03
-\solutionitem{quadratic-exercise-60-03}{习题4.60（3） *}
+\notesexercise[ *]{quadratic-exercise-60-03}
 证明更换点列的两个生成点，同时也更换极线束的两个生成直线；两侧的参数变换相同。结合4.11的交比说明，点列与对应极线束的交比相等。
 \solutionanswer
 原来两侧为\(P=Au\)、\(l=MAu\)。换生成点后\(A'=AR\)，若用新参数\(u'\)，则\(P=A' u'=A(Ru')\)、\(l=MA'(u')=MA(Ru')\)，两侧均使用\(u=Ru'\)。点列与线束的对应是同一个可逆二阶参数变换，故任取四个对应元素，其交比相等；这一结论与所取两个生成点无关。
 
 
 % ITEM: quadratic-example-111
-\solutionitem{quadratic-example-111}{例4.111 *}
+\notesexample[ *]{quadratic-example-111}
 对单位圆，取点列\(P(\tau)=(\tau,c)\)。求\(H\)，分别讨论\(|c|<1\)、\(|c|=1\)、\(|c|>1\)时点列与圆的交点及极线束中的实切线。\(H\)可逆时，写出共轭参数之间的对应，并解释不动参数的几何意义。
 \solutionanswer
 取\(U=(0,c,1)^T,V=(1,0,0)^T\)，则
@@ -49,7 +49,7 @@
 
 
 % ITEM: quadratic-exercise-61-01
-\solutionitem{quadratic-exercise-61-01}{习题4.61（1） *}
+\notesexercise[ *]{quadratic-exercise-61-01}
 直接验证式\textup{(4.219)}。在换基\(A'=AR\)后，证明\(H'=R^THR\)，说明交点及相切判定不依赖生成点的选取。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -61,21 +61,21 @@
 
 
 % ITEM: quadratic-exercise-61-02
-\solutionitem{quadratic-exercise-61-02}{习题4.61（2） *}
+\notesexercise[ *]{quadratic-exercise-61-02}
 在直线\(y=0\)上取点列\(P(\tau)=(\tau,0)\)，求关于单位圆的共轭参数对应。再将点列改为\(P(\tau)=(1,\tau)\)，解释切点为何没有唯一的共轭参数点。
 \solutionanswer
 第一条点列给出\(\tau\sigma=1\)，所以\(\tau\mapsto1/\tau\)，\(0\)与\(\infty\)互换，不动参数为\(\pm1\)。第二条点列给出\(\tau\sigma=0\)。在切点\(\tau=0\)处，每一个参数\(\sigma\)都满足共轭条件，因为整条点列就是该点的切线；而\(\tau\ne0\)的点都只与切点共轭。它不构成可逆对合。
 
 
 % ITEM: quadratic-exercise-61-03
-\solutionitem{quadratic-exercise-61-03}{习题4.61（3） *}
+\notesexercise[ *]{quadratic-exercise-61-03}
 对抛物线\(YZ=X^2\)，取\(U=(0,0,1)^T,V=(1,1,0)^T\)。求\(H\)，求过线束中心的全部实切线，并核对切点。
 \solutionanswer
 对\(YZ-X^2=0\)，有\(H=\left(\begin{smallmatrix}0&1/2\\1/2&-1\end{smallmatrix}\right)\)，限制式为\(st-t^2=0\)。两根\([1:0]\)、\([1:1]\)分别给出切点\([0:0:1]\)、\([1:1:1]\)，切线为\(Y=0\)、\(-2X+Y+Z=0\)。它们相交于\([1:0:2]\)，即极线束中心\((1/2,0)\)。
 
 
 % ITEM: quadratic-example-112
-\solutionitem{quadratic-example-112}{例4.112 *}
+\notesexample[ *]{quadratic-example-112}
 取单位圆与\(S=(2,0)\)。由式\textup{(4.221)}求弦端点的参数对应、两条切线及切点。再求所有弦的两端切线交点的轨迹，并说明哪些轨迹点可以由两条不同实切线得到。将图形伸缩为椭圆\(x^2/4+y^2=1\)，写出对应的结论。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -95,7 +95,7 @@ u=\frac{kt+h-1}{(h+1)t-k},\qquad
 
 
 % ITEM: quadratic-exercise-62-01
-\solutionitem{quadratic-exercise-62-01}{习题4.62（1） *}
+\notesexercise[ *]{quadratic-exercise-62-01}
 推导式\textup{(4.220)}及其齐次形式，解释两个端点参数相同时各式的含义。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -114,28 +114,28 @@ u=\frac{kt+h-1}{(h+1)t-k},\qquad
 
 
 % ITEM: quadratic-exercise-62-02
-\solutionitem{quadratic-exercise-62-02}{习题4.62（2） *}
+\notesexercise[ *]{quadratic-exercise-62-02}
 分别取\(S=(0,0)\)、\((1,0)\)，研究过\(S\)的弦所给出的参数关系。为何后一情形不再是互换两个自由端点的可逆对应？
 \solutionanswer
 \(S=(0,0)\)时为\(tu=-1\)，即对径点配对\(u=-1/t\)，齐次写成\([s:t]\mapsto[-t:s]\)。\(S=(1,0)=C(0)\)时为\(tu=0\)，齐次为\(t_1t_2=0\)。每条过\(S\)的弦已有一个端点固定为\(S\)；若另一端不为\(S\)，它只能配回\(S\)，而\(S\)可以与任意点配对。因此不再有两个自由端点之间的一一互换。
 
 
 % ITEM: quadratic-exercise-62-03
-\solutionitem{quadratic-exercise-62-03}{习题4.62（3） *}
+\notesexercise[ *]{quadratic-exercise-62-03}
 在单位圆上，证明弦\(C(t)C(u)\)过圆心的条件为\(tu=-1\)，并用齐次参数补全含无穷远参数的情形。它与三角参数中的相差\(\pi\)有何联系？
 \solutionanswer
 将圆心代入弦式得\(1+tu=0\)。齐次形式为\(s_1s_2+t_1t_2=0\)，也补入\(t=0,u=\infty\)这一对。圆上有\(t=\tan(\theta/2)\)，而\(\tan((\theta+\pi)/2)=-1/t\)，故该配对就是三角参数相差\(\pi\)的两个对径点。
 
 
 % ITEM: quadratic-exercise-62-04
-\solutionitem{quadratic-exercise-62-04}{习题4.62（4） *}
+\notesexercise[ *]{quadratic-exercise-62-04}
 将圆作可逆仿射变换\(x=K\xi+q\)，证明上述弦、切线交点和定点极线的对应随之保持。若题目还要求两条弦垂直，应在圆化坐标中加入怎样的度量条件？
 \solutionanswer
 把仿射变换写成齐次矩阵\(G\)。点变为\(GX\)，直线变为\(G^{-T}l\)，圆矩阵变为\(G^{-T}MG^{-1}\)。因此\(MP=l\)变为\((G^{-T}MG^{-1})(GP)=G^{-T}l\)，极点极线关系及交点、连线的对应均保持。两条原弦方向若在圆化坐标中为\(d_1,d_2\)，原图中的垂直条件应写成\(d_1^TK^TKd_2=0\)。
 
 
 % ITEM: quadratic-example-113
-\solutionitem{quadratic-example-113}{例4.113 *}
+\notesexample[ *]{quadratic-example-113}
 对曲线束\(X^2+Y^2-Z^2+\tau XZ=0\)，固定\(P=(0,1,1)^T\)。求\(P\)的极线束及公共点，找出参数无穷远所对应的成员与极化直线。若将\(P\)改为\((0,1,0)^T\)，极线族有何变化？
 \solutionanswer
 将矩阵写成\(M(\tau)=M_0+\tau M_1\)，有
@@ -147,7 +147,7 @@ u=\frac{kt+h-1}{(h+1)t-k},\qquad
 
 
 % ITEM: quadratic-exercise-63-01
-\solutionitem{quadratic-exercise-63-01}{习题4.63（1） *}
+\notesexercise[ *]{quadratic-exercise-63-01}
 取\(M_0=\operatorname{diag}(1,1,-1)\)、\(M_1=\operatorname{diag}(1,2,-3)\)。求共同自极三角形与全部退化成员，并分别判断退化成员的实图形。
 \solutionanswer
 共同自极三角形的顶点为三个坐标点\(E_1,E_2,E_3\)。退化参数依次是\([\lambda:\mu]=[-1:1],[-2:1],[-3:1]\)，对应
@@ -158,7 +158,7 @@ u=\frac{kt+h-1}{(h+1)t-k},\qquad
 
 
 % ITEM: quadratic-exercise-63-02
-\solutionitem{quadratic-exercise-63-02}{习题4.63（2） *}
+\notesexercise[ *]{quadratic-exercise-63-02}
 证明共同自极三角形的每个顶点，关于曲线束中所有非退化成员的极线均相同。将它与式\textup{(4.222)}中的向量成比例情形联系起来。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -170,14 +170,14 @@ l_P(\lambda,\mu)=\lambda M_0P+\mu M_1P.
 
 
 % ITEM: quadratic-exercise-63-03
-\solutionitem{quadratic-exercise-63-03}{习题4.63（3） *}
+\notesexercise[ *]{quadratic-exercise-63-03}
 若两条生成曲线有共同点\(P\)，证明其极线束中的每条非零直线都经过\(P\)。对非退化成员，这些直线有怎样的几何意义？
 \solutionanswer
 共同点满足\(P^TM_0P=P^TM_1P=0\)，因而\(P^T(\lambda M_0P+\mu M_1P)=0\)。所以每个非零极化表达都经过\(P\)。在非退化成员上，\(P\)就在该曲线上，该极线正是曲线在\(P\)处的切线。
 
 
 % ITEM: quadratic-example-114
-\solutionitem{quadratic-example-114}{例4.114 *}
+\notesexample[ *]{quadratic-example-114}
 仍取\(M_0=\operatorname{diag}(1,1,-1)\)、\(M_1=\operatorname{diag}(1,2,-3)\)。求直线\(X+Y+Z=0\)关于曲线束各非退化成员的极点参数，并消去参数，写出轨迹方程。分别解释三个退化曲线参数在这条轨迹上补入的点。
 \solutionanswer
 成员矩阵是 \(\operatorname{diag}(\lambda+\mu,\lambda+2\mu,-\lambda-3\mu)\)。非退化时，给定直线的系数为 \((1,1,1)\)，故极点为
@@ -191,7 +191,7 @@ l_P(\lambda,\mu)=\lambda M_0P+\mu M_1P.
 
 
 % ITEM: quadratic-exercise-64-01
-\solutionitem{quadratic-exercise-64-01}{习题4.64（1） *}
+\notesexercise[ *]{quadratic-exercise-64-01}
 在上例中，将固定直线依次改为\(X+Y=0\)、\(X=0\)，求极点轨迹，说明二次参数如何约去公共因子或退化为常点。
 \solutionanswer
 固定\(X+Y=0\)时，二次参数为
@@ -203,14 +203,14 @@ l_P(\lambda,\mu)=\lambda M_0P+\mu M_1P.
 
 
 % ITEM: quadratic-exercise-64-02
-\solutionitem{quadratic-exercise-64-02}{习题4.64（2） *}
+\notesexercise[ *]{quadratic-exercise-64-02}
 为什么不能由固定点的极线形成线束，直接断言固定直线的极点也必共线？从矩阵对参数的线性依赖与求逆两个步骤说明。
 \solutionanswer
-固定点\(P\)时，\(M(\lambda,\mu)P\)对参数线性，故其极线确为线束或常直线。固定直线\(l\)时，极点需要先求逆：\(M(\lambda,\mu)^{-1}l\)通常是有理式；改用伴随矩阵后，其齐次坐标是二次式。求逆没有保留原来的线性参数形式，故不能由前一结论推出极点必共线。例4.114的非退化二次曲线轨迹已经给出反例。
+固定点\(P\)时，\(M(\lambda,\mu)P\)对参数线性，故其极线确为线束或常直线。固定直线\(l\)时，极点需要先求逆：\(M(\lambda,\mu)^{-1}l\)通常是有理式；改用伴随矩阵后，其齐次坐标是二次式。求逆没有保留原来的线性参数形式，故不能由前一结论推出极点必共线。例\ref*{notes-q:quadratic-example-114}的非退化二次曲线轨迹已经给出反例。
 
 
 % ITEM: quadratic-example-115
-\solutionitem{quadratic-example-115}{例4.115 *}
+\notesexample[ *]{quadratic-example-115}
 以单位圆确定极性。令点\(P\)沿椭圆\(x^2/a^2+y^2/b^2=1\)运动，求其极线族的包络。再取\(a=b=R\)，用圆的极线公式解释包络圆的半径为何是\(1/R\)。
 \solutionanswer
 取 \(P=(a\cos t,b\sin t)\)，其极线为 \(ax\cos t+by\sin t=1\)。令 \(u=ax,\ v=by\)，方程便是单位圆在 \((\cos t,\sin t)\) 处的切线。随 \(t\) 变化，它取遍单位圆的全部切线；还原后包络就是 \(a^2x^2+b^2y^2=1\)，切点为 \((\cos t/a,\sin t/b)\)。在本节的特征点方程中，这正是将 \(u\cos t+v\sin t=1\) 与 \(-u\sin t+v\cos t=0\) 联立所得的点。
@@ -219,7 +219,7 @@ l_P(\lambda,\mu)=\lambda M_0P+\mu M_1P.
 
 
 % ITEM: quadratic-exercise-65-01
-\solutionitem{quadratic-exercise-65-01}{习题4.65（1） *}
+\notesexercise[ *]{quadratic-exercise-65-01}
 对直线族\(y=2tx-t^2\)，由式\textup{(4.225)}求特征点及包络。它与抛物线\(y=x^2\)的切线族有何关系？
 
 \par\smallskip\noindent 正文所引关系为：
@@ -231,7 +231,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-exercise-65-02
-\solutionitem{quadratic-exercise-65-02}{习题4.65（2） *}
+\notesexercise[ *]{quadratic-exercise-65-02}
 仍以单位圆确定极性，令点轨迹为\(y=x^2\)。分别用多项式参数和式\textup{(4.226)}求包络，写出其普通坐标方程。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -245,7 +245,7 @@ X^TMN^{-1}MX=0.
 
 
 % ITEM: quadratic-exercise-65-03
-\solutionitem{quadratic-exercise-65-03}{习题4.65（3） *}
+\notesexercise[ *]{quadratic-exercise-65-03}
 证明将\(l(t)\)换为\(c(t)l(t)\)，其中\(c\)可微且\(c(t)\ne0\)，不改变式\textup{(4.225)}所确定的特征点。在参数作可微换元且导数非零时，同样验证这一点。
 
 \par\smallskip\noindent 正文所引关系为：
@@ -257,7 +257,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-example-116
-\solutionitem{quadratic-example-116}{例4.116 *}
+\notesexample[ *]{quadratic-example-116}
 设椭圆\(x^2/a^2+y^2/b^2=1\)，其中\(a>b>0\)，固定圆化坐标中的点\(S'=(h,k)\)，其像为\(S=(ah,bk)\)。过\(S\)作弦\(AB\)，两端切线交于\(T\)。
 
 （1）圆化后用单位圆参数\(t,u\)表示\(A,B,T\)，写出弦过\(S\)的参数关系及\(T\)的轨迹方程。
@@ -293,7 +293,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-exercise-66-01
-\solutionitem{quadratic-exercise-66-01}{习题4.66（1） *}
+\notesexercise[ *]{quadratic-exercise-66-01}
 对单位圆，给定直线束\(X+\tau Y-2Z=0\)。求极点轨迹、切线参数，以及这些直线与圆的交点参数。比较从直线束直接联立与先转到极点一侧两条路径。
 \solutionanswer
 直线的极点为\([1:\tau:2]\)，普通轨迹为\(x=1/2\)。相切条件为\(1+\tau^2-4=0\)，故切线参数\(\tau=\pm\sqrt3\)，切点为\((1/2,\pm\sqrt3/2)\)。
@@ -302,7 +302,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-exercise-66-02
-\solutionitem{quadratic-exercise-66-02}{习题4.66（2） *}
+\notesexercise[ *]{quadratic-exercise-66-02}
 对椭圆\(x^2/9+y^2/4=1\)，点\(P\)在\(x+y=3\)上运动。求极线束的公共点及其中的两条实切线，并说明哪些参数对应穿过椭圆的割线。
 \solutionanswer
 取\(P=(\tau,3-\tau)\)，极线为\(\tau x/9+(3-\tau)y/4=1\)，公共点为\((3,4/3)\)。相切条件
@@ -313,7 +313,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-exercise-66-03
-\solutionitem{quadratic-exercise-66-03}{习题4.66（3） *}
+\notesexercise[ *]{quadratic-exercise-66-03}
 设\(Q(X)=X^TMX\)，\(P\)不在曲线上。证明曲线束\(Q(X)+\tau(P^TMX)^2=0\)中有一个退化成员，其退化点为\(P\)。求该参数，并说明\(P\)的极线为什么在这个曲线束中具有特殊地位。
 \solutionanswer
 记\(q=P^TMP\ne0\)，矩阵束为\(M_\tau=M+\tau MPP^TM\)。在\(\tau=-1/q\)时，\(M_\tau P=0\)，故该成员退化，且核恰为\(\operatorname{span}\{P\}\)：若\(M_\tau X=0\)，乘\(M^{-1}\)可得\(X=P(P^TMX)/q\)。所以其秩为\(2\)，退化点为\(P\)。
@@ -321,7 +321,7 @@ l(t)^TX=0,\qquad l'(t)^TX=0
 
 
 % ITEM: quadratic-exercise-66-04
-\solutionitem{quadratic-exercise-66-04}{习题4.66（4） *}
+\notesexercise[ *]{quadratic-exercise-66-04}
 选取4.11的一个帕斯卡或布里昂雄配置，用本节点线参数表达其关联条件，区分其中的线性关系与二次关系。
 \solutionanswer
 选抛物线\(C(t)=[t:t^2:1]\)上的六点，参数依次取\(0,1,2,3,4,5\)。弦\(C(t_i)C(t_j)\)为

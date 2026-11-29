@@ -38,15 +38,15 @@
 
 例如，\((fg)''=f''g+2f'g'+fg''\)。反复求导时，每次可以选择对哪个因子求导；\(n\)次中有\(k\)次落在第一个因子上的选择数，正是\(\binom nk\)。若一个因子为多项式，它的高阶导数最终为零，和式便只留下有限个非零项。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-035}
 用Leibniz公式求\(x^2e^x\)与\(x\sin x\)的\(n\)阶导数，并与前两阶的直接求导核对。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-036}
 求\(f(x)=x^4-2x^2\)的各阶导数。再求\(g(x)=\ln x\)的\(n\)阶导数，观察系数与阶乘的联系。
 \end{example}
 
-\begin{example}[2014年四川卷理科第21题第（1）问]
+\begin{example}[2014年四川卷理科第21题第（1）问]\label{q:calculus-example-037}
 \label{ex:calculus-sichuan-derivatives}
 设\(f(x)=e^x-ax^2-bx-1\)，\(a,b\in\mathbb R\)，\(g=f'\)。求\(g\)在\([0,1]\)上的最小值。
 \end{example}
@@ -106,61 +106,61 @@
 
 若连续图像在一点两侧的凸、凹性质发生改变，称这个点为{\heiti{}拐点}。对二阶导数存在的函数，可用其在两侧的符号判断。\(x^3\)在原点有拐点，而\(x^4\)虽然在原点二阶导数为零，两侧却同为凸，因而没有拐点。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-038}
 研究\(f(x)=x^4-2x^2\)的凸性和拐点，结合前面的单调性与极值画出图像。再用凸性证明，对任意实数\(u,v\)，有
 \begin{equation*}
  e^{(u+v)/2}\le\frac{e^u+e^v}{2}.
 \end{equation*}
 \end{example}
 
-\begin{example}[2023年新课标II卷第22题第（1）问]
+\begin{example}[2023年新课标II卷第22题第（1）问]\label{q:calculus-example-039}
 证明当\(0<x<1\)时，\(x-x^2<\sin x<x\)。分别研究相应函数的导数或凸性，比较两种证明所控制的量。
 \end{example}
 
 \FloatBarrier
 \setlength{\parskip}{6pt}
-\begin{exercise}
+\begin{exercise}\label{q:group-5-19}
 \mbox{}\par\nobreak
 
-（1）求\(e^{2x}\)、\(1/x\)和\(\cos x\)的\(n\)阶导数。
+\exerciseitem{calculus-exercise-18-01}求\(e^{2x}\)、\(1/x\)和\(\cos x\)的\(n\)阶导数。
 
-（2）设\(s(t)=t^3-3t^2\)，\(t\ge0\)。分别讨论位置、速度的增减，判断何时运动方向改变。
+\exerciseitem{calculus-exercise-18-02}设\(s(t)=t^3-3t^2\)，\(t\ge0\)。分别讨论位置、速度的增减，判断何时运动方向改变。
 
-（3）求\(f(x)=x e^x\)的\(n\)阶导数，并用归纳法验证所得表达式。
+\exerciseitem{calculus-exercise-18-03}求\(f(x)=x e^x\)的\(n\)阶导数，并用归纳法验证所得表达式。
 
-（4）判断\(x^2\)、\(\sqrt x\)和\(1/x\)在正半轴上的凸性，并写出\(x=1\)处的切线不等式。
+\exerciseitem{calculus-exercise-18-04}判断\(x^2\)、\(\sqrt x\)和\(1/x\)在正半轴上的凸性，并写出\(x=1\)处的切线不等式。
 
-（5）利用\(\ln x\)的凹性证明\(\sqrt{uv}\le(u+v)/2\)，其中\(u,v>0\)。
+\exerciseitem{calculus-exercise-18-05}利用\(\ln x\)的凹性证明\(\sqrt{uv}\le(u+v)/2\)，其中\(u,v>0\)。
 
-（6）求\(f(x)=x e^{-x}\)的拐点，比较极值点与拐点的位置。
+\exerciseitem{calculus-exercise-18-06}求\(f(x)=x e^{-x}\)的拐点，比较极值点与拐点的位置。
 
-（7）设\(f''\ge0\)。证明任意两点之间图像不高于弦，并说明只知道某一点的\(f''\)为正，为什么不足以判断整个区间的凸性。
+\exerciseitem{calculus-exercise-18-07}设\(f''\ge0\)。证明任意两点之间图像不高于弦，并说明只知道某一点的\(f''\)为正，为什么不足以判断整个区间的凸性。
 
-（8）（2014年四川卷理科第21题第（2）问）对例\ref{ex:calculus-sichuan-derivatives}中的\(f\)，若\(f(1)=0\)，且\(f\)在\((0,1)\)内有零点，求\(a\)的取值范围。
+\exerciseitem{calculus-exercise-18-08}（2014年四川卷理科第21题第（2）问）对例\ref{ex:calculus-sichuan-derivatives}中的\(f\)，若\(f(1)=0\)，且\(f\)在\((0,1)\)内有零点，求\(a\)的取值范围。
 
-（9）（2024年北京卷第20题第（3）问）设\(f(x)=x+\ln(1+x)\)，\(A=(t,f(t))\)、\(C=(0,f(t))\)，其中\(t>0\)。曲线在\(A\)处的切线与\(y\)轴交于\(B\)，\(O\)为原点。是否存在点\(A\)，使\(2S_{\triangle ACO}=15S_{\triangle ABO}\)？若存在，这样的点有几个？
+\exerciseitem{calculus-exercise-18-09}（2024年北京卷第20题第（3）问）设\(f(x)=x+\ln(1+x)\)，\(A=(t,f(t))\)、\(C=(0,f(t))\)，其中\(t>0\)。曲线在\(A\)处的切线与\(y\)轴交于\(B\)，\(O\)为原点。是否存在点\(A\)，使\(2S_{\triangle ACO}=15S_{\triangle ABO}\)？若存在，这样的点有几个？
 
 参考数据：\(1.09<\ln3<1.10\)，\(1.60<\ln5<1.61\)，\(1.94<\ln7<1.95\)。
 
-（10）（2014年新课标I卷理科第21题）设\(f(x)=ae^x\ln x+be^{x-1}/x\)，曲线在\((1,f(1))\)处的切线为\(y=e(x-1)+2\)。
+\exerciseitem{calculus-exercise-18-10}（2014年新课标I卷理科第21题）设\(f(x)=ae^x\ln x+be^{x-1}/x\)，曲线在\((1,f(1))\)处的切线为\(y=e(x-1)+2\)。
 
 \exercisesubitem{1}求\(a,b\)；\exercisesubitem{2}证明\(f(x)>1\)。
 
-（11）（2016年全国I卷理科第21题）\(f(x)=(x-2)e^x+a(x-1)^2\)有两个零点。
+\exerciseitem{calculus-exercise-18-11}（2016年全国I卷理科第21题）\(f(x)=(x-2)e^x+a(x-1)^2\)有两个零点。
 
 \exercisesubitem{1}求\(a\)的取值范围；\exercisesubitem{2}设两个零点为\(x_1,x_2\)，证明\(x_1+x_2<2\)。
 
-（12）（2016年全国III卷理科第21题）设\(f(x)=\alpha\cos2x+(\alpha-1)(\cos x+1)\)，其中\(\alpha>0\)，记\(|f(x)|\)的最大值为\(A\)。
+\exerciseitem{calculus-exercise-18-12}（2016年全国III卷理科第21题）设\(f(x)=\alpha\cos2x+(\alpha-1)(\cos x+1)\)，其中\(\alpha>0\)，记\(|f(x)|\)的最大值为\(A\)。
 
 \exercisesubitem{1}求\(f'(x)\)；\exercisesubitem{2}求\(A\)；\exercisesubitem{3}证明\(|f'(x)|\le2A\)。
 
-（13）设\(f\)在\([a,b]\)上二阶可导，且\(f''\ge m>0\)。对\(g(x)=f(x)-mx^2/2\)使用凸性，证明\(\dfrac{f(a)+f(b)}2-f\!\left(\dfrac{a+b}2\right)\ge\dfrac{m(b-a)^2}8\)。
+\exerciseitem{calculus-exercise-18-13}设\(f\)在\([a,b]\)上二阶可导，且\(f''\ge m>0\)。对\(g(x)=f(x)-mx^2/2\)使用凸性，证明\(\dfrac{f(a)+f(b)}2-f\!\left(\dfrac{a+b}2\right)\ge\dfrac{m(b-a)^2}8\)。
 
-（14）设\(f\)在区间内二阶可导，且\(f''>0\)。证明每条切线与该区间内的图像只有切点一个公共点。
+\exerciseitem{calculus-exercise-18-14}设\(f\)在区间内二阶可导，且\(f''>0\)。证明每条切线与该区间内的图像只有切点一个公共点。
 
-（15）求\(x^3e^{2x}\)的\(n\)阶导数。若\(P\)为\(m\)次多项式，写出\((Pe^{ax})^{(n)}\)的一般表达式，说明为什么至多需要\(m+1\)项。
+\exerciseitem{calculus-exercise-18-15}求\(x^3e^{2x}\)的\(n\)阶导数。若\(P\)为\(m\)次多项式，写出\((Pe^{ax})^{(n)}\)的一般表达式，说明为什么至多需要\(m+1\)项。
 
-（16）对恒等式\((1+x)^p(1+x)^q=(1+x)^{p+q}\)求\(n\)阶导数，并在零点取值，证明\(\sum_{k=0}^n\binom pk\binom q{n-k}=\binom{p+q}n\)，其中\(p,q\)为非负整数，超过上标的二项式系数约定为零。
+\exerciseitem{calculus-exercise-18-16}对恒等式\((1+x)^p(1+x)^q=(1+x)^{p+q}\)求\(n\)阶导数，并在零点取值，证明\(\sum_{k=0}^n\binom pk\binom q{n-k}=\binom{p+q}n\)，其中\(p,q\)为非负整数，超过上标的二项式系数约定为零。
 \end{exercise}
 \endgroup
 
@@ -198,20 +198,20 @@
 \end{equation*}
 的微分形式。若把\(u\)直接作为独立变量，保持的是\(du\)，所得到的二阶微分为\(f''(u)(du)^2\)；若\(u\)随\(x\)非线性变化，则还要计入\(f'(u)d^2u\)。独立变量的选择在二阶运算中已经产生了实质影响。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-040}
 设\(y=u^2\)、\(u=x^2\)。先将\(y\)写成\(x\)的函数求\(d^2y\)，再用二阶链式法则计算，并分别指出两项的来源。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-20}
 \mbox{}\par\nobreak
 
-（1）以\(x\)为独立变量，求\(y=\ln x\)的前三阶微分，并比较\(d^2y\)与\((dy)^2\)。
+\exerciseitem{calculus-exercise-19-01}以\(x\)为独立变量，求\(y=\ln x\)的前三阶微分，并比较\(d^2y\)与\((dy)^2\)。
 
-（2）设\(y=\sin u\)、\(u=x^2+1\)。分别计算\(f''(u)(du)^2\)与\(d^2y\)，指出只保留前者漏掉了什么。
+\exerciseitem{calculus-exercise-19-02}设\(y=\sin u\)、\(u=x^2+1\)。分别计算\(f''(u)(du)^2\)与\(d^2y\)，指出只保留前者漏掉了什么。
 
-（3）若\(u=ax+b\)，说明二阶微分公式中的附加项为什么消失，并由\(d^ny=f^{(n)}(u)a^n(dx)^n\)核对线性换元下的高阶求导。
+\exerciseitem{calculus-exercise-19-03}若\(u=ax+b\)，说明二阶微分公式中的附加项为什么消失，并由\(d^ny=f^{(n)}(u)a^n(dx)^n\)核对线性换元下的高阶求导。
 
-（4）设\(y=e^u\)、\(u=\ln x\)，以\(x\)为独立变量，计算二阶微分公式中的两项，解释它们为何恰好抵消，并将\(y\)直接表示为\(x\)的函数进行核对。
+\exerciseitem{calculus-exercise-19-04}设\(y=e^u\)、\(u=\ln x\)，以\(x\)为独立变量，计算二阶微分公式中的两项，解释它们为何恰好抵消，并将\(y\)直接表示为\(x\)的函数进行核对。
 \end{exercise}
 
 \subsection{Taylor多项式*}
@@ -247,14 +247,14 @@
 \label{fig:calculus-taylor}
 \end{figure}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-21}
 \mbox{}\par\nobreak
 
-（1）写出\(\cos x\)、\(\ln(1+x)\)及\((1+x)^\alpha\)在\(0\)处的三阶Taylor多项式。
+\exerciseitem{calculus-exercise-20-01}写出\(\cos x\)、\(\ln(1+x)\)及\((1+x)^\alpha\)在\(0\)处的三阶Taylor多项式。
 
-（2）求\(x^4\)在\(a=1\)处的四阶Taylor多项式，直接展开验证它恰为原多项式。
+\exerciseitem{calculus-exercise-20-02}求\(x^4\)在\(a=1\)处的四阶Taylor多项式，直接展开验证它恰为原多项式。
 
-（3）若两个次数不超过\(n\)的多项式在\(a\)处直到\(n\)阶的导数都相同，证明它们相等。
+\exerciseitem{calculus-exercise-20-03}若两个次数不超过\(n\)的多项式在\(a\)处直到\(n\)阶的导数都相同，证明它们相等。
 \end{exercise}
 
 \subsection{Taylor公式*}
@@ -318,18 +318,18 @@
 
 Lagrange余项利用一段区间内更高阶导数的控制，给出可计算的误差；Peano余项只在基点附近比较阶数，所需条件也较弱。应根据问题需要选择版本，不能把一种版本的条件直接用于另一种余项表达。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-041}
 用\(e^x\)在\(0\)处的二阶Taylor公式估计\(e^{0.1}\)，并给出一个小于\(1/2000\)的误差上界。再写出\(\ln(1+h)\)的三阶Peano展开。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-22}
 \mbox{}\par\nobreak
 
-（1）用\(\cos x\)在\(0\)处的Taylor公式证明\(|\cos x-1+x^2/2|\le x^4/24\)。
+\exerciseitem{calculus-exercise-21-01}用\(\cos x\)在\(0\)处的Taylor公式证明\(|\cos x-1+x^2/2|\le x^4/24\)。
 
-（2）设\(f(a)=f'(a)=0\)、\(f''(a)=2\)。写出\(f(a+h)\)的二阶Peano展开，并判断充分靠近\(a\)的非零\(h\)所对应函数值的符号。
+\exerciseitem{calculus-exercise-21-02}设\(f(a)=f'(a)=0\)、\(f''(a)=2\)。写出\(f(a+h)\)的二阶Peano展开，并判断充分靠近\(a\)的非零\(h\)所对应函数值的符号。
 
-（3）若\(r(h)=o(h^3)\)，判断\(r(h)/h^2\)、\(r(h)/h^3\)的极限能否确定。若仅知\(r(h)=o(h^2)\)，结论有何不同？
+\exerciseitem{calculus-exercise-21-03}若\(r(h)=o(h^3)\)，判断\(r(h)/h^2\)、\(r(h)/h^3\)的极限能否确定。若仅知\(r(h)=o(h^2)\)，结论有何不同？
 \end{exercise}
 
 \subsection{Taylor公式的应用*}
@@ -361,26 +361,26 @@ Lagrange余项利用一段区间内更高阶导数的控制，给出可计算的
 \end{equation*}
 这一结论比切线不等式多保留了一个正的二次贡献。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-042}
 求\(\lim_{x\to0}(\sin x-x\cos x)/x^3\)。再研究\(f(x)=\ln(1+x)-x+x^2/2\)在原点的极值情况，说明展开到哪一阶才足够判断。
 \end{example}
 
-\begin{example}[2023年新课标II卷第22题第（2）问]
+\begin{example}[2023年新课标II卷第22题第（2）问]\label{q:calculus-example-043}
 设\(f(x)=\cos(ax)-\ln(1-x^2)\)。若\(x=0\)是\(f\)的极大值点，求\(a\)的取值范围。尝试使用有限阶Taylor展开，并处理二次项系数为零的情形。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-23}
 \mbox{}\par\nobreak
 
-（1）求\(\lim_{x\to0}(\tan x-x)/x^3\)。可由正弦、余弦的有限展开得到，不必反复求\(\tan x\)的高阶导数。
+\exerciseitem{calculus-exercise-22-01}求\(\lim_{x\to0}(\tan x-x)/x^3\)。可由正弦、余弦的有限展开得到，不必反复求\(\tan x\)的高阶导数。
 
-（2）求\(\lim_{x\to0}\bigl((1+x)^\alpha-1-\alpha x\bigr)/x^2\)，其中\(\alpha\)为实常数。
+\exerciseitem{calculus-exercise-22-02}求\(\lim_{x\to0}\bigl((1+x)^\alpha-1-\alpha x\bigr)/x^2\)，其中\(\alpha\)为实常数。
 
-（3）证明\(x>0\)时\(x-x^2/2<\ln(1+x)<x\)，分别比较中值定理、函数单调性与Taylor余项的作用。
+\exerciseitem{calculus-exercise-22-03}证明\(x>0\)时\(x-x^2/2<\ln(1+x)<x\)，分别比较中值定理、函数单调性与Taylor余项的作用。
 
-（4）设\(f\)在\(a\)附近有直到四阶的连续导数，且\(f'(a)=f''(a)=f'''(a)=0\)、\(f^{(4)}(a)>0\)。证明\(a\)为严格极小值点。
+\exerciseitem{calculus-exercise-22-04}设\(f\)在\(a\)附近有直到四阶的连续导数，且\(f'(a)=f''(a)=f'''(a)=0\)、\(f^{(4)}(a)>0\)。证明\(a\)为严格极小值点。
 
-（5）回看习题\ref{exs:calculus-parameter-gaokao}第（3）题的最后一问。先由连续性确定\(a\)，再令\(t=x-1\)。用\(\ln\frac{1+t}{1-t}\)在\(t=0\)处的三阶Taylor展开确定\(b\)的必要条件，再用余项符号证明其充分性，与原题的导数方法比较。
+\exerciseitem{calculus-exercise-22-05}回看习题\ref{exs:calculus-parameter-gaokao}第（3）题的最后一问。先由连续性确定\(a\)，再令\(t=x-1\)。用\(\ln\frac{1+t}{1-t}\)在\(t=0\)处的三阶Taylor展开确定\(b\)的必要条件，再用余项符号证明其充分性，与原题的导数方法比较。
 \end{exercise}
 
 \subsection{迭代求根*}
@@ -431,20 +431,20 @@ Lagrange余项利用一段区间内更高阶导数的控制，给出可计算的
 \end{equation*}
 因此它也收敛，但这里首先得到的是固定比例的误差界。对这个例子，研究连分式的有限层截断，就是研究相应的迭代数列；收敛性和精度仍由明确的估计保证。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-044}
 分别用Newton迭代和上述分式迭代近似\(\sqrt2\)。从\(1\)开始各算三步，比较误差，再利用第一章平方根迭代的精确误差式及本小节的比例界估计下一步误差。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-24}
 \mbox{}\par\nobreak
 
-（1）为\(x^3=A\)、\(A>0\)写出Newton迭代。若初值\(x_1\ge A^{1/3}\)，证明数列不低于所求根且单调不增，因而收敛。再研究误差怎样变化。
+\exerciseitem{calculus-exercise-23-01}为\(x^3=A\)、\(A>0\)写出Newton迭代。若初值\(x_1\ge A^{1/3}\)，证明数列不低于所求根且单调不增，因而收敛。再研究误差怎样变化。
 
-（2）用\(f(x)=\ln x-1\)写出求\(e\)的Newton迭代，从\(x_1=2\)计算前三个近似值。解释一次模型使用的基点为什么每一步都要更新。
+\exerciseitem{calculus-exercise-23-02}用\(f(x)=\ln x-1\)写出求\(e\)的Newton迭代，从\(x_1=2\)计算前三个近似值。解释一次模型使用的基点为什么每一步都要更新。
 
-（3）对\(f(x)=x^2\)，在非零初值处写出Newton递推式。求其误差比例，比较它与命题\ref{prop:calculus-newton-error}中的条件。
+\exerciseitem{calculus-exercise-23-03}对\(f(x)=x^2\)，在非零初值处写出Newton递推式。求其误差比例，比较它与命题\ref{prop:calculus-newton-error}中的条件。
 
-（4）对正文的分式迭代，证明
+\exerciseitem{calculus-exercise-23-04}对正文的分式迭代，证明
 \begin{equation*}
  y_{n+1}-\sqrt2=-\frac{y_n-\sqrt2}{(1+y_n)(1+\sqrt2)}.
 \end{equation*}
@@ -486,13 +486,13 @@ Lagrange余项利用一段区间内更高阶导数的控制，给出可计算的
 
 这个例子说明，匹配基点处任意多阶导数，与在基点之外恢复函数，是不同的要求。前者由导数值确定，后者还取决于随阶数变化的余项。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-25}
 \mbox{}\par\nobreak
 
-（1）分别写出\(e+e^{-1}\)与\(e-e^{-1}\)的级数表达，说明奇偶次项的作用。
+\exerciseitem{calculus-exercise-24-01}分别写出\(e+e^{-1}\)与\(e-e^{-1}\)的级数表达，说明奇偶次项的作用。
 
-（2）利用余项界，选取足够的Taylor多项式，使\(\sin(1/2)\)的近似误差小于\(10^{-6}\)。
+\exerciseitem{calculus-exercise-24-02}利用余项界，选取足够的Taylor多项式，使\(\sin(1/2)\)的近似误差小于\(10^{-6}\)。
 
-（3）对上述\(f(x)=e^{-1/x^2}\)在原点补零的函数，证明对每个正整数\(n\)，均有\(f(x)=o(x^n)\)。解释这与\(f\)在原点附近不恒为零为何相容。
+\exerciseitem{calculus-exercise-24-03}对上述\(f(x)=e^{-1/x^2}\)在原点补零的函数，证明对每个正整数\(n\)，均有\(f(x)=o(x^n)\)。解释这与\(f\)在原点附近不恒为零为何相容。
 \end{exercise}
 \endgroup

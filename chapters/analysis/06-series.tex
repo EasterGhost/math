@@ -42,7 +42,7 @@
  \left|\sum_{k=n+1}^{m}a_k\right|<\varepsilon.
 \end{equation}
 
-\begin{example}
+\begin{example}\label{q:analysis-geometric-series}
 讨论\(\sum_{n=1}^{\infty}q^{n-1}\)在实数\(q\)取不同值时的敛散性。再考察\(1-1+1-1+\cdots\)，比较它的部分和与将相邻两项先合并后得到的部分和。
 \end{example}
 
@@ -88,7 +88,7 @@
 \end{equation*}
 若权重是更高次的多项式，仍可利用前后权重之差降低次数。
 
-\begin{example}
+\begin{example}\label{q:analysis-telescoping-and-weighted-series}
 求下列级数的和，并写出前\(n\)项和与其极限之间的差：
 \begin{equation*}
  \text{（1）}\ \sum_{k=1}^{\infty}\frac1{k(k+2)};
@@ -122,7 +122,7 @@
 \end{equation*}
 右边构成公比小于\(1\)的等比级数，便给出了全部部分和的上界。这是把逐项比较改为分组比较。
 
-\begin{example}
+\begin{example}\label{q:analysis-series-comparisons}
 判断下列级数的敛散性，并说明比较对象怎样选择：
 \begin{equation*}
  \text{（1）}\ \sum_{n=1}^{\infty}\frac1{n^2+n+1};
@@ -145,7 +145,7 @@
 对于根值，\(r<1\)时同样取\(r<q<1\)，充分大的\(n\)满足\(a_n\le q^n\)；\(r>1\)时可取\(1<q<r\)，有\(a_n\ge q^n\)，故通项不趋于零。最后，\(\sum1/n\)与\(\sum1/n^2\)说明\(r=1\)时可能发散，也可能收敛。
 \end{proof}
 
-\begin{example}
+\begin{example}\label{q:analysis-ratio-root-tests}
 判断\(\sum_{n=1}^{\infty}n^2/3^n\)、\(\sum_{n=1}^{\infty}2^n/n!\)与\(\sum_{n=1}^{\infty}(n/(2n+1))^n\)的敛散性。比较逐项估计、比值判别与根值判别各自适合的表达式。
 \end{example}
 
@@ -179,22 +179,22 @@
 
 例如\(1-1/2+1/3-1/4+\cdots\)收敛，而其绝对值级数是发散的调和级数，所以它条件收敛。取前\(n\)项近似其和，误差不超过\(1/(n+1)\)，无须先知道和的具体值。判断收敛、求出级数的和、控制近似误差，是相互联系而又不同的任务。
 
-\begin{example}
+\begin{example}\label{q:analysis-alternating-p-series}
 讨论\(\sum_{n=1}^{\infty}(-1)^{n-1}/n^p\)在实数\(p\)取不同值时的敛散性，并区分绝对收敛与条件收敛。取\(p=2\)，若要求部分和近似的误差不超过\(10^{-4}\)，由上述估计至少应取多少项？
 \end{example}
 
-\begin{exercise}[本节习题]
+\begin{exercise}[本节习题]\label{q:group-1-3}
 \mbox{}\par\nobreak
 
-（1）求\(\sum_{n=1}^{\infty}1/[(2n-1)(2n+1)]\)的和及前\(n\)项和的误差。
+\exerciseitem{analysis-odd-telescoping}求\(\sum_{n=1}^{\infty}1/[(2n-1)(2n+1)]\)的和及前\(n\)项和的误差。
 
-（2）用错位相减求\(\sum_{n=1}^{\infty}(2n-1)/3^n\)的和。
+\exerciseitem{analysis-weighted-geometric}用错位相减求\(\sum_{n=1}^{\infty}(2n-1)/3^n\)的和。
 
-（3）设\(a_n\ge0\)，且\(\sum a_n\)收敛。证明\(\sum a_n^2\)与\(\sum a_n/(1+a_n)\)均收敛。
+\exerciseitem{analysis-positive-transform}设\(a_n\ge0\)，且\(\sum a_n\)收敛。证明\(\sum a_n^2\)与\(\sum a_n/(1+a_n)\)均收敛。
 
-（4）设\(a_n>0\)，且\(na_n\to c>0\)。判断\(\sum a_n\)的敛散性。若只知\(na_n\to0\)，是否能够确定？
+\exerciseitem{analysis-harmonic-equivalent}设\(a_n>0\)，且\(na_n\to c>0\)。判断\(\sum a_n\)的敛散性。若只知\(na_n\to0\)，是否能够确定？
 
-\optionalexerciseitem{5}判断\(\sum_{n=1}^{\infty}n!/n^n\)的敛散性。再举两个比值极限都等于\(1\)、但敛散性不同的正项级数。
+\optionalexerciseitem{analysis-factorial-ratio}判断\(\sum_{n=1}^{\infty}n!/n^n\)的敛散性。再举两个比值极限都等于\(1\)、但敛散性不同的正项级数。
 
-\optionalexerciseitem{6}设\(a_n\ge0\)单调不增且趋于零。证明\(\sum_{n=1}^{\infty}(-1)^{n-1}a_n\)的第\(n\)项余项与第\(n+1\)项同号，余项为零时除外。
+\optionalexerciseitem{analysis-alternating-remainder}设\(a_n\ge0\)单调不增且趋于零。证明\(\sum_{n=1}^{\infty}(-1)^{n-1}a_n\)的第\(n\)项余项与第\(n+1\)项同号，余项为零时除外。
 \end{exercise}

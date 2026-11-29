@@ -50,7 +50,7 @@
 \end{equation*}
 每一项恰有一个因子被求导，其余因子保留。若两个因子相同，则\((f^2)'=2ff'\)。例如\(\bigl((x^2+1)^2\bigr)'=4x(x^2+1)\)，也可先展开为多项式再求导。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-006}
 求\(f(x)=(x^2+1)/(x-1)\)的导函数。比较直接用商法则与先将分式写成\(x+1+2/(x-1)\)两种计算。
 \end{example}
 
@@ -100,7 +100,7 @@
 \end{equation*}
 每个导数都在相应的中间值处取值。例如，对\(y=\bigl(1+(2x-1)^2\bigr)^3\)，依次令\(v=2x-1\)、\(u=1+v^2\)，便有\(y'=3u^2\cdot2v\cdot2=12(2x-1)\bigl(1+(2x-1)^2\bigr)^2\)。微分记号中的逐层替换与复合函数的计算次序一致。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-007}
 分别求\((1+x^2)^3\)、\(1+(x^2)^3\)及\((1+x^3)^2\)的导数。再设\(s=f(t)\)、\(t=2\tau+1\)，写出位置对\(\tau\)的变化率，解释系数\(2\)的作用。
 \end{example}
 
@@ -131,7 +131,7 @@
 \label{fig:calculus-inverse}
 \end{minipage}\par
 
-\begin{example}
+\begin{example}\label{q:calculus-example-008}
 设\(f(x)=x^3+x\)，其反函数为\(g\)。不求\(g\)的显式表达式，求\(g'(2)\)，并写出\(y=g(x)\)在\(x=2\)处的切线。
 \end{example}
 
@@ -160,7 +160,7 @@
 \end{equation*}
 例如，\((\tan x)'=(\cos^2x+\sin^2x)/\cos^2x\)，化简即得。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-009}
 求\(y=\sin(2x+\pi/3)\)、\(y=x\cos x\)及\(y=\tan^2x\)的导数。
 \end{example}
 
@@ -196,19 +196,19 @@
  (\log_a x)'=\frac1{x\ln a}\quad(a>0,\ a\ne1).
 \end{equation}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-010}
 求\(y=e^{-x^2}\)、\(y=\ln(1+x^2)\)及\(y=\ln\frac{1+x}{1-x}\)的导数，分别说明选择的中间变量。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-011}
 求\(\sinh x\)、\(\cosh x\)、\(\tanh x\)、\(\coth x\)的导数，并用双曲函数表示结果。
 \end{example}
 
-\begin{example}[2014年广东卷理科第10题]
+\begin{example}[2014年广东卷理科第10题]\label{q:calculus-example-012}
 求曲线\(y=e^{-5x}+2\)在点\((0,3)\)处的切线方程。
 \end{example}
 
-\begin{example}[2014年重庆卷理科第20题第（1）问]
+\begin{example}[2014年重庆卷理科第20题第（1）问]\label{q:calculus-example-013}
 \label{ex:calculus-chongqing-even-derivative}
 设\(f(x)=ae^{2x}-be^{-2x}-cx\)，其中\(a,b,c\in\mathbb R\)。已知\(f'\)为偶函数，且曲线在\((0,f(0))\)处的切线斜率为\(4-c\)，求\(a,b\)。
 \end{example}
@@ -256,7 +256,7 @@
 \end{equation*}
 代入切线方程并利用切点在椭圆上，就还原第四章的\(x_0x/a^2+y_0y/b^2=1\)。这里先由显式分支确认局部可导性，再利用原方程简化计算。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-014}
 在双曲线\(x^2/4-y^2=1\)的点\((2\sqrt2,1)\)附近求\(dy/dx\)，并确定该点处的切线。再用\(y\)作为自变量，说明圆在\((R,0)\)处的切线方向。
 \end{example}
 
@@ -283,7 +283,7 @@
 \]
 若切向量的横分量为零，向量方程直接给出竖直切线 \(x=\varphi(t_0)\)。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-015}
 求椭圆 \(x=a\cos t\)、\(y=b\sin t\) 在 \(t=\pi/4\) 和 \(t=0\) 处的切线。再将参数换为 \(t=2s\)，比较对应位置的切向量与切线。
 \end{example}
 
@@ -300,40 +300,40 @@
 这种先取对数再求导的方法，称为{\heiti{}对数求导法}。它也适合整理若干正因子的乘积。
 
 \newpage
-\begin{exercise}[本节习题]
+\begin{exercise}[本节习题]\label{q:group-5-6}
 \mbox{}\par\nobreak
 
-（1）求导：\(x^2e^{-x}\)，\(\sin(x^2)\)，\(\sin^2x\)，\(\ln(\ln x)\)，\(\arctan\sqrt x\)。
+\exerciseitem{calculus-exercise-05-01}求导：\(x^2e^{-x}\)，\(\sin(x^2)\)，\(\sin^2x\)，\(\ln(\ln x)\)，\(\arctan\sqrt x\)。
 
-（2）设\(y=(1+x^2)^{\sin x}\)，用指数表示和对数求导两种方法求导。
+\exerciseitem{calculus-exercise-05-02}设\(y=(1+x^2)^{\sin x}\)，用指数表示和对数求导两种方法求导。
 
-（3）设\(f\)可导，求\(f(x^2+1)\)及\([f(x)]^2\)的导数。两式中的\(f'\)分别在哪里取值？
+\exerciseitem{calculus-exercise-05-03}设\(f\)可导，求\(f(x^2+1)\)及\([f(x)]^2\)的导数。两式中的\(f'\)分别在哪里取值？
 
-（4）设\(f(1)=2\)、\(f'(1)=3\)，且\(f\)在\(1\)附近有可导反函数\(g\)。求\(g'(2)\)及\(\left.\frac d{dx}g(x^2+1)\right|_{x=1}\)。
+\exerciseitem{calculus-exercise-05-04}设\(f(1)=2\)、\(f'(1)=3\)，且\(f\)在\(1\)附近有可导反函数\(g\)。求\(g'(2)\)及\(\left.\frac d{dx}g(x^2+1)\right|_{x=1}\)。
 
-（5）设 \(\vec r(t)=(x(t),y(t))\)。换参 \(t=u(s)\) 后，用链式法则求新导向量。对抛物线 \(\vec r(t)=(t,t^2)\) 取 \(t=s^3\)，说明为何新导向量在原点为零，而切线仍是水平的。
+\exerciseitem{calculus-exercise-05-05}设 \(\vec r(t)=(x(t),y(t))\)。换参 \(t=u(s)\) 后，用链式法则求新导向量。对抛物线 \(\vec r(t)=(t,t^2)\) 取 \(t=s^3\)，说明为何新导向量在原点为零，而切线仍是水平的。
 
-（6）设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x^2\sin(1/x)\)。求\(f'\)，并判断\(f'\)在原点是否连续。
+\exerciseitem{calculus-exercise-05-06}设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x^2\sin(1/x)\)。求\(f'\)，并判断\(f'\)在原点是否连续。
 
-（7）（2013年广东卷理科第10题）若曲线\(y=kx+\ln x\)在点\((1,k)\)处的切线平行于\(x\)轴，求\(k\)。
+\exerciseitem{calculus-exercise-05-07}（2013年广东卷理科第10题）若曲线\(y=kx+\ln x\)在点\((1,k)\)处的切线平行于\(x\)轴，求\(k\)。
 
-（8）（2024年全国甲卷文科第7题改编）设\(f(x)=(e^x+2\sin x)/(1+x^2)\)。求曲线\(y=f(x)\)在点\((0,1)\)处的切线与两坐标轴所围成的三角形面积。
+\exerciseitem{calculus-exercise-05-08}（2024年全国甲卷文科第7题改编）设\(f(x)=(e^x+2\sin x)/(1+x^2)\)。求曲线\(y=f(x)\)在点\((0,1)\)处的切线与两坐标轴所围成的三角形面积。
 
-（9）（2024年新课标I卷第13题）若曲线\(y=e^x+x\)在点\((0,1)\)处的切线也是曲线\(y=\ln(x+1)+a\)的切线，求\(a\)。
+\exerciseitem{calculus-exercise-05-09}（2024年新课标I卷第13题）若曲线\(y=e^x+x\)在点\((0,1)\)处的切线也是曲线\(y=\ln(x+1)+a\)的切线，求\(a\)。
 
-（10）设\(y=x^2\sqrt{1+x^2}/(1+x)^3\)，\(x>0\)。用对数求导法求\(y'/y\)，再求\(y'(1)\)。比较这种方法与直接使用乘积、商法则的计算。
+\exerciseitem{calculus-exercise-05-10}设\(y=x^2\sqrt{1+x^2}/(1+x)^3\)，\(x>0\)。用对数求导法求\(y'/y\)，再求\(y'(1)\)。比较这种方法与直接使用乘积、商法则的计算。
 
-（11）由双曲函数的指数表达式求\((\tanh x)'\)、\((\coth x)'\)。再对恒等式\(\cosh^2x-\sinh^2x=1\)求导，核对\(\sinh x\)、\(\cosh x\)的导数公式。
+\exerciseitem{calculus-exercise-05-11}由双曲函数的指数表达式求\((\tanh x)'\)、\((\coth x)'\)。再对恒等式\(\cosh^2x-\sinh^2x=1\)求导，核对\(\sinh x\)、\(\cosh x\)的导数公式。
 
-（12）（2012年新课标卷文科第13题）求曲线\(y=x(3\ln x+1)\)在点\((1,1)\)处的切线方程。
+\exerciseitem{calculus-exercise-05-12}（2012年新课标卷文科第13题）求曲线\(y=x(3\ln x+1)\)在点\((1,1)\)处的切线方程。
 
-（13）（2013年福建卷理科第17题第（1）问）设\(f(x)=x-2\ln x\)，求曲线在\((1,f(1))\)处的切线方程。
+\exerciseitem{calculus-exercise-05-13}（2013年福建卷理科第17题第（1）问）设\(f(x)=x-2\ln x\)，求曲线在\((1,f(1))\)处的切线方程。
 
-（14）（2013年新课标I卷理科第21题第（1）问）设\(f(x)=x^2+ax+b\)、\(g(x)=e^x(cx+d)\)。两曲线都过\(P=(0,2)\)，且在该点有相同的切线\(y=4x+2\)，求\(a,b,c,d\)。
+\exerciseitem{calculus-exercise-05-14}（2013年新课标I卷理科第21题第（1）问）设\(f(x)=x^2+ax+b\)、\(g(x)=e^x(cx+d)\)。两曲线都过\(P=(0,2)\)，且在该点有相同的切线\(y=4x+2\)，求\(a,b,c,d\)。
 
-（15）由\(x^2+xy+y^2=3\)确定经过\((1,1)\)的局部可导曲线，求该点处的切线与法线。再用隐式求导计算椭圆\(x^2/a^2+y^2/b^2=1\)在\(y\ne0\)处的斜率，与参数求导核对。
+\exerciseitem{calculus-exercise-05-15}由\(x^2+xy+y^2=3\)确定经过\((1,1)\)的局部可导曲线，求该点处的切线与法线。再用隐式求导计算椭圆\(x^2/a^2+y^2/b^2=1\)在\(y\ne0\)处的斜率，与参数求导核对。
 
-（16）设可导函数\(f\)满足\(f(2x)=2f(x)\)，对等式求导。再设\(f\)在零点可导，利用\(f(x)=2^nf(x/2^n)\)证明\(f(x)=f'(0)x\)。
+\exerciseitem{calculus-exercise-05-16}设可导函数\(f\)满足\(f(2x)=2f(x)\)，对等式求导。再设\(f\)在零点可导，利用\(f(x)=2^nf(x/2^n)\)证明\(f(x)=f'(0)x\)。
 \end{exercise}
 \endgroup
 
@@ -355,14 +355,14 @@
 
 这个结构还说明，求导时引入中间变量不会改变最终的线性主部，但各主部必须在正确的基点复合。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-7}
 \mbox{}\par\nobreak
 
-（1）设\(f(u)=u^2\)、\(g(x)=1+x^3\)。分别求\(g\)在\(1\)处、\(f\)在\(g(1)\)处的线性主部，再复合得到\(f\circ g\)在\(1\)处的线性主部。
+\exerciseitem{calculus-exercise-06-01}设\(f(u)=u^2\)、\(g(x)=1+x^3\)。分别求\(g\)在\(1\)处、\(f\)在\(g(1)\)处的线性主部，再复合得到\(f\circ g\)在\(1\)处的线性主部。
 
-（2）设平面可逆线性变换\(A\)作用在参数曲线\(r(t)\)上。由一次近似证明，像曲线的切向量为\(Ar'(t)\)，并与第四章仿射变换保持切线的结论联系起来。
+\exerciseitem{calculus-exercise-06-02}设平面可逆线性变换\(A\)作用在参数曲线\(r(t)\)上。由一次近似证明，像曲线的切向量为\(Ar'(t)\)，并与第四章仿射变换保持切线的结论联系起来。
 
-（3）设\(f(a)=a\)、\(f'(a)=\lambda\)，记\(F_n\)为\(f\)与自身复合\(n\)次所得的函数。求\(F_n\)在\(a\)处的线性主部，并说明不动点条件在复合中的作用。
+\exerciseitem{calculus-exercise-06-03}设\(f(a)=a\)、\(f'(a)=\lambda\)，记\(F_n\)为\(f\)与自身复合\(n\)次所得的函数。求\(F_n\)在\(a\)处的线性主部，并说明不动点条件在复合中的作用。
 
-（4）设\(f(a)=a\)、\(f'(a)\ne0\)，且\(f\)在\(a\)附近有可导反函数\(g\)。用线性主部的加法与求逆证明\(|(f+g)'(a)|\ge2\)，并确定等号成立的条件。
+\exerciseitem{calculus-exercise-06-04}设\(f(a)=a\)、\(f'(a)\ne0\)，且\(f\)在\(a\)附近有可导反函数\(g\)。用线性主部的加法与求逆证明\(|(f+g)'(a)|\ge2\)，并确定等号成立的条件。
 \end{exercise}

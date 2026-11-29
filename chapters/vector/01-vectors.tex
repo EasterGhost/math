@@ -62,7 +62,7 @@
 
 定义向量的差为\(\vec a-\vec b=\vec a+(-\vec b)\)，于是\((\vec a-\vec b)+\vec b=\vec a\)。若\(\vec{OA}=\vec a,\vec{OB}=\vec b\)，则\(\vec a-\vec b=\vec{BA}\)。
 
-\begin{example}\label{ex:vector-addition-simplify}
+\begin{example}\label{ex:vector-addition-simplify}\label{q:vector-vector-addition}
 设\(O,A,B,C,D\)为任意五点。将下列各式化为单个向量，并用有向线段说明结果。计算时，哪些向量需要先平移或反向？
 
 （1）\(\vec{AB}+\vec{BC}+\vec{CD}\)；\quad
@@ -93,13 +93,13 @@
 
 由数乘的定义还知，两个向量平行，当且仅当其中一个可以写成另一个的实数倍。长度为1的向量称为{\heiti 单位向量}；当\(\vec a\ne\vec0\)时，\(\vec a/|\vec a|\)就是与它同向的单位向量。
 
-\begin{example}\label{ex:vector-division-centroid}
+\begin{example}\label{ex:vector-division-centroid}\label{q:vector-division-centroid}
 设\(\triangle ABC\)，任取点\(O\)。若\(\vec{AP}=t\vec{AB}\)，用\(\vec{OA},\vec{OB}\)表示\(\vec{OP}\)，并确定\(P\)在线段\(AB\)上时\(t\)的范围。
 
 据此分别表示\(AB\)的中点\(M\)与\(\triangle ABC\)的重心\(G\)的位置向量，并说明改变起点\(O\)后，这些关系为什么仍然成立。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:vector-angle-bisector}
 （1）已知\(\triangle ABC\)及其两边长\(|AB|,|AC|\)。怎样用向量的语言描述：点\(P\)在\(\angle BAC\)的角平分线上。
 
 （2）\(O\)是平面上一定点，\(A,B,C\)是平面上不共线的三个点，动点\(P\)满足
@@ -158,21 +158,21 @@
 对非零\(\vec c\)，取\(\vec e=\vec c/|\vec c|\)，有\(\vec a\cdot\vec c=|\vec c|p_{\vec e}(\vec a)\)。代入上述两式，并利用交换律，即得分配律与数乘关系。
 \end{proof}
 
-\begin{example}
+\begin{example}\label{q:vector-dot-calculation}
 已知\(|\vec a|=2,|\vec b|=3\)，两向量夹角为\(\pi/3\)。求\(|\vec a+\vec b|\)、\(|2\vec a-\vec b|\)及\((\vec a+\vec b)\cdot(2\vec a-\vec b)\)。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:vector-cosine-law}
 对任意向量\(\vec a,\vec b\)，证明\((\vec a-\vec b)^2=\vec a^{\,2}+\vec b^{\,2}-2\vec a\cdot\vec b\)，并对\(\vec a,\vec b\)不平行的情形解释这个公式的几何意义。
 \end{example}
 
 {\kaiti 思考\quad 上述平方展开使用了哪些运算律？}
 
-\begin{example}
+\begin{example}\label{q:vector-orthogonal-diagonals}
 设\(A,B,C,D\)是三维空间中不重合的任意四点。求证：\(AC\perp BD\)当且仅当\(|AB|^2+|CD|^2=|BC|^2+|DA|^2\)。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:vector-tetrahedron-equal-edges}
 \(ABCD\)是四面体，\(\angle BAC=\angle ACD\)，\(\angle ABD=\angle BDC\)。求证：\(|AB|=|CD|\)。
 \end{example}
 
@@ -200,7 +200,7 @@
 \end{minipage}
 \end{center}
 
-\begin{example}
+\begin{example}\label{q:vector-change-geometric-basis}
 设\(\vec e_1,\vec e_2\)是平面的一组基，\(\vec f_1=\vec e_1+\vec e_2,\vec f_2=\vec e_1-\vec e_2\)。证明\(\vec f_1,\vec f_2\)也是一组基，并分别求\(\vec a=3\vec e_1+\vec e_2\)在这两组基下的坐标。
 \end{example}
 
@@ -237,34 +237,34 @@
 固定原点\(O\)，以\(\vec{OP}\)的坐标作为点\(P\)的坐标。由\(\vec{AB}=\vec{OB}-\vec{OA}\)，向量坐标由终点与起点坐标逐项相减得到，再取模即得两点间的距离。
 
 
-\begin{exercise}
+\begin{exercise}\label{q:group-3-1}
 \mbox{}\par\nobreak
 
-（1）设\(\vec a=2\vec e_1-\vec e_2,\vec b=\vec e_1+3\vec e_2\)，其中\(\vec e_1,\vec e_2\)不共线。求\(3\vec a-2\vec b\)在基\((\vec e_1,\vec e_2)\)下的坐标，并求使\(\vec a+t\vec b\)与\(\vec e_1\)平行的\(t\)。
+\exerciseitem{vector-basis-combination}设\(\vec a=2\vec e_1-\vec e_2,\vec b=\vec e_1+3\vec e_2\)，其中\(\vec e_1,\vec e_2\)不共线。求\(3\vec a-2\vec b\)在基\((\vec e_1,\vec e_2)\)下的坐标，并求使\(\vec a+t\vec b\)与\(\vec e_1\)平行的\(t\)。
 
-（2）\(M,N\)分别为\(\triangle ABC\)的边\(AB,AC\)的中点。用\(\vec{AB},\vec{AC}\)表示\(\vec{MN}\)，证明\(MN\parallel BC\)且\(|MN|=|BC|/2\)。
+\exerciseitem{vector-midpoint-theorem}\(M,N\)分别为\(\triangle ABC\)的边\(AB,AC\)的中点。用\(\vec{AB},\vec{AC}\)表示\(\vec{MN}\)，证明\(MN\parallel BC\)且\(|MN|=|BC|/2\)。
 
-（3）已知\(|\vec a|=|\vec b|=1\)、\(\vec a\cdot\vec b=1/2\)。求使\((\vec a+t\vec b)\perp(\vec a-\vec b)\)的\(t\)，并求此时\(|\vec a+t\vec b|\)。
+\exerciseitem{vector-perpendicular-parameter}已知\(|\vec a|=|\vec b|=1\)、\(\vec a\cdot\vec b=1/2\)。求使\((\vec a+t\vec b)\perp(\vec a-\vec b)\)的\(t\)，并求此时\(|\vec a+t\vec b|\)。
 
-（4）设\(A,B,C\)为实数，\(A,B\)不全为0，求方程\(Ax+By+C=0\)的图像。
+\exerciseitem{vector-line-equation}设\(A,B,C\)为实数，\(A,B\)不全为0，求方程\(Ax+By+C=0\)的图像。
 
-（5）已知直线\(l_1:A_1x+B_1y+C_1=0\)、\(l_2:A_2x+B_2y+C_2=0\)。求两直线的夹角\(\theta\)及\(l_1\perp l_2\)的充分必要条件。
+\exerciseitem{vector-line-angle-normal}已知直线\(l_1:A_1x+B_1y+C_1=0\)、\(l_2:A_2x+B_2y+C_2=0\)。求两直线的夹角\(\theta\)及\(l_1\perp l_2\)的充分必要条件。
 
-（6）已知直线\(l_1,l_2\)的斜率分别为\(k_1,k_2\)，求两直线的夹角\(\theta\)及\(l_1\perp l_2\)的充分必要条件。
+\exerciseitem{vector-line-angle-slope}已知直线\(l_1,l_2\)的斜率分别为\(k_1,k_2\)，求两直线的夹角\(\theta\)及\(l_1\perp l_2\)的充分必要条件。
 
-（7）设\(\alpha\)为任意角、\(n\)为正整数。化简\(\dfrac{\sum_{k=1}^n\sin k\alpha}{\sum_{k=1}^n\cos k\alpha}\)（分母不为0）。
+\exerciseitem{vector-trig-sum-ratio}设\(\alpha\)为任意角、\(n\)为正整数。化简\(\dfrac{\sum_{k=1}^n\sin k\alpha}{\sum_{k=1}^n\cos k\alpha}\)（分母不为0）。
 \end{exercise}
 
-\begin{exercise}
+\begin{exercise}\label{q:vector-cube-angles}
 \mbox{}\par\nobreak
 
 \noindent\begin{minipage}[t]{.58\linewidth}
 \setlength{\parskip}{6pt}
 已知正方体\(ABCD-A'B'C'D'\)如图\ref{fig:vector-cube}，求：
 
-（1）直线\(AB\)与平面\(BDA'\)所成的角；
+\exerciseitem{group-3-2-part-1}直线\(AB\)与平面\(BDA'\)所成的角；
 
-（2）平面\(A'B'CD\)与\(BDD'B'\)的夹角。
+\exerciseitem{group-3-2-part-2}平面\(A'B'CD\)与\(BDD'B'\)的夹角。
 \end{minipage}\hfill
 \begin{minipage}[t]{.34\linewidth}
 \centering
@@ -286,7 +286,7 @@
 \]
 这里 \(x,y\) 是两个实值函数，称为这组基下的{\heiti 分量函数}。换一组基，分量函数可以改变，它们所表示的向量仍是同一个。
 
-\begin{example}\label{ex:vector-position-segment}
+\begin{example}\label{ex:vector-position-segment}\label{q:vector-position-segment}
 设 \(A,B\) 是两个不同的点，位置向量分别为 \(\vec a,\vec b\)。令 \(\vec r(t)=\vec a+t(\vec b-\vec a)\)，\(\vec s(t)=\vec r(t^2)\)，其中 \(0\leq t\leq 1\)。两个动点的轨迹是否相同？它们何时经过线段 \(AB\) 的中点？
 \end{example}
 
@@ -304,12 +304,12 @@
 \]
 可知，\(\vec r(t)\to\vec c\) 当且仅当 \(x(t)\to a\) 且 \(y(t)\to b\)。因此，向量值函数的极限可以逐分量求出。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-3-3}
 \mbox{}\par\nobreak
 
-（1）时刻 \(t\in[0,1]\)，甲、乙的位置向量分别为 \((t,t)\)、\((1-t,t)\)。丙比乙晚半个时间单位出发，其余运动过程相同。求三者轨迹的交点，判断甲分别能否与乙、丙在该点相遇。
+\exerciseitem{vector-position-meeting}时刻 \(t\in[0,1]\)，甲、乙的位置向量分别为 \((t,t)\)、\((1-t,t)\)。丙比乙晚半个时间单位出发，其余运动过程相同。求三者轨迹的交点，判断甲分别能否与乙、丙在该点相遇。
 
-（2）设 \(\vec r(t)=(t,t^2)\)。当 \(t\to0\) 时，\(\vec r(t)\to\vec0\)。从原点指向动点的单位向量是否也有极限？
+\exerciseitem{vector-position-direction-limit}设 \(\vec r(t)=(t,t^2)\)。当 \(t\to0\) 时，\(\vec r(t)\to\vec0\)。从原点指向动点的单位向量是否也有极限？
 \end{exercise}
 
 \newpage

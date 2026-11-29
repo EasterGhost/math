@@ -13,16 +13,16 @@
 \end{definition}
 所以证明 \(A=B\)，可以分别证明 \(A\subseteq B\) 和 \(B\subseteq A\)。元素的次序和书写次数均不改变集合，如 \(\{1,2\}=\{2,1,2\}\)。没有元素的集合叫作{\heiti{}空集}，记为 \(\varnothing\)。它是每个集合的子集，因为其中没有一个元素能够违反包含关系。注意 \(1\in\{1,2\}\) 说的是元素的归属，\(\{1\}\subseteq\{1,2\}\) 说的是两个集合的包含关系。
 
-\begin{example}
+\begin{example}\label{q:sets-logic-1-0}
 写出所有既是整数又满足 \(x^2<5\) 的数。若把“整数”改为“实数”，所得集合还相同吗？
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-A-1}
 \mbox{}\par\nobreak
 
-（1）设 \(A=\{x\in\mathbb Z:x=2k+1,\ k\in\mathbb Z\}\)，\(B=\{x\in\mathbb Z:x=2k-1,\ k\in\mathbb Z\}\)。证明 \(A=B\)。
+\exerciseitem{sets-logic-1-1}设 \(A=\{x\in\mathbb Z:x=2k+1,\ k\in\mathbb Z\}\)，\(B=\{x\in\mathbb Z:x=2k-1,\ k\in\mathbb Z\}\)。证明 \(A=B\)。
 
-（2）列出 \(\{0,1\}\) 的全部子集。其中哪些以 \(0\) 为元素？
+\exerciseitem{sets-logic-1-2}列出 \(\{0,1\}\) 的全部子集。其中哪些以 \(0\) 为元素？
 \end{exercise}
 
 \section{集合的运算}
@@ -40,16 +40,16 @@
 
 还有一种不同的运算。分别取 \(a\in A,b\in B\)，把两者依次配成有序对 \((a,b)\)。所有这样的有序对组成的集合称为{\heiti{}笛卡尔积} \(A\times B\)。平面直角坐标系中的坐标对全体便是 \(\mathbb R\times\mathbb R\)；交换两个坐标一般会得到另一个点。
 
-\begin{example}
+\begin{example}\label{q:sets-logic-2-0}
 设 \(A=(-2,1]\)，\(B=[1,3)\)。求 \(A\cap B,\ A\cup B,\ A\setminus B\)，并说明 \(1\) 在三个集合中分别是否出现。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-A-2}
 \mbox{}\par\nobreak
 
-（1）设 \(A,B\subseteq\Omega\)。证明 \(\Omega\setminus(A\cap B)=(\Omega\setminus A)\cup(\Omega\setminus B)\)。
+\exerciseitem{sets-logic-2-1}设 \(A,B\subseteq\Omega\)。证明 \(\Omega\setminus(A\cap B)=(\Omega\setminus A)\cup(\Omega\setminus B)\)。
 
-（2）设 \(A=\{0,1\}\)，\(B=\{1,2\}\)。列出 \(A\times B\) 的元素，并求 \((A\times B)\cap(B\times A)\)。
+\exerciseitem{sets-logic-2-2}设 \(A=\{0,1\}\)，\(B=\{1,2\}\)。列出 \(A\times B\) 的元素，并求 \((A\times B)\cap(B\times A)\)。
 \end{exercise}
 
 \section{命题与条件}
@@ -64,16 +64,16 @@
 
 交换前提和结论得到{\heiti{}逆命题} \(Q\Rightarrow P\)，未必与原命题同真同假。所有 \(4\) 的倍数都是偶数，但偶数 \(2\) 不是 \(4\) 的倍数。若同时否定前提和结论再交换位置，得到{\heiti{}逆否命题} \(\neg Q\Rightarrow\neg P\)。它与原命题等价，因为让两者不成立所需的反例完全相同：\(P\) 真而 \(Q\) 假。
 
-\begin{example}
+\begin{example}\label{q:sets-logic-3-0}
 设 \(x\) 为实数。“\(x>1\)”是“\(x^2>1\)”的什么条件？增加对 \(x\) 的范围限制，使两者等价。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-A-3}
 \mbox{}\par\nobreak
 
-（1）设 \(a,b\) 是整数。写出“若 \(a+b\) 是奇数，则 \(a,b\) 中至少一个是奇数”的逆命题与逆否命题，并判断真假。
+\exerciseitem{sets-logic-3-1}设 \(a,b\) 是整数。写出“若 \(a+b\) 是奇数，则 \(a,b\) 中至少一个是奇数”的逆命题与逆否命题，并判断真假。
 
-（2）对于两个集合 \(A,B\)，证明 \(A\subseteq B\) 的一个充要条件是 \(A\cap B=A\)。
+\exerciseitem{sets-logic-3-2}对于两个集合 \(A,B\)，证明 \(A\subseteq B\) 的一个充要条件是 \(A\cap B=A\)。
 \end{exercise}
 
 \section{量词}
@@ -81,7 +81,7 @@
 
 量词涉及哪一范围，也是命题的一部分。例如，“存在 \(x\) 使 \(x^2=2\)”在整数集中为假，在实数集中为真。几个量词连用时，要从左向右读：后选的量可以依赖先给的量，先选的量必须对后面的选择都有效。
 
-\begin{example}
+\begin{example}\label{q:sets-logic-4-0}
 比较“每个整数都有比它大的整数”和“有一个整数比所有整数都大”。用量词写出两句话，并分别判断真假。
 \end{example}
 
@@ -94,11 +94,11 @@
 
 学到第一章的式\eqref{eq:analysis-sequence-limit-definition}时，可以再用一次这个规则。数列收敛于 \(a\)，要求对每个 \(\varepsilon>0\) 都能选定 \(N\)，使所有 \(n>N\) 都满足 \(|a_n-a|<\varepsilon\)。它的否定是：存在一个固定的 \(\varepsilon_0>0\)，无论给出多大的 \(N\)，总能找到某个 \(n>N\)，使 \(|a_n-a|\geq\varepsilon_0\)。改变的是量词和末尾的不等式，\(N\) 与 \(n\) 的选择顺序始终相同。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-A-4}
 \mbox{}\par\nobreak
 
-（1）写出“对每个实数 \(x\)，都有 \(x^2\geq x\)”的否定，并给出一个使否定成立的数。
+\exerciseitem{sets-logic-4-1}写出“对每个实数 \(x\)，都有 \(x^2\geq x\)”的否定，并给出一个使否定成立的数。
 
-（2）已知整数集 \(S\) 非空。用量词写出“\(S\) 有最大元素”，再把它的否定译成一句话。
+\exerciseitem{sets-logic-4-2}已知整数集 \(S\) 非空。用量词写出“\(S\) 有最大元素”，再把它的否定译成一句话。
 \end{exercise}
 \endgroup

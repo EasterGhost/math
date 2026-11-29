@@ -26,7 +26,7 @@
 
 因此，可导函数的内点极值一定出现在驻点。但\(x^3\)在原点导数为零，附近却有比\(0\)大和比\(0\)小的函数值，故驻点未必是极值点。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-016}
 比较\(x^2\)、\(x^3\)与\(|x|\)在原点的极值和可导性。再考察\(f(x)=x\)在\([0,1]\)上的最值，说明驻点条件为什么不能替代端点比较。
 \end{example}
 
@@ -42,7 +42,7 @@
 
 两个端点同高，区间内的图像若发生变化，就必在内部达到比端点更高或更低的位置。最值定理保证这个高度可以取到，可导性则使相应切线水平。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-017}
 对\(f(x)=x^3-x\)，在\([-1,1]\)上求Rolle定理所保证的点。再考察\(|x|\)在\([-1,1]\)上的情形，说明可导条件的作用。
 \end{example}
 
@@ -80,7 +80,7 @@ Rolle定理也能比较函数零点与导函数零点：任意两个不同零点
 
 这里的\(\xi\)通常随端点改变。应用定理不必求出\(\xi\)，也不要求导函数连续。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-018}
 不求\(\sqrt{101}\)的精确值，利用\(\sqrt x\)在\([100,101]\)上的中值定理，给出\(\sqrt{101}-10\)的上下界。与在\(100\)处作一次近似比较。
 \end{example}
 
@@ -113,7 +113,7 @@ Rolle定理也能比较函数零点与导函数零点：任意两个不同零点
 
 若车沿曲线从 \(A\) 驶到 \(B\)，同样可以估计位移的大小。取从 \(A\) 指向 \(B\) 的单位向量 \(\vec e\)，将位置投影到这一方向，记 \(s(t)=\vec r(t)\cdot\vec e\)。由上节的求导法则，\(|s'(t)|=|\vec r\,'(t)\cdot\vec e|\le V\)。从出发到到达，投影的增量恰是 \(|AB|\)，故用时仍至少为 \(|AB|/V\)。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-019}
 对\(x>0\)，证明
 \begin{equation*}
  \frac{x}{1+x}<\ln(1+x)<x.
@@ -121,11 +121,11 @@ Rolle定理也能比较函数零点与导函数零点：任意两个不同零点
 再设\(f'(x)=2x\)、\(f(1)=3\)，确定\(f\)。
 \end{example}
 
-\begin{example}[2024年北京卷第20题第（2）问改编]
+\begin{example}[2024年北京卷第20题第（2）问改编]\label{q:calculus-example-020}
 设\(f(x)=x+k\ln(1+x)\)，\(k\ne0\)。证明对任意\(t>0\)，曲线在\((t,f(t))\)处的切线都不经过原点。尝试用\(\ln(1+x)\)的中值定理解释这一结论。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-021}
 设\(f'=f\)，证明\(e^{-x}f(x)\)为常数；若再给定\(f(0)=1\)，确定\(f\)。
 \end{example}
 
@@ -133,41 +133,41 @@ Rolle定理也能比较函数零点与导函数零点：任意两个不同零点
 \setlength{\parskip}{3.5pt}
 \setlength{\abovedisplayskip}{10pt}
 \setlength{\belowdisplayskip}{10pt}
-\begin{exercise}[本节习题]
+\begin{exercise}[本节习题]\label{q:group-5-8}
 \mbox{}\par\nobreak
 
-（1）证明\(|\arctan x-\arctan y|\le|x-y|\)。
+\exerciseitem{calculus-exercise-07-01}证明\(|\arctan x-\arctan y|\le|x-y|\)。
 
-（2）设\(f\)在\([0,1]\)连续、内部可导，且\(f(0)=0\)、\(1\le f'(x)\le2\)。估计\(f(1)\)及\(f(3/4)-f(1/4)\)。
+\exerciseitem{calculus-exercise-07-02}设\(f\)在\([0,1]\)连续、内部可导，且\(f(0)=0\)、\(1\le f'(x)\le2\)。估计\(f(1)\)及\(f(3/4)-f(1/4)\)。
 
-（3）证明\(e^x=1+x\)只有一个实根。可先用Rolle定理控制根数，再判断函数值。
+\exerciseitem{calculus-exercise-07-03}证明\(e^x=1+x\)只有一个实根。可先用Rolle定理控制根数，再判断函数值。
 
-（4）若\(f\)在\(\mathbb R\)上可导且有周期\(T>0\)，证明任意长度为\(T\)的开区间内至少有一个\(f'\)的零点。
+\exerciseitem{calculus-exercise-07-04}若\(f\)在\(\mathbb R\)上可导且有周期\(T>0\)，证明任意长度为\(T\)的开区间内至少有一个\(f'\)的零点。
 
-（5）设\(f\)在\(\mathbb R\)上可导。证明：\(f'\)为偶函数，当且仅当\(f(x)-f(0)\)为奇函数；\(f'\)为奇函数，当且仅当\(f\)为偶函数。结合例\ref{ex:calculus-chongqing-even-derivative}，说明函数值\(f(0)\)的作用。
+\exerciseitem{calculus-exercise-07-05}设\(f\)在\(\mathbb R\)上可导。证明：\(f'\)为偶函数，当且仅当\(f(x)-f(0)\)为奇函数；\(f'\)为奇函数，当且仅当\(f\)为偶函数。结合例\ref{ex:calculus-chongqing-even-derivative}，说明函数值\(f(0)\)的作用。
 
-（6）对\(0<a<b\)，证明\(\dfrac{b-a}{b}<\ln\dfrac ba<\dfrac{b-a}{a}\)，并据此估计\(\ln\dfrac{101}{100}\)。
+\exerciseitem{calculus-exercise-07-06}对\(0<a<b\)，证明\(\dfrac{b-a}{b}<\ln\dfrac ba<\dfrac{b-a}{a}\)，并据此估计\(\ln\dfrac{101}{100}\)。
 
-（7）设\(f\)在\([a,b]\)上连续、内部可导，且\(|f'|\le K\)。若\(f(a)=f(b)=0\)，证明
+\exerciseitem{calculus-exercise-07-07}设\(f\)在\([a,b]\)上连续、内部可导，且\(|f'|\le K\)。若\(f(a)=f(b)=0\)，证明
 \begin{equation*}
  |f(x)|\le K\min\{x-a,b-x\}\le\frac{K(b-a)}2\qquad(x\in[a,b]).
 \end{equation*}
 
-（8）设区间\(I\)上\(f'\ge m>0\)，且\(f(\alpha)=0\)。证明\(|x-\alpha|\le|f(x)|/m\)（\(x\in I\)），并解释它对估计近似根误差的作用。
+\exerciseitem{calculus-exercise-07-08}设区间\(I\)上\(f'\ge m>0\)，且\(f(\alpha)=0\)。证明\(|x-\alpha|\le|f(x)|/m\)（\(x\in I\)），并解释它对估计近似根误差的作用。
 
-（9）（2013年北京卷理科第18题第（2）问）曲线\(y=\ln x/x\)在\((1,0)\)处的切线为\(y=x-1\)。证明除切点外，曲线都位于这条直线的下方。可先用中值定理比较\(\ln x\)与\(x-1\)。
+\exerciseitem{calculus-exercise-07-09}（2013年北京卷理科第18题第（2）问）曲线\(y=\ln x/x\)在\((1,0)\)处的切线为\(y=x-1\)。证明除切点外，曲线都位于这条直线的下方。可先用中值定理比较\(\ln x\)与\(x-1\)。
 
-（10）设\(f\)在\([a,b]\)上连续、内部可导，且有三个不同零点。证明\(f'\)至少有两个不同零点。若\(f'\)也可导，证明它的导函数至少有一个零点。
+\exerciseitem{calculus-exercise-07-10}设\(f\)在\([a,b]\)上连续、内部可导，且有三个不同零点。证明\(f'\)至少有两个不同零点。若\(f'\)也可导，证明它的导函数至少有一个零点。
 
-（11）设\(f\)在\([0,1]\)上连续、内部可导，且\(f(0)=f(1)=0\)、\(f(1/2)=1\)。证明存在\(u\in(0,1/2)\)、\(v\in(1/2,1)\)，使\(f'(u)-f'(v)=4\)。
+\exerciseitem{calculus-exercise-07-11}设\(f\)在\([0,1]\)上连续、内部可导，且\(f(0)=f(1)=0\)、\(f(1/2)=1\)。证明存在\(u\in(0,1/2)\)、\(v\in(1/2,1)\)，使\(f'(u)-f'(v)=4\)。
 
-（12）设\(f\)在\([0,1]\)上连续、内部可导，且\(f(0)=0\)、\(f(1)=1\)。证明存在\(\xi\in(0,1)\)，使\(f'(\xi)=2\xi\)。说明应先从\(f\)中减去哪个函数，再使用Rolle定理。
+\exerciseitem{calculus-exercise-07-12}设\(f\)在\([0,1]\)上连续、内部可导，且\(f(0)=0\)、\(f(1)=1\)。证明存在\(\xi\in(0,1)\)，使\(f'(\xi)=2\xi\)。说明应先从\(f\)中减去哪个函数，再使用Rolle定理。
 
-（13）设\(f\)将\([0,1]\)映入自身，在该区间连续、内部可导，且\(|f'|\le q<1\)。证明方程\(f(x)=x\)有且只有一个解，分别指出连续性与导数上界的作用。
+\exerciseitem{calculus-exercise-07-13}设\(f\)将\([0,1]\)映入自身，在该区间连续、内部可导，且\(|f'|\le q<1\)。证明方程\(f(x)=x\)有且只有一个解，分别指出连续性与导数上界的作用。
 
-（14）设\(f\)在\([0,1]\)上连续、内部可导，两端的函数值为零。证明存在\(\xi\in(0,1)\)，使\(f'(\xi)=f(\xi)\)。
+\exerciseitem{calculus-exercise-07-14}设\(f\)在\([0,1]\)上连续、内部可导，两端的函数值为零。证明存在\(\xi\in(0,1)\)，使\(f'(\xi)=f(\xi)\)。
 
-（15）若区间上\(f'\ne0\)，证明\(f\)至多有一个零点。
+\exerciseitem{calculus-exercise-07-15}若区间上\(f'\ne0\)，证明\(f\)至多有一个零点。
 \end{exercise}
 
 \endgroup
@@ -211,18 +211,18 @@ Rolle定理也能比较函数零点与导函数零点：任意两个不同零点
 
 这个证明也给出一种构造方式：要让导数等于\(\lambda\)，就从函数中减去斜率为\(\lambda\)的直线，再寻找内部极值。导数的取值问题由此转成了原函数的极值问题。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-022}
 一个函数在零点左侧恒为\(-1\)，右侧恒为\(1\)。无论怎样规定它在零点的值，它能否成为某个可导函数在整个区间上的导函数？与\(x^2\sin(1/x)\)的导函数比较。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-9}
 \mbox{}\par\nobreak
 
-（1）设\(f(x)=e^x-1\)（\(x<0\)），\(f(x)=ax\)（\(x\ge0\)）。分别用差商与导数极限定理，求\(f\)在零点可导的条件。
+\exerciseitem{calculus-exercise-08-01}设\(f(x)=e^x-1\)（\(x<0\)），\(f(x)=ax\)（\(x\ge0\)）。分别用差商与导数极限定理，求\(f\)在零点可导的条件。
 
-（2）设区间上可导函数\(f\)的导数只取\(-1\)、\(1\)中的值。证明\(f\)必为\(x+C\)或\(-x+C\)，其中\(C\)为常数。
+\exerciseitem{calculus-exercise-08-02}设区间上可导函数\(f\)的导数只取\(-1\)、\(1\)中的值。证明\(f\)必为\(x+C\)或\(-x+C\)，其中\(C\)为常数。
 
-（3）若\(f\)在开区间内可导，且\(f'\)单调，证明\(f'\)连续。可以先在任意内点的两侧建立单调函数的单侧极限，再使用导数极限定理。
+\exerciseitem{calculus-exercise-08-03}若\(f\)在开区间内可导，且\(f'\)单调，证明\(f'\)连续。可以先在任意内点的两侧建立单调函数的单侧极限，再使用导数极限定理。
 \end{exercise}
 
 \subsection{Cauchy中值定理*}
@@ -250,7 +250,7 @@ Lagrange中值定理比较函数增量与自变量增量。若将自变量函数
 \end{equation*}
 右边的两个导数在同一个点取值。分别对\(f\)、\(g\)使用Lagrange中值定理，一般不能保证得到同一个点，故不能代替这一结论。
 
-\begin{exercise}
+\begin{exercise}\label{q:calculus-exercise-09-01}
 对\(0<a<b\)，取\(f(x)=\ln x\)、\(g(x)=x^2\)，证明存在\(\xi\in(a,b)\)，使\(\ln(b/a)/(b^2-a^2)=1/(2\xi^2)\)，并据此给出该比值的上下界。
 \end{exercise}
 
@@ -291,21 +291,21 @@ Lagrange中值定理比较函数增量与自变量增量。若将自变量函数
 \end{equation*}
 由于\(|g(x)|\to\infty\)，后两个固定点产生的误差趋零，原比值最终与\(L\)任意接近。这个论证对有限端点和无穷远均适用。若导数比趋于\(+\infty\)或\(-\infty\)，将上述误差控制换成任意大的单侧界，同样得到相应结论。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-023}
 求\(\lim_{x\to0}(e^x-1-x)/x^2\)及\(\lim_{x\to+\infty}\ln x/x\)。再比较\(\lim_{x\to0}(\sqrt{1+x}-1)/x\)使用有理化与洛必达法则的计算。
 \end{example}
 
 使用法则之前，要先确认原式属于所讨论的类型。\(\infty-\infty\)、\(0\cdot\infty\)等表达式，可通过通分或改写成商后判断；每次继续求导，也都须重新满足条件。求导后的比值没有极限时，法则不给出判断，原比值仍可能有极限。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-11}
 \mbox{}\par\nobreak
 
-（1）求\(\lim_{x\to0}(x-\sin x)/x^3\)及\(\lim_{x\to0}(\ln(1+x)-x)/x^2\)。
+\exerciseitem{calculus-exercise-10-01}求\(\lim_{x\to0}(x-\sin x)/x^3\)及\(\lim_{x\to0}(\ln(1+x)-x)/x^2\)。
 
-（2）求\(\lim_{x\to+\infty}x e^{-x}\)与\(\lim_{x\to0^+}x\ln x\)。
+\exerciseitem{calculus-exercise-10-02}求\(\lim_{x\to+\infty}x e^{-x}\)与\(\lim_{x\to0^+}x\ln x\)。
 
-（3）计算\(\lim_{x\to0}(1+x)^{1/x}\)。说明若用对数求导和洛必达法则，这个计算为什么只是核对已有结论，不能反过来承担本章指数、对数求导公式的最初建立。
+\exerciseitem{calculus-exercise-10-03}计算\(\lim_{x\to0}(1+x)^{1/x}\)。说明若用对数求导和洛必达法则，这个计算为什么只是核对已有结论，不能反过来承担本章指数、对数求导公式的最初建立。
 
-（4）令\(f(x)=x+\sin x\)、\(g(x)=x\)。比较\(x\to+\infty\)时原比值与导数比的极限。
+\exerciseitem{calculus-exercise-10-04}令\(f(x)=x+\sin x\)、\(g(x)=x\)。比较\(x\to+\infty\)时原比值与导数比的极限。
 \end{exercise}
 \endgroup

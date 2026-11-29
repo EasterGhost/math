@@ -3,14 +3,14 @@
 \section{随机变量}
 
 % ITEM: probability-example-014
-\solutionitem{probability-example-014}{例6.14}
+\notesexample{probability-example-014}
 独立抛掷两枚公平骰子，\(X\)为较大点数。求\(X\)与\(6-X\)的分布列。
 \solutionanswer
 \(P(X\le k)=k^2/36\)，所以\(P(X=k)=[k^2-(k-1)^2]/36=(2k-1)/36\)，\(k=1,\ldots,6\)。因此\(6-X\)在\(0,1,2,3,4,5\)处的概率依次为\(11,9,7,5,3,1\)各除以\(36\)。变换后的数值次序与原变量相反。
 
 
 % ITEM: probability-example-015
-\solutionitem{probability-example-015}{例6.15}
+\notesexample{probability-example-015}
 本题所指分布函数为
 \[
  F_Y(y)=\begin{cases}0,&y<0,\\1/4,&0\le y<1,\\3/4,&1\le y<2,\\1,&y\ge2.\end{cases}
@@ -22,7 +22,7 @@
 
 
 % ITEM: probability-exercise-08-01
-\solutionitem{probability-exercise-08-01}{习题6.8（1）}
+\notesexercise{probability-exercise-08-01}
 随机变量\(X\)在\(-1,0,1\)处的概率分别为\(1/4,1/2,1/4\)。写出\(X^2\)和\(2X+1\)的分布列及\(X\)的分布函数。
 \solutionanswer
 \(X^2\)取\(0,1\)的概率均为\(1/2\)；\(2X+1\)取\(-1,1,3\)的概率依次为\(1/4,1/2,1/4\)。分布函数为
@@ -32,14 +32,14 @@
 
 
 % ITEM: probability-exercise-08-02
-\solutionitem{probability-exercise-08-02}{习题6.8（2）}
+\notesexercise{probability-exercise-08-02}
 从编号1至4的球中不放回抽两个，令\(X\)为第一次的数字，\(Y\)为第二次的数字。写出联合分布，求\(P(X+Y=5)\)，并判断独立性。
 \solutionanswer
 联合概率\(P(X=i,Y=j)=1/12\)对\(1\le i,j\le4,i\ne j\)，对\(i=j\)为零。和为5对应\((1,4),(2,3),(3,2),(4,1)\)，概率\(1/3\)。边际各均匀，但\(P(X=1,Y=1)=0\ne1/16\)，故不独立。
 
 
 % ITEM: probability-exercise-08-03
-\solutionitem{probability-exercise-08-03}{习题6.8（3）}
+\notesexercise{probability-exercise-08-03}
 本题独立公平抛两次硬币，\(X\)为第一次正面的指示量，\(Y\)为总正面次数；\((X,Y)=(0,0),(0,1),(1,1),(1,2)\)各以\(1/4\)发生。
 在本节抛币联合表中，求\(X+Y\)的分布及\(P(X=1\mid Y\ge1)\)。
 \solutionanswer
@@ -47,14 +47,14 @@
 
 
 % ITEM: probability-exercise-08-04
-\solutionitem{probability-exercise-08-04}{习题6.8（4）}
+\notesexercise{probability-exercise-08-04}
 设\(X,Y\)独立，各以\(1/2\)的概率取\(-1,1\)。求\(X+Y\)、\(XY\)的分布，判断\(X\)与\(XY\)是否独立。
 \solutionanswer
 和\(X+Y\)在\(-2,0,2\)处的概率为\(1/4,1/2,1/4\)，积\(XY\)在\(-1,1\)处的概率均为\(1/2\)。对每一组\((X,XY)=(\pm1,\pm1)\)，恰有一组原取值\((X,Y)\)与之对应，联合概率均为\(1/4\)，等于边际乘积，所以\(X\)与\(XY\)独立。
 
 
 % ITEM: probability-exercise-08-05
-\solutionitem{probability-exercise-08-05}{习题6.8（5）}
+\notesexercise{probability-exercise-08-05}
 （2025年全国II卷第19题，题面整理）甲、乙进行乒乓球练习，每球胜者得1分，负者得0分。甲每球获胜的概率为\(p\)，乙为\(q=1-p\)，其中\(1/2<p<1\)，各球胜负相互独立。记\(p_k,q_k\)分别为打完\(k\ge2\)球后，甲、乙比对方至少多得2分的概率。
 
 求\(p_3,p_4\)，并在\((p_4-p_3)/(q_4-q_3)=4\)时求\(p\)。再证明，对任意正整数\(m\)，

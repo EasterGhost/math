@@ -3,28 +3,28 @@
 \section{切线、法线及其几何应用}
 
 % ITEM: quadratic-example-070
-\solutionitem{quadratic-example-070}{例4.70}
+\notesexample{quadratic-example-070}
 分别求椭圆\(x^2/9+y^2/4=1\)在\((3\sqrt2/2,\sqrt2)\)处、双曲线\(x^2/4-y^2=1\)在\((2\sqrt2,1)\)处及抛物线\(y^2=4x\)在\((1,2)\)处的切线和法线。
 \solutionanswer
 椭圆切线为\(2x+3y=6\sqrt2\)，法线可写为\((x,y)=(3\sqrt2/2,\sqrt2)+t(2,3)\)。双曲线切线为\(x/\sqrt2-y=1\)，法线\(y=-\sqrt2x+5\)。抛物线切线\(y=x+1\)，法线\(y=-x+3\)。每条法线都经过切点，方向取相应切线的法向量。
 
 
 % ITEM: quadratic-example-071
-\solutionitem{quadratic-example-071}{例4.71}
+\notesexample{quadratic-example-071}
 求椭圆\(x^2/9+y^2/4=1\)上切线平行于\(x+y=0\)的点。再将椭圆伸缩为单位圆，从圆上的相应点出发，核对所得切线。
 \solutionanswer
 切线法向量须平行\((1,1)\)，即\(x/9=y/4\)，与椭圆联立得\(P=\pm(9/\sqrt{13},4/\sqrt{13})\)。切线为\(x+y=\pm\sqrt{13}\)。圆化切点\(\pm(3/\sqrt{13},2/\sqrt{13})\)，切线\(3u+2v=\pm\sqrt{13}\)还原即得。
 
 
 % ITEM: quadratic-example-072
-\solutionitem{quadratic-example-072}{例4.72 *}
+\notesexample[ *]{quadratic-example-072}
 对曲线\(x^2+2xy+2y^2=1\)，用二次型与双线性表达求\((1,0)\)处的切线，再把切线参数代入曲线，核对交点的重数。
 \solutionanswer
 \(H=\begin{bmatrix}1&1\\1&2\end{bmatrix}\)，\(P=(1,0)^T\)，切线\(P^THX=1\)，即\(x+y=1\)。代入\(X=P+t(1,-1)\)，得\(q(X)-1=t^2\)，故交点参数\(0\)确为二重根。
 
 
 % ITEM: quadratic-exercise-42-01
-\solutionitem{quadratic-exercise-42-01}{习题4.42（1） *}
+\notesexercise[ *]{quadratic-exercise-42-01}
 对\(y^2=4x\)在\((1,2)\)处的任意直线\(X=(1,2)+t(u,v)\)，写出限制多项式，并找出切线方向。
 \par
 \solutionanswer
@@ -32,7 +32,7 @@
 
 
 % ITEM: quadratic-exercise-42-02
-\solutionitem{quadratic-exercise-42-02}{习题4.42（2） *}
+\notesexercise[ *]{quadratic-exercise-42-02}
 对\(xy=1\)，分别研究直线\(y=x\)、\(y=2-x\)、\(x=1\)、\(x=0\)的限制多项式，比较次数、实根及重数。
 \par
 \solutionanswer
@@ -40,7 +40,7 @@
 
 
 % ITEM: quadratic-exercise-42-03
-\solutionitem{quadratic-exercise-42-03}{习题4.42（3） *}
+\notesexercise[ *]{quadratic-exercise-42-03}
 设二次曲线非退化，\(P\)在曲线上。证明切线方向不可能同时满足\(q(V)=0\)，并用整条直线成为分量解释原因。
 \par
 \solutionanswer
@@ -48,7 +48,7 @@
 
 
 % ITEM: quadratic-exercise-42-04
-\solutionitem{quadratic-exercise-42-04}{习题4.42（4） *}
+\notesexercise[ *]{quadratic-exercise-42-04}
 若\(\Phi(P)\ne0\)，证明经过\(P\)、方向为\(V\)的直线在\(q(V)\ne0\)时相切的条件为
 \(\bigl(2b(P,V)+L^TV\bigr)^2=4q(V)\Phi(P)\)。
 \par
@@ -57,7 +57,7 @@
 
 
 % ITEM: quadratic-exercise-42-05
-\solutionitem{quadratic-exercise-42-05}{习题4.42（5） *}
+\notesexercise[ *]{quadratic-exercise-42-05}
 对\(x^2+2xy+2y^2-2x=0\)，写出完整矩阵，求原点处切线，并用\(u=x+y-1,v=y\)将曲线化为圆，核对切线的变换。
 \par
 \solutionanswer
@@ -65,14 +65,14 @@
 
 
 % ITEM: quadratic-example-073
-\solutionitem{quadratic-example-073}{例4.73}
+\notesexample{quadratic-example-073}
 椭圆\(x^2/9+y^2/4=1\)与双曲线\(x^2-y^2/4=1\)有相同的焦点。求第一象限的交点及两条切线，并从坐标计算与焦点角平分关系两方面验证正交相交。
 \solutionanswer
 第一象限交点为\((3/\sqrt5,4/\sqrt5)\)。两切线分别为\(x+3y=3\sqrt5\)、\(3x-y=\sqrt5\)，斜率乘积为\(-1\)。从焦点看，椭圆切线平分两焦半径的外角，双曲线切线平分相应内角，两角平分线互相垂直，亦得正交。
 
 
 % ITEM: quadratic-exercise-43-01
-\solutionitem{quadratic-exercise-43-01}{习题4.43（1）}
+\notesexercise{quadratic-exercise-43-01}
 求圆\((x-1)^2+(y+2)^2=5\)在\((2,0)\)处的切线和法线。说明圆的法线与圆心的关系。
 \par
 \solutionanswer
@@ -82,7 +82,7 @@
 
 
 % ITEM: quadratic-exercise-43-02
-\solutionitem{quadratic-exercise-43-02}{习题4.43（2）}
+\notesexercise{quadratic-exercise-43-02}
 求抛物线\(y^2=8x\)上切线与\(x\)轴成\(45^\circ\)角的点，并求相应法线。
 \par
 \solutionanswer
@@ -91,7 +91,7 @@
 
 
 % ITEM: quadratic-exercise-43-03
-\solutionitem{quadratic-exercise-43-03}{习题4.43（3）}
+\notesexercise{quadratic-exercise-43-03}
 设\(P\)在椭圆\(x^2/a^2+y^2/b^2=1\)上，\(a>b>0\)。证明法线经过原点当且仅当\(P\)为顶点。
 \par
 \solutionanswer
@@ -99,7 +99,7 @@
 
 
 % ITEM: quadratic-exercise-43-04
-\solutionitem{quadratic-exercise-43-04}{习题4.43（4）}
+\notesexercise{quadratic-exercise-43-04}
 将圆\(u^2+v^2=1\)作变换\(x=2u+v,y=v\)。求像曲线在\((2,0)\)处的切线与法线，并比较它们与原来切线、法线的像。
 \par
 \solutionanswer
@@ -111,7 +111,7 @@
 
 
 % ITEM: quadratic-exercise-43-05
-\solutionitem{quadratic-exercise-43-05}{习题4.43（5）}
+\notesexercise{quadratic-exercise-43-05}
 椭圆\(x^2/25+y^2/9=1\)上一点\(P\)的横坐标为\(3\)。求两条焦半径的长度，并求两焦点到\(P\)处切线的距离之积。
 \par
 \solutionanswer
@@ -123,7 +123,7 @@
 
 
 % ITEM: quadratic-exercise-43-06
-\solutionitem{quadratic-exercise-43-06}{习题4.43（6）}
+\notesexercise{quadratic-exercise-43-06}
 证明椭圆两焦点到任意切线的距离之积为\(b^2\)。可以利用切线的单位法向量，也可以利用焦点的反射点。
 \par
 \solutionanswer
@@ -140,7 +140,7 @@
 
 
 % ITEM: quadratic-exercise-43-07
-\solutionitem{quadratic-exercise-43-07}{习题4.43（7）}
+\notesexercise{quadratic-exercise-43-07}
 求抛物线\(y^2=8x\)的焦点在各条切线上的垂足轨迹。若垂足为\((0,2)\)，求切点。
 \par
 \solutionanswer
@@ -148,7 +148,7 @@
 
 
 % ITEM: quadratic-exercise-43-08
-\solutionitem{quadratic-exercise-43-08}{习题4.43（8）}
+\notesexercise{quadratic-exercise-43-08}
 固定\(F_1,F_2\)，取\(2a>|F_1F_2|\)。在以\(F_2\)为圆心、\(2a\)为半径的圆上取\(S\)，将\(S\)折到\(F_1\)。证明折痕与线段\(F_2S\)的交点属于以\(F_1,F_2\)为焦点的椭圆，且折痕是该点处的切线。
 \par
 \solutionanswer
@@ -156,7 +156,7 @@
 
 
 % ITEM: quadratic-exercise-43-09
-\solutionitem{quadratic-exercise-43-09}{习题4.43（9）}
+\notesexercise{quadratic-exercise-43-09}
 证明双曲线\(x^2/a^2-y^2/b^2=1\)的一个焦点在各条切线上的垂足均在圆\(x^2+y^2=a^2\)上。这个圆是否被全部覆盖？将未覆盖的位置与渐近线联系起来。
 \par
 \solutionanswer
@@ -168,7 +168,7 @@
 
 
 % ITEM: quadratic-exercise-43-10
-\solutionitem{quadratic-exercise-43-10}{习题4.43（10）}
+\notesexercise{quadratic-exercise-43-10}
 设\(a>b>0,\lambda>0\)。证明椭圆\(x^2/a^2+y^2/b^2=1\)与双曲线\(x^2/(a^2-\lambda)-y^2/(\lambda-b^2)=1\)在\(b^2<\lambda<a^2\)时共焦，并求证其交点处切线互相垂直。
 \par
 \solutionanswer
@@ -176,7 +176,7 @@
 
 
 % ITEM: quadratic-example-074
-\solutionitem{quadratic-example-074}{例4.74}
+\notesexample{quadratic-example-074}
 （2025年天津卷第18题）椭圆\(x^2/a^2+y^2/b^2=1\)的左焦点为\(F\)，右顶点为\(A\)，离心率为\(1/2\)。点\(P\)在\(x=a\)上，\(PF\)斜率为\(1/3\)，且\(S_{\triangle PFA}=3/2\)。求椭圆方程；过\(P\)的另一条切线切于\(B\)，证明\(FP\)平分\(\angle AFB\)。
 \solutionanswer
 由 \(c=a/2\) 及 \(PF\) 的斜率得 \(P=(a,a/2)\)，故 \(3a^2/8=S_{PFA}=3/2\)。于是 \(a=2,c=1\)，椭圆为 \(x^2/4+y^2/3=1\)。
@@ -187,7 +187,7 @@
 
 
 % ITEM: quadratic-example-075
-\solutionitem{quadratic-example-075}{例4.75}
+\notesexample{quadratic-example-075}
 设\(D\)在直线\(y=-1/2\)上，过\(D\)作抛物线\(C:y=x^2/2\)的两条切线，切点为\(A,B\)。
 
 （1）证明\(AB\)经过定点；
@@ -200,7 +200,7 @@
 
 
 % ITEM: quadratic-exercise-44-01
-\solutionitem{quadratic-exercise-44-01}{习题4.44（1）}
+\notesexercise{quadratic-exercise-44-01}
 从椭圆外一点\(P=(u,v)\)作两条切线，切点为\(A,B\)，右焦点为\(F=(c,0)\)。利用切点弦与焦半径公式证明\(\displaystyle (P-F)\cdot\frac{A-F}{|AF|}=a-\frac{cu}{a}\)，再将\(A\)换成\(B\)，说明\(\angle AFP=\angle BFP\)。
 \par
 \solutionanswer
@@ -212,7 +212,7 @@
 
 
 % ITEM: quadratic-exercise-44-02
-\solutionitem{quadratic-exercise-44-02}{习题4.44（2）}
+\notesexercise{quadratic-exercise-44-02}
 从\(P=(0,3)\)向椭圆\(x^2/9+y^2/4=1\)作切线，求切点弦方程及弦长。
 \par
 \solutionanswer
@@ -220,7 +220,7 @@
 
 
 % ITEM: quadratic-exercise-44-03
-\solutionitem{quadratic-exercise-44-03}{习题4.44（3）}
+\notesexercise{quadratic-exercise-44-03}
 求过\((-1,2)\)且与抛物线\(y^2=4x\)相切的两条直线，并求切点弦方程。
 \par
 \solutionanswer
@@ -228,7 +228,7 @@
 
 
 % ITEM: quadratic-exercise-44-04
-\solutionitem{quadratic-exercise-44-04}{习题4.44（4）}
+\notesexercise{quadratic-exercise-44-04}
 求\(xy=1\)在\((t,1/t)\)处的切线，完整分类讨论过\((u,v)\)的实切线条数，并用渐近线方向解释次数降低的情形。
 \par
 \solutionanswer
@@ -236,7 +236,7 @@
 
 
 % ITEM: quadratic-exercise-44-05
-\solutionitem{quadratic-exercise-44-05}{习题4.44（5）}
+\notesexercise{quadratic-exercise-44-05}
 设\(P\)在椭圆外，\(PA\)为切线，另一条直线交椭圆于\(B,C\)，相应单位方向为\(d_1,d_2\)。记\(q(u,v)=u^2/a^2+v^2/b^2\)，证明\(|PA|^2q(d_1)=\overline{PB}\,\overline{PC}\,q(d_2)\)，并说明何时能得到通常的切割线长度关系。
 \par
 \solutionanswer
@@ -244,7 +244,7 @@
 
 
 % ITEM: quadratic-exercise-44-06
-\solutionitem{quadratic-exercise-44-06}{习题4.44（6）}
+\notesexercise{quadratic-exercise-44-06}
 抛物线\(C:x^2=2py\)的焦点为\(F\)，圆\(M:x^2+(y+4)^2=1\)。已知\(F\)到圆\(M\)上各点的距离最小值为\(4\)。求\(p\)；若\(P\)在圆\(M\)上，过\(P\)作\(C\)的两条切线，切点为\(A,B\)，求\(\triangle PAB\)面积的最大值。（2021年全国乙卷理科高考题改编）
 \par
 \solutionanswer
@@ -256,7 +256,7 @@
 
 
 % ITEM: quadratic-exercise-44-07
-\solutionitem{quadratic-exercise-44-07}{习题4.44（7）}
+\notesexercise{quadratic-exercise-44-07}
 椭圆\(E:x^2/a^2+y^2/b^2=1\)的左、右焦点为\(F_1,F_2\)。过\(F_1\)的竖直直线与上半椭圆交于\(P\)，过\(F_2\)且垂直于\(PF_2\)的直线与右准线交于\(Q\)。若\(Q=(4,4)\)，求\(E\)的方程，并证明\(PQ\)是其切线。（2012年安徽理科高考题改编）
 \par
 \solutionanswer
@@ -270,7 +270,7 @@
 
 
 % ITEM: quadratic-example-076
-\solutionitem{quadratic-example-076}{例4.76}
+\notesexample{quadratic-example-076}
 过椭圆\(x^2/9+y^2/4=1\)的两个不同点分别作切线，两切线互相垂直且交点在\(y=x\)上。求所有交点及相应的切点弦。
 \solutionanswer
 设交点为 \(T=(u,u)\)。由准圆方程 \(x^2+y^2=9+4\)，得 \(u=\pm\sqrt{13/2}\)。相应的切点弦是 \(T\) 的极线 \(ux/9+uy/4=1\)，即 \(4x+9y=36/u\)。
@@ -279,7 +279,7 @@
 
 
 % ITEM: quadratic-example-077
-\solutionitem{quadratic-example-077}{例4.77}
+\notesexample{quadratic-example-077}
 双曲线\(x^2/9-y^2/4=1\)在\(P\)处的切线与两渐近线交于\(A,B\)。证明\(P\)是\(AB\)的中点，求\(\triangle OAB\)的面积，并求\(|AB|\)的最小值。
 \solutionanswer
 既然要求切线在两条渐近线上的截点，就取 \(u=x/3+y/2,\ v=x/3-y/2\)。双曲线成为 \(uv=1\)，两条渐近线成为坐标轴。设切点的新坐标为 \((s,t)\)，\(st=1\)，切线为 \(tu+sv=2\)：将 \(v=(2-tu)/s\) 代入 \(uv=1\)，所得方程正是 \(t(u-s)^2=0\)。两截点为 \((2s,0),(0,2t)\)，其中点就是 \((s,t)\)。线性变换保持中点，故原图中 \(P\) 平分 \(AB\)。
@@ -292,7 +292,7 @@
 
 
 % ITEM: quadratic-example-078
-\solutionitem{quadratic-example-078}{例4.78}
+\notesexample{quadratic-example-078}
 求抛物线\(y^2=4x\)与直线\(x=4\)围成的面积。若将直线改为\(x-y=2\)，仍用平行于弦的切线确定内接三角形，再求弓形面积。
 \solutionanswer
 弓形面积为相应内接三角形面积的 \(4/3\)。对竖直弦 \(x=4\)，端点为 \((4,\pm4)\)，平行切线在顶点，三角形的底为 \(8\)、高为 \(4\)，故弓形面积为 \(64/3\)。
@@ -301,7 +301,7 @@
 
 
 % ITEM: quadratic-exercise-45-01
-\solutionitem{quadratic-exercise-45-01}{习题4.45（1）}
+\notesexercise{quadratic-exercise-45-01}
 求椭圆\(x^2/16+y^2/9=1\)的准圆。若两条垂直切线的交点在\(x\)轴上，求切点弦长。
 \par
 \solutionanswer
@@ -309,7 +309,7 @@
 
 
 % ITEM: quadratic-exercise-45-02
-\solutionitem{quadratic-exercise-45-02}{习题4.45（2）}
+\notesexercise{quadratic-exercise-45-02}
 设双曲线为\(x^2/a^2-y^2/b^2=1\)。仿照单位法向量的方法，研究两条互相垂直的实切线的交点轨迹，并比较\(a>b\)、\(a=b\)、\(a<b\)三种情形。注意哪些位置不能产生两条实切线。
 \par
 \solutionanswer
@@ -323,7 +323,7 @@
 
 
 % ITEM: quadratic-exercise-45-03
-\solutionitem{quadratic-exercise-45-03}{习题4.45（3）}
+\notesexercise{quadratic-exercise-45-03}
 求双曲线\(xy=3\)在\((t,3/t)\)处的切线与两渐近线所成三角形面积，并求其周长的最小值。
 \par
 \solutionanswer
@@ -331,7 +331,7 @@
 
 
 % ITEM: quadratic-exercise-45-04
-\solutionitem{quadratic-exercise-45-04}{习题4.45（4）}
+\notesexercise{quadratic-exercise-45-04}
 证明任意外切于椭圆\(x^2/a^2+y^2/b^2=1\)的平行四边形面积不小于\(4ab\)，并说明等号与共轭直径的关系。提示：先变成单位圆的外切平行四边形。
 \par
 \solutionanswer
@@ -339,7 +339,7 @@
 
 
 % ITEM: quadratic-exercise-45-05
-\solutionitem{quadratic-exercise-45-05}{习题4.45（5）}
+\notesexercise{quadratic-exercise-45-05}
 设\(y=x^2\)上弦端点的横坐标之差为\(d>0\)。求弓形面积，说明它是否取决于弦的斜率。再求\(y=\alpha x^2+\beta x+\gamma\)中相应的面积公式，其中\(\alpha\ne0\)。
 \par
 \solutionanswer
@@ -347,7 +347,7 @@
 
 
 % ITEM: quadratic-exercise-45-06
-\solutionitem{quadratic-exercise-45-06}{习题4.45（6）}
+\notesexercise{quadratic-exercise-45-06}
 抛物线\(y^2=4x\)在\(A,B\)处的两条切线交于\(P\)。证明弦\(AB\)与抛物线围成的弓形面积为\(\triangle PAB\)面积的\(2/3\)。
 \par
 \solutionanswer

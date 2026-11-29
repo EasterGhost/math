@@ -71,13 +71,15 @@ latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -file-line-e
 
 ### 构建习题解
 
-完成插图构建后，直接编译另册：
+完成插图构建后，在仓库根目录按顺序编译两册：
 
 ```powershell
-latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -file-line-error solutions.tex
+.\build.ps1
 ```
 
-输出为`solutions.pdf`。题面与解答保存在同一节源码中，编译无需运行Python脚本。PDF与其他编译产物不提交。
+输出为`main.pdf`和`solutions.pdf`。解答册从正文的辅助文件读取题号；若直接运行 LaTeX，也请先编正文。题面与解答保存在同一节源码中，编译无需运行Python脚本。PDF与其他编译产物不提交。
+
+如需主线版，运行 `python scripts/build-mainline.py`。脚本先由 TeX 记录完整版的计数器，再略去星号内容与选做题；输出为 `从数字到数学-主线版.pdf`，可与同一册解答对照。
 
 ## 勘误
 

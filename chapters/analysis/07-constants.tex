@@ -5,11 +5,11 @@
 \subsection{自然对数的底\texorpdfstring{\(e\)}{e}}
 \(e\)是通过数列\(\left\{ e_{n} \right\}\)的极限引进的一个常数，\(e \approx 2.71828\)，其中\(e_{n} = {\left( 1 + \frac{1}{n} \right)}^{n}\).
 
-\begin{example}
+\begin{example}\label{q:analysis-partition-product}
 已知正数\(a\)，将其分成若干部分，若要使它们的乘积达到最大，应该怎样分？
 \end{example}
 
-\subsection{关于数\texorpdfstring{\(e\)}{e}的几个基本命题}
+\subsection{关于数\texorpdfstring{\(e\)}{e}的几个基本命题}\label{loc:analysis-e-properties}
 设\(e_{n} = {\left( 1 + \frac{1}{n} \right)}^{n} , n \in \mathbb{N}^{*}\)，证明：\(\left\{ e_{n} \right\}\)严格单调递增且收敛.
 
 （1）证明：\(e = \sum _{n = 0}^{\infty} \frac{1}{n !}\).
@@ -22,7 +22,7 @@
 
 （5）\(\lim_{n \to \infty} \frac{n}{\sqrt[n]{n !}} = e\).
 
-\subsection{Euler常数\texorpdfstring{\(\gamma\)}{gamma}}
+\subsection{Euler常数\texorpdfstring{\(\gamma\)}{gamma}}\label{loc:analysis-euler-constant}
 \label{subsec:analysis-euler-constant}
 证明：数列\(\left\{ \gamma_{n} \right\}\)收敛，其中\(\gamma_{n} = \sum _{i = 1}^{n} \frac{1}{i} - \ln n , n \in \mathbb{N}^{*}\)。其极限称为{\heiti{}Euler常数}，记为\(\gamma\)。
 
@@ -33,7 +33,7 @@
 
 {\kaiti{}思考\quad Euler常数\(\gamma\)是否是无理数？}
 
-\begin{example}
+\begin{example}\label{q:analysis-e-limits}
     计算以下极限：
 
     （1）\(\lim_{n \to \infty} {\left( 1 - \frac{1}{n} \right)}^{n}\),

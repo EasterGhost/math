@@ -17,17 +17,23 @@
 
 ## 源码结构
 
-`solutions.tex`是根目录的编译入口。`chapters/`下六个章入口分别引入各章文件夹中的节文件；题号、题面和解答在同一节文件内维护。`solutions-style.tex`定义解答册的排版，`media/`保存解答册单独使用的插图源码。修订时直接修改相应节文件。
+`solutions.tex`是根目录的编译入口。`chapters/`下六个章入口分别引入各章文件夹中的节文件；题面和解答放在同一节文件中，题号以讲义的 LaTeX 引用为准。`solutions-style.tex`定义解答册的排版，`media/`保存解答册单独使用的插图源码。修订时直接修改相应节文件。
+
+## 题号维护
+
+每道题使用不随位置改变的键。给例题加上 `\label{q:ellipse-chord}`，解答用 `\notesexample{ellipse-chord}`。多小题的习题组在各小题题首写 `\exerciseitem{ellipse-chord-length}`，对应解答用 `\notesexercise{ellipse-chord-length}`；整题选做使用 `\optionalexerciseitem{键}`。只有一个解答条目的整组习题直接在 `exercise` 环境开头写 `\label{q:键}`。原有键中的数字属于标识，不要在调序时修改。标题后缀（如星号）可用可选参数保留。
+
+题组和小题分别使用计数器；小题引用含组号和组内序号。主线版导出时，略去的选做小题仍须推进一次 `expart` 计数器。跨册正文行文中需要引用题号时使用 `\ref*{notes-q:键}`。未编号的思考任务仍可用 `\solutionitem{键}{标题}`。
 
 ## 编译
 
 使用与正文相同的TeX Live、XeLaTeX和字体环境。在仓库根目录执行：
 
 ```powershell
-latexmk -xelatex -synctex=1 -interaction=nonstopmode -halt-on-error -file-line-error solutions.tex
+.\build.ps1
 ```
 
-输出为根目录下的`solutions.pdf`。无需Python整合步骤，也不依赖本地编写记录。
+先编正文以生成最新的交叉引用，再编解答册。若不用脚本，依次对 `main.tex`、`solutions.tex` 运行 latexmk 即可。输出为根目录下的`solutions.pdf`。无需Python整合步骤，也不依赖本地编写记录。
 
 第三章复用`media/vector-cube.pdf`，第六章复用`media/probability-histogram-exam.pdf`。首次构建前，按仓库根目录README的说明编译插图，或分别用XeLaTeX编译这两个同名`.tex`文件。其他解答图形随解答册一并编译。
 

@@ -27,7 +27,7 @@
 \end{align*}
 属于三个集合的对象，先被加三次、减三次，最后再加一次；其他对象也恰被保留一次。这称为{\heiti 容斥原理}。若所求对象的反面更易计数，也可以用总数减去反面对象数。
 
-\begin{example}
+\begin{example}\label{q:probability-example-001}
 某班有40人，参加数学社团的有18人，参加物理社团的有16人，两者都参加的有7人。求至少参加一个社团、恰参加一个社团和两个社团都未参加的人数。
 \end{example}
 
@@ -51,7 +51,7 @@
 
 图\ref{fig:prob-counting-tree}先分类、再分步，类别间用加法合并，各类内部用乘法计数。
 
-\begin{example}
+\begin{example}\label{q:probability-example-002}
 用数字\(0,1,2,3,4\)组成没有重复数字的三位数。分别求全部三位数、偶数和大于300的三位数的个数。比较各问适合先确定哪个位置。
 \end{example}
 
@@ -73,7 +73,7 @@
 \]
 给同类元素临时加上不同标记，共有\(n!\)个有标记排列；去掉标记后，每个原排列恰对应\(n_1!\cdots n_k!\)种标记方式，因而得到此式。
 
-\begin{example}
+\begin{example}\label{q:probability-example-003}
 六名同学排成一列，甲、乙是其中两人。分别求甲乙相邻、甲乙不相邻，以及甲在乙左侧的排列数。再求由字母\(A,A,A,B,B,C\)组成的不同字符串数。
 \end{example}
 
@@ -89,7 +89,7 @@
 \end{equation}
 这里除以\(r!\)，是因为每个最终子集都恰好对应\(r!\)个有序记录。通过另一种记录计数时，应先确定每个最终结果对应多少条记录；这个对应数相同，才能直接除以它。
 
-\begin{example}
+\begin{example}\label{q:probability-example-004}
 从6名同学中选3人组成小组，并指定其中一人为组长。分别按“先选小组，再选组长”和“先选组长，再选组员”计数。若先将三人排成一列，以首人为组长，再忘去后两人的次序，每个结果被重复计数几次？
 \end{example}
 
@@ -132,30 +132,30 @@
 \(k\binom nk=n\binom{n-1}{k-1}\)与
 \(k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}\)。
 
-\begin{example}[2025年上海卷，题面整理]
+\begin{example}[2025年上海卷，题面整理]\label{q:probability-example-005}
 求\((2x-1)^5\)展开式中\(x^3\)的系数。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:probability-example-006}
 求\((x^2+2/x)^9\)展开式的常数项、\(x^6\)项的系数及各项系数之和。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-1}
 \mbox{}\par\nobreak
 
-（1）用数字\(0,1,2,3,4,5\)组成没有重复数字的四位数，求其中能被5整除的个数。
+\exerciseitem{probability-exercise-01-01}用数字\(0,1,2,3,4,5\)组成没有重复数字的四位数，求其中能被5整除的个数。
 
-（2）七人中选三人，其中甲、乙至少选入一人，有多少种选法？若三人还需分别担任三个不同职务，又有多少种？
+\exerciseitem{probability-exercise-01-02}七人中选三人，其中甲、乙至少选入一人，有多少种选法？若三人还需分别担任三个不同职务，又有多少种？
 
-（3）将六人分成有标记的两个三人组，再分成无标记的两个三人组，分别有多少种分法？将六人分为一个二人组和一个四人组时，是否还需要除以2？
+\exerciseitem{probability-exercise-01-03}将六人分成有标记的两个三人组，再分成无标记的两个三人组，分别有多少种分法？将六人分为一个二人组和一个四人组时，是否还需要除以2？
 
-（4）求\((x^2-2/x)^6\)的常数项，并求各项系数之和。
+\exerciseitem{probability-exercise-01-04}求\((x^2-2/x)^6\)的常数项，并求各项系数之和。
 
-（5）用对子集的计数证明\(\sum_{k=0}^n\binom nk^2=\binom{2n}n\)。
+\exerciseitem{probability-exercise-01-05}用对子集的计数证明\(\sum_{k=0}^n\binom nk^2=\binom{2n}n\)。
 
-（6）有三类对象，数量分别为\(a,b,c\)。证明\(\sum_{i+j+k=r}\binom ai\binom bj\binom ck=\binom{a+b+c}r\)。
+\exerciseitem{probability-exercise-01-06}有三类对象，数量分别为\(a,b,c\)。证明\(\sum_{i+j+k=r}\binom ai\binom bj\binom ck=\binom{a+b+c}r\)。
 
-（7）（2023年全国甲卷理科，题面整理）5名志愿者参加公益活动，周六、周日每天安排2人。恰有1人两天都参加，共有多少种安排？
+\exerciseitem{probability-exercise-01-07}（2023年全国甲卷理科，题面整理）5名志愿者参加公益活动，周六、周日每天安排2人。恰有1人两天都参加，共有多少种安排？
 \end{exercise}
 
 \FloatBarrier
@@ -176,12 +176,12 @@
 
 这些计算都先建立了对象之间的一一对应，公式随后由已知计数得到。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-2}
 \mbox{}\par\nobreak
 
-（1）把10个相同球放入4个不同盒子，求允许空盒、每盒至少一个及第一盒至少两个时的分法数。
+\exerciseitem{probability-exercise-02-01}把10个相同球放入4个不同盒子，求允许空盒、每盒至少一个及第一盒至少两个时的分法数。
 
-（2）从\(r\)种口味的糖果中购买\(n\)颗，同种口味不加区分。把购买方案与非负整数解对应，求方案数。
+\exerciseitem{probability-exercise-02-02}从\(r\)种口味的糖果中购买\(n\)颗，同种口味不加区分。把购买方案与非负整数解对应，求方案数。
 
-（3）六人围圆桌就座，甲、乙不能相邻。求不同座次的个数。
+\exerciseitem{probability-exercise-02-03}六人围圆桌就座，甲、乙不能相邻。求不同座次的个数。
 \end{exercise}

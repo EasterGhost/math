@@ -31,7 +31,7 @@
 \label{fig:calculus-secants}
 \end{figure}
 
-\begin{example}
+\begin{example}\label{q:calculus-example-001}
 某质点的位置为\(s(t)=t^2+2t\)。分别计算从\(t=1\)到\(t=1+h\)及从\(t=2\)到\(t=2+h\)的平均速度。令\(h\)分别取正数和负数，解释所比较的时间范围。
 \end{example}
 
@@ -55,18 +55,18 @@
 
 由定义直接得到，常值函数的导数为零，\(f(x)=kx+b\)在每一点的导数均为\(k\)，而\(f(x)=x^2\)在\(x_0\)处的导数为\(2x_0\)。对于\(f(x)=|x|\)，原点处的差商为\(|h|/h\)，左右极限分别为\(-1\)与\(1\)，所以它在原点不可导。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-002}
 用定义求\(f(x)=x^3\)在\(x_0\)处的导数。再设\(g(x)=\sqrt{x}\)，用有理化求\(g'(x_0)\)，其中\(x_0>0\)。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-1}
 \mbox{}\par\nobreak
 
-（1）用定义求\(f(x)=1/x\)在\(x_0\ne0\)处的导数。
+\exerciseitem{calculus-exercise-01-01}用定义求\(f(x)=1/x\)在\(x_0\ne0\)处的导数。
 
-（2）设\(f(x)=x|x|\)。判断它在原点是否可导，并与\(|x|\)比较。
+\exerciseitem{calculus-exercise-01-02}设\(f(x)=x|x|\)。判断它在原点是否可导，并与\(|x|\)比较。
 
-（3）设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x\sin(1/x)\)。判断\(f\)在原点是否连续、可导。
+\exerciseitem{calculus-exercise-01-03}设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x\sin(1/x)\)。判断\(f\)在原点是否连续、可导。
 \end{exercise}
 
 \subsection{可导函数的连续性}
@@ -103,7 +103,7 @@
 \end{equation*}
 其中\(d/dx\)表示对\(x\)求导。正的导数与函数上升、负的导数与函数下降之间的联系，可以从图像观察；要把这一观察推进为区间上的判据，还需要后面的中值定理。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-003}
 求\(f(x)=|x|\)的导函数及其定义域。已知某函数在\((-1,0)\)上导数为负、在\((0,1)\)上导数为正，试画出可能的原函数图像，并考虑\(x=0\)处的取值是否已被这些信息确定。
 \end{example}
 
@@ -123,21 +123,21 @@
 \end{equation*}
 切线由局部方向确定，不要求图像始终位于直线同一侧。例如，\(y=x^3\)在原点的切线为\(y=0\)，图像却穿过这条切线。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-004}
 用导数求抛物线\(y=x^2\)在\((1,1)\)处的切线和法线，并用第四章的方法核对。再求\(y=x^3\)在原点的切线。
 \end{example}
 
-\begin{example}[2012年广东卷理科第12题]
+\begin{example}[2012年广东卷理科第12题]\label{q:calculus-example-005}
 \label{ex:calculus-gaokao-polynomial-tangent}
 求曲线\(y=x^3-x+3\)在点\((1,3)\)处的切线方程。用导数定义确定切线斜率。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-2}
 \mbox{}\par\nobreak
 
-（1）（2013年大纲卷文科第10题改编）曲线\(y=x^4+ax^2+1\)在点\((-1,a+2)\)处切线的斜率为\(8\)，求\(a\)。用差商极限完成计算。
+\exerciseitem{calculus-exercise-02-01}（2013年大纲卷文科第10题改编）曲线\(y=x^4+ax^2+1\)在点\((-1,a+2)\)处切线的斜率为\(8\)，求\(a\)。用差商极限完成计算。
 
-（2）（2012年安徽卷文科第17题第（2）问）设\(f(x)=ax+1/(ax)+b\)，\(a>0\)。若曲线\(y=f(x)\)在点\((1,f(1))\)处的切线方程为\(y=3x/2\)，求\(a,b\)。
+\exerciseitem{calculus-exercise-02-02}（2012年安徽卷文科第17题第（2）问）设\(f(x)=ax+1/(ax)+b\)，\(a>0\)。若曲线\(y=f(x)\)在点\((1,f(1))\)处的切线方程为\(y=3x/2\)，求\(a,b\)。
 \end{exercise}
 
 \subsection{微分}
@@ -192,22 +192,22 @@
 
 若\(f'(x_0)=0\)，一次近似成为\(f(x_0+h)\approx f(x_0)\)。这表示增量比\(h\)更快趋零，并不表示函数在附近恒定。\(x^2\)与\(x^3\)在原点的线性部分都为零，实际增量却分别为\(h^2\)、\(h^3\)。要继续区分这些变化，后面需要更高阶的近似。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-3}
 \mbox{}\par\nobreak
 
-（1）用微分近似计算\(\sqrt{4.04}\)，再用上式给出误差上界。
+\exerciseitem{calculus-exercise-03-01}用微分近似计算\(\sqrt{4.04}\)，再用上式给出误差上界。
 
-（2）对\(f(x)=1/x\)，写出在\(x=1\)处的增量、微分及两者之差。
+\exerciseitem{calculus-exercise-03-02}对\(f(x)=1/x\)，写出在\(x=1\)处的增量、微分及两者之差。
 
-（3）设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x^2\sin(1/x)\)。证明\(f\)在原点可导，并写出其在原点的一次近似。
+\exerciseitem{calculus-exercise-03-03}设\(f(0)=0\)，\(x\ne0\)时\(f(x)=x^2\sin(1/x)\)。证明\(f\)在原点可导，并写出其在原点的一次近似。
 
-（4）设\(f(a)=2\)、\(f'(a)=3\)。分别写出\(f(a+2h)\)与\(f(a-h)\)在\(h\to0\)时的一次近似，并求\(\displaystyle\lim_{h\to0}\frac{f(a+2h)-f(a-h)}h\)。
+\exerciseitem{calculus-exercise-03-04}设\(f(a)=2\)、\(f'(a)=3\)。分别写出\(f(a+2h)\)与\(f(a-h)\)在\(h\to0\)时的一次近似，并求\(\displaystyle\lim_{h\to0}\frac{f(a+2h)-f(a-h)}h\)。
 
-（5）圆的半径为\(r>0\)，测量误差为\(h\)。写出面积的实际增量与微分；若半径的相对误差不超过\(1\%\)，估计面积的相对误差，并给出由精确增量得到的上界。
+\exerciseitem{calculus-exercise-03-05}圆的半径为\(r>0\)，测量误差为\(h\)。写出面积的实际增量与微分；若半径的相对误差不超过\(1\%\)，估计面积的相对误差，并给出由精确增量得到的上界。
 
-（6）设\(f\)在\(a\)处可导，证明\(\bigl(f(a+h)+f(a-h)-2f(a)\bigr)/h\to0\)。这一结论能否推出\(f\)在\(a\)附近为常值？
+\exerciseitem{calculus-exercise-03-06}设\(f\)在\(a\)处可导，证明\(\bigl(f(a+h)+f(a-h)-2f(a)\bigr)/h\to0\)。这一结论能否推出\(f\)在\(a\)附近为常值？
 
-（7）设\(x<0\)时\(f(x)=ax+b\)，\(x\ge0\)时\(f(x)=x^2\)。分别求\(f\)在原点连续、可导的条件，并用增量的线性部分解释所得结果。
+\exerciseitem{calculus-exercise-03-07}设\(x<0\)时\(f(x)=ax+b\)，\(x\ge0\)时\(f(x)=x^2\)。分别求\(f\)在原点连续、可导的条件，并用增量的线性部分解释所得结果。
 \end{exercise}
 
 \endgroup
@@ -241,12 +241,12 @@
 \]
 第一个点的速度恒为 \(\vec u\)，微分恰好等于实际位移；第二个点的速度为 \(2t\vec u\)，用微分估计位移时，相差 \(h^2\vec u\)。两点先后经过中点时，前者的速度是 \(\vec u\)，后者的速度是 \(\sqrt2\,\vec u\)：同一位置、同一方向，速率却不同。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-4}
 \mbox{}\par\nobreak
 
-（1）对 \(\vec r(t)=(t,t^2)\)，求 \(t_0=1\) 处的位置向量的一次近似，直接检验余项条件。
+\exerciseitem{calculus-exercise-04-02}对 \(\vec r(t)=(t,t^2)\)，求 \(t_0=1\) 处的位置向量的一次近似，直接检验余项条件。
 
-（2）对参数曲线 \(\vec r(t)=(t^2,t^3)\)，分别求 \(t_0=1\) 与 \(t_0=0\) 处位移的线性部分。零点处的导向量能否给出切线方向？再由割线方向判断该处的切线。
+\exerciseitem{calculus-exercise-04-04}对参数曲线 \(\vec r(t)=(t^2,t^3)\)，分别求 \(t_0=1\) 与 \(t_0=0\) 处位移的线性部分。零点处的导向量能否给出切线方向？再由割线方向判断该处的切线。
 \end{exercise}
 
 \subsection{局部线性模型*}
@@ -268,10 +268,10 @@
 \]
 由第一分量可知 \(h=x-t_0\)，代入第二分量，恰得前面的切线方程。斜率与切向量在这里描述的是同一条直线。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-5}
 \mbox{}\par\nobreak
 
-（1）求\(f(x)=x^3\)在\(x_0=1\)处的线性主部，并区分它与切线所给的仿射映射。
+\exerciseitem{calculus-exercise-04-01}求\(f(x)=x^3\)在\(x_0=1\)处的线性主部，并区分它与切线所给的仿射映射。
 
-（2）回看例\ref{ex:calculus-gaokao-polynomial-tangent}，写出函数在\(x=1\)处的线性主部，并求原函数与切线在\(x=1+h\)处的高度差。当\(|h|\le1/10\)时，给出这个误差关于\(h^2\)的上界。
+\exerciseitem{calculus-exercise-04-03}回看例\ref{ex:calculus-gaokao-polynomial-tangent}，写出函数在\(x=1\)处的线性主部，并求原函数与切线在\(x=1+h\)处的高度差。当\(|h|\le1/10\)时，给出这个误差关于\(h^2\)的上界。
 \end{exercise}

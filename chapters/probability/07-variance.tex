@@ -32,11 +32,11 @@
 
 若\(X\)以某个长度单位记录，方差使用该单位的平方，标准差则与\(X\)使用同一单位。因此用标准差描述典型偏离的尺度，更便于与原来的取值比较。
 
-\begin{example}
+\begin{example}\label{q:probability-example-019}
 \(X\)以相同概率取\(-1,1\)，\(Y\)以相同概率取\(-3,3\)。比较它们的期望、方差与标准差，再比较\(2X+5\)和\(Y+5\)。
 \end{example}
 
-\begin{example}[据2019年浙江卷改编]
+\begin{example}[据2019年浙江卷改编]\label{q:probability-example-020}
 设\(0<a<1\)，\(X\)等可能取\(0,a,1\)。研究\(a\)增大时\(\operatorname{Var}X\)怎样变化，并求其最小值。
 \end{example}
 
@@ -61,7 +61,7 @@
 
 独立时，式\eqref{eq:prob-independent-product}给出协方差为零，因而独立变量的和满足方差相加。反过来不成立。令\(X\)等可能取\(-1,0,1\)，\(Y=X^2\)，则\(EX=E(XY)=0\)，协方差为零；但\(Y\)由\(X\)完全确定，且\(P(Y=0\mid X=0)=1\ne P(Y=0)\)。
 
-\begin{example}
+\begin{example}\label{q:probability-example-021}
 两种测量方法的误差为\(X,Y\)，均值都为0，方差分别为1、4，协方差为0。将结果按权重\(a,1-a\)平均，误差为\(aX+(1-a)Y\)。求使该误差方差最小的权重，并与等权平均比较。
 \end{example}
 
@@ -112,24 +112,24 @@
 
 上述证明先在有限模型中建立；对后面具有相应有限期望或方差的离散、连续模型，同样的非负比较与期望运算仍成立。例如均值为100、标准差为2的变量，偏离均值至少10的概率不超过\(4/100=0.04\)。这个估计只利用方差，知道更多分布信息时可以进一步精确计算。
 
-\begin{example}
+\begin{example}\label{q:probability-example-022}
 \(X\)在\(-2,0,2\)处的概率分别为\(1/8,3/4,1/8\)。分别求\(P(|X|\ge1)\)、\(P(|X|\ge2)\)的实际值与Chebyshev上界。比较两种情形，判断何时界能取到等号。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-11}
 \mbox{}\par\nobreak
 
-（1）\(X\)以\(1/4,1/2,1/4\)的概率取0、1、2。求\(EX\)、\(\operatorname{Var}X\)，并求使\(E(X-c)^2\)最小的\(c\)。
+\exerciseitem{probability-exercise-11-01}\(X\)以\(1/4,1/2,1/4\)的概率取0、1、2。求\(EX\)、\(\operatorname{Var}X\)，并求使\(E(X-c)^2\)最小的\(c\)。
 
-（2）设\(X,Y\)独立，期望分别为2、3，方差分别为1、4。求\(E(2X-Y)\)、\(\operatorname{Var}(2X-Y)\)及\(E(XY)\)。
+\exerciseitem{probability-exercise-11-02}设\(X,Y\)独立，期望分别为2、3，方差分别为1、4。求\(E(2X-Y)\)、\(\operatorname{Var}(2X-Y)\)及\(E(XY)\)。
 
-（3）设\(\operatorname{Var}X=4\)、\(\operatorname{Var}Y=9\)、\(\operatorname{Cov}(X,Y)=-3\)。求相关系数及\(\operatorname{Var}(X+Y)\)。
+\exerciseitem{probability-exercise-11-03}设\(\operatorname{Var}X=4\)、\(\operatorname{Var}Y=9\)、\(\operatorname{Cov}(X,Y)=-3\)。求相关系数及\(\operatorname{Var}(X+Y)\)。
 
-（4）某非负变量的期望为3，求\(P(X\ge12)\)的上界。若还知道方差为1，使用Chebyshev不等式重新估计并比较。
+\exerciseitem{probability-exercise-11-04}某非负变量的期望为3，求\(P(X\ge12)\)的上界。若还知道方差为1，使用Chebyshev不等式重新估计并比较。
 
-（5）构造两个均值均为0、方差均为1的变量，使其和的方差分别为0、2、4。说明各构造中的相关关系。
+\exerciseitem{probability-exercise-11-05}构造两个均值均为0、方差均为1的变量，使其和的方差分别为0、2、4。说明各构造中的相关关系。
 
-（6）\(n\)次独立测量的误差均值为0、方差为9。求误差总和与平均误差的方差，并用Chebyshev界确定使平均误差绝对值至少1的概率不超过\(0.05\)的充分测量次数。
+\exerciseitem{probability-exercise-11-06}\(n\)次独立测量的误差均值为0、方差为9。求误差总和与平均误差的方差，并用Chebyshev界确定使平均误差绝对值至少1的概率不超过\(0.05\)的充分测量次数。
 \end{exercise}
 
 \FloatBarrier
@@ -182,7 +182,7 @@
 \end{equation}
 在只能使用组别信息的范围内，条件平均使平方误差最小。
 
-\begin{example}
+\begin{example}\label{q:probability-example-023}
 四个样本点的概率依次为\(1/10,2/10,3/10,4/10\)，\(X\)的值依次为1、3、4、8。只记录样本点属于前两个点还是后两个点，求条件平均组成的变量\(M\)，并验证残差与两个组的指示变量都正交。
 \end{example}
 
@@ -200,12 +200,12 @@
 \]
 新增信息所减少的最小平方误差，恰是两种条件平均之差的平方长度。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-12}
 \mbox{}\par\nobreak
 
-（1）四个等可能样本点上，\(X\)的值依次为1、3、4、8。按前两个点与后两个点分组，求\(E(X\mid\mathcal P)\)，并核对总方差分解。
+\exerciseitem{probability-exercise-12-01}四个等可能样本点上，\(X\)的值依次为1、3、4、8。按前两个点与后两个点分组，求\(E(X\mid\mathcal P)\)，并核对总方差分解。
 
-（2）在（1）的模型中，把后两个点进一步分别记录，求新增信息使最小平方误差减少多少，并与两种条件平均之差的平方长度比较。
+\exerciseitem{probability-exercise-12-02}在（1）的模型中，把后两个点进一步分别记录，求新增信息使最小平方误差减少多少，并与两种条件平均之差的平方长度比较。
 
-（3）若分割\(\mathcal Q\)比\(\mathcal P\)更细，用正交分解证明\(E(E(X\mid\mathcal Q)\mid\mathcal P)=E(X\mid\mathcal P)\)。
+\exerciseitem{probability-exercise-12-03}若分割\(\mathcal Q\)比\(\mathcal P\)更细，用正交分解证明\(E(E(X\mid\mathcal Q)\mid\mathcal P)=E(X\mid\mathcal P)\)。
 \end{exercise}

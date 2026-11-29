@@ -22,7 +22,7 @@
 
 第五章将借助导数、中值定理与凸性，介绍构造上下界与控制误差的方法；选讲中的Taylor公式还会进一步给出近似的精度。这里先从具体表达式出发，练习怎样得到有效的估计。
 
-\begin{example}
+\begin{example}\label{q:analysis-limits-definition-estimates}
     以下证明请使用极限的定义进行证明，不要使用其他定理或推论。
 
     （1）数列\(\{n^5/2^n\}\)收敛于\(0\)。
@@ -34,11 +34,11 @@
     （4）\(\displaystyle\lim_{n\to\infty}\frac{a^n}{n!}=0\quad(a>0)\)。
 \end{example}
 
-\begin{example}
+\begin{example}\label{q:analysis-rationalized-increment}
 利用有理化建立误差上界，用定义证明\(\sqrt{n+1}-\sqrt n\to0\)，并对给定的\(\varepsilon>0\)写出一个可用的\(N\)。
 \end{example}
 \newpage
-\subsection{收敛数列的基本性质}
+\subsection{收敛数列的基本性质}\label{loc:analysis-convergence-discussion}
 \begin{theorem}\label{thm:analysis-sequence-limit-properties}
 设\(a_n\to a,b_n\to b\)，则有以下性质。
 
@@ -92,7 +92,7 @@
 
 （7）设已知\(\lim_{n \to \infty} a_{n} = 0\)，问：是否有\(\lim_{n \to \infty} \left( a_{1} a_{2} \cdots a_{n} \right) = 0\)？反之如何？}
 
-\begin{example}
+\begin{example}\label{q:analysis-sequence-properties-applications}
 
     利用收敛数列的性质完成以下证明或计算：
 
@@ -128,7 +128,7 @@
 
 特别地，若\(|b_n-a|\le d_n\)，且\(d_n\to0\)，对\(0\le|b_n-a|\le d_n\)使用夹逼原理，就得到\(b_n\to a\)。前面的误差估计由此也可以直接用于判断收敛。
 
-\begin{example}
+\begin{example}\label{q:analysis-root-of-power-sum}
     设\(a > 0 , b > 0\)，求极限\(\lim_{n \to \infty} {\left( a^{n} + b^{n} \right)}^{\frac{1}{n}}\).
 \end{example}
 
@@ -144,7 +144,7 @@
 
 若单调递增数列无上界，则对任意\(M>0\)，总能找到一项大于\(M\)，此后各项均不小于该项，故数列趋于\(+\infty\)。同理，单调递减而无下界的数列趋于\(-\infty\)。
 
-\begin{example}
+\begin{example}\label{q:analysis-e-sequence-convergence}
     证明：若\(e_{n} = {\left( 1 + \frac{1}{n} \right)}^{n}\)，\(n \ge 1\)，则数列\(\left\{ e_{n} \right\}\)收敛。
 \end{example}
 
@@ -190,7 +190,7 @@ Cauchy收敛准则是判断数列是否收敛/发散的充要条件。
 \end{proof}
 \end{samepage}
 
-\begin{example}
+\begin{example}\label{q:analysis-cauchy-sine-and-subsequence}
     （1）设\(a_{n} = \sum _{i = 1}^{n} \frac{\sin i}{i^{2}}\)，证明：\(\left\{ a_{n} \right\}\)收敛。
 
     （2）证明：单调数列\(\left\{ a_{n} \right\}\)收敛的充要条件是它有一个收敛子列。
@@ -205,7 +205,7 @@ Cauchy收敛准则是判断数列是否收敛/发散的充要条件。
 
 \par\noindent\begin{minipage}{\linewidth}
 \setlength{\parindent}{2em}\setlength{\parskip}{6pt}
-\begin{example}
+\begin{example}\label{q:analysis-harmonic-and-sine-divergence}
     完成以下证明：
 
     （1）设\(S_{n} = 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n} , n \in
@@ -215,13 +215,13 @@ Cauchy收敛准则是判断数列是否收敛/发散的充要条件。
 \end{example}
 \end{minipage}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-1-2}
 \label{ex:analysis-convergence-tools}
 \mbox{}\par\nobreak
 
-（1）用夹逼原理求\(\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\frac1{\sqrt{n^2+k}}\)。
+\exerciseitem{analysis-squeeze-sum}用夹逼原理求\(\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\frac1{\sqrt{n^2+k}}\)。
 
-（2）设\(a_n=\sum_{k=1}^{n}(-1)^{k-1}/k\)。考察奇、偶子列的单调性，证明\(\{a_n\}\)收敛。
+\exerciseitem{analysis-alternating-harmonic}设\(a_n=\sum_{k=1}^{n}(-1)^{k-1}/k\)。考察奇、偶子列的单调性，证明\(\{a_n\}\)收敛。
 
-（3）若\(|a_{n+1}-a_n|\le2^{-n}\)，证明\(\{a_n\}\)收敛。若只知\(a_{n+1}-a_n\to0\)，能否得到同一结论？
+\exerciseitem{analysis-cauchy-increments}若\(|a_{n+1}-a_n|\le2^{-n}\)，证明\(\{a_n\}\)收敛。若只知\(a_{n+1}-a_n\to0\)，能否得到同一结论？
 \end{exercise}

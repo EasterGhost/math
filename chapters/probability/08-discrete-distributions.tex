@@ -26,7 +26,7 @@
 \]
 比值大于1等价于\(k+1<(n+1)p\)，因此概率先增后减，可以由\((n+1)p\)的位置确定概率最大的取值。
 
-\begin{example}[2018年全国III卷理科，题面整理]
+\begin{example}[2018年全国III卷理科，题面整理]\label{q:probability-example-024}
 某群体每位成员使用移动支付的概率均为\(p\)，各人选择独立。10名成员中使用移动支付的人数为\(X\)，已知\(\operatorname{Var}X=2.4\)、\(P(X=4)<P(X=6)\)，求\(p\)。
 \end{example}
 
@@ -56,7 +56,7 @@
 \]
 总体很大而抽样次数固定时，不放回模型因此趋近相同目标比例的二项模型。
 
-\begin{example}
+\begin{example}\label{q:probability-example-025}
 一批20件产品中有4件不合格，随机不放回抽5件。求不合格品数的分布、至少抽到一件不合格品的概率，以及均值与方差。若改为放回抽取，比较两个模型。
 \end{example}
 
@@ -93,22 +93,22 @@
 \]
 在次数上限内成功的概率为\(1-q^m\)。这一概率与实际尝试次数的期望分别回答“能否成功”和“平均尝试多少次”。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-13}
 \mbox{}\par\nobreak
 
-（1）某学生独立回答6道同类题，每题答对概率为\(3/4\)。求至少答对5题的概率及答对题数的期望与方差。
+\exerciseitem{probability-exercise-13-01}某学生独立回答6道同类题，每题答对概率为\(3/4\)。求至少答对5题的概率及答对题数的期望与方差。
 
-（2）从10个球中不放回抽4个，其中3个为红球。求红球数的分布与数字特征，并核对全部概率之和。
+\exerciseitem{probability-exercise-13-02}从10个球中不放回抽4个，其中3个为红球。求红球数的分布与数字特征，并核对全部概率之和。
 
-（3）每次投篮独立，命中率为\(0.4\)。求第一次命中发生在第3次、超过第5次的概率及平均等待次数。
+\exerciseitem{probability-exercise-13-03}每次投篮独立，命中率为\(0.4\)。求第一次命中发生在第3次、超过第5次的概率及平均等待次数。
 
-（4）某人已连续失败5次，试验条件与独立性保持不变。求再等待超过3次的条件概率，并与尚未开始时比较。
+\exerciseitem{probability-exercise-13-04}某人已连续失败5次，试验条件与独立性保持不变。求再等待超过3次的条件概率，并与尚未开始时比较。
 
-（5）用有限和或第一章的级数求几何分布的\(E(T^2)\)，证明\(\operatorname{Var}T=(1-p)/p^2\)。
+\exerciseitem{probability-exercise-13-05}用有限和或第一章的级数求几何分布的\(E(T^2)\)，证明\(\operatorname{Var}T=(1-p)/p^2\)。
 
-（6）说明下列变量适用的模型及参数：从有限产品中不放回抽取固定件数时的不合格数；固定次数独立抽检的不合格数；独立抽检直到首次发现不合格品时的抽检次数。
+\exerciseitem{probability-exercise-13-06}说明下列变量适用的模型及参数：从有限产品中不放回抽取固定件数时的不合格数；固定次数独立抽检的不合格数；独立抽检直到首次发现不合格品时的抽检次数。
 
-（7）（据2020年浙江卷改编）盒中有1个红球、1个绿球、2个黄球，每次随机取一球，不放回，取出红球即停。求已取黄球数的分布与期望，再用指示变量核对期望。这里的停止次数是否服从几何分布？
+\exerciseitem{probability-exercise-13-07}（据2020年浙江卷改编）盒中有1个红球、1个绿球、2个黄球，每次随机取一球，不放回，取出红球即停。求已取黄球数的分布与期望，再用指示变量核对期望。这里的停止次数是否服从几何分布？
 \end{exercise}
 
 \FloatBarrier
@@ -149,12 +149,12 @@
 \end{align*}
 右侧分解成两个Poisson分布的乘积，因此\(A,B\)独立，参数分别为\(\lambda r,\lambda(1-r)\)。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-6-14}
 \mbox{}\par\nobreak
 
-（1）计算上述试验中恰发生一次、至少发生两次的二项精确表达与Poisson近似。
+\exerciseitem{probability-exercise-14-01}计算上述试验中恰发生一次、至少发生两次的二项精确表达与Poisson近似。
 
-（2）设\(X\sim\operatorname{Pois}(\lambda)\)。由指数级数求\(EX\)、\(E[X(X-1)]\)，证明\(\operatorname{Var}X=\lambda\)。
+\exerciseitem{probability-exercise-14-02}设\(X\sim\operatorname{Pois}(\lambda)\)。由指数级数求\(EX\)、\(E[X(X-1)]\)，证明\(\operatorname{Var}X=\lambda\)。
 \end{exercise}
 
 \newpage
@@ -185,12 +185,12 @@ Bernoulli变量的生成函数为\(1-p+ps\)。独立的\(n\)次试验中，若�
  P(X\text{为偶数})=\frac{1+G_X(-1)}2,\qquad
  P(X\text{为奇数})=\frac{1-G_X(-1)}2.
 \]
-\begin{exercise}
+\begin{exercise}\label{q:group-6-15}
 \mbox{}\par\nobreak
 
-（1）独立抛掷两枚公平骰子，点数分别记为\(X,Y\)。写出各自生成函数，以乘积的系数求点数和为7的概率，再求点数和的期望与方差。若两次取值完全相同，为什么不能使用同一个乘积？
+\exerciseitem{probability-exercise-15-01}独立抛掷两枚公平骰子，点数分别记为\(X,Y\)。写出各自生成函数，以乘积的系数求点数和为7的概率，再求点数和的期望与方差。若两次取值完全相同，为什么不能使用同一个乘积？
 
-（2）三个事件相互独立，发生概率依次为\(1/5,1/3,2/5\)。用生成函数求恰有两个发生及发生个数为偶数的概率。
+\exerciseitem{probability-exercise-15-02}三个事件相互独立，发生概率依次为\(1/5,1/3,2/5\)。用生成函数求恰有两个发生及发生个数为偶数的概率。
 
-（3）\(X\)为有限非负整数变量。给定\(X=k\)时，把\(k\)个对象各自独立地以概率\(r\)保留，记留下的个数为\(Y\)。证明\(G_Y(s)=G_X(1-r+rs)\)，并求\(EY\)、\(\operatorname{Var}Y\)。
+\exerciseitem{probability-exercise-15-03}\(X\)为有限非负整数变量。给定\(X=k\)时，把\(k\)个对象各自独立地以概率\(r\)保留，记留下的个数为\(Y\)。证明\(G_Y(s)=G_X(1-r+rs)\)，并求\(EY\)、\(\operatorname{Var}Y\)。
 \end{exercise}

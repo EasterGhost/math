@@ -40,18 +40,18 @@
 \end{equation*}
 线束的公共点由括号内的两个一次式同时为零确定。若公共点在无穷远处，这两式在齐次坐标中仍然正常求解，普通平面中的各线则互相平行。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-110}
 对椭圆\(x^2/4+y^2=1\)，取\(P(\tau)=(1+\tau,1-\tau)\)。写出极线束的齐次参数表示，求公共点，找出参数无穷远所对应的极点与极线。再将点列改为\(P(\tau)=(\tau,2\tau)\)，比较两个极线束的公共点。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-60}
 \mbox{}\par\nobreak
 
-（1）取单位圆，令\(U=(2,0,1)^T,V=(0,2,1)^T\)。求\(P([s:t])\)与\(l([s:t])\)，找出点列及极线束中的无穷远元素。
+\exerciseitem{quadratic-exercise-60-01}取单位圆，令\(U=(2,0,1)^T,V=(0,2,1)^T\)。求\(P([s:t])\)与\(l([s:t])\)，找出点列及极线束中的无穷远元素。
 
-（2）对\(y^2=4x\)，从直线束\(y=mx+1\)出发，求对应极点的轨迹，并补入竖直线所对应的参数。
+\exerciseitem{quadratic-exercise-60-02}对\(y^2=4x\)，从直线束\(y=mx+1\)出发，求对应极点的轨迹，并补入竖直线所对应的参数。
 
-（3）证明更换点列的两个生成点，同时也更换极线束的两个生成直线；两侧的参数变换相同。结合4.11的交比说明，点列与对应极线束的交比相等。
+\exerciseitem{quadratic-exercise-60-03}证明更换点列的两个生成点，同时也更换极线束的两个生成直线；两侧的参数变换相同。结合4.11的交比说明，点列与对应极线束的交比相等。
 \end{exercise}
 
 \subsection{把曲线条件压到两个参数上}
@@ -89,18 +89,18 @@
 \end{equation}
 所以连续取两次共轭参数便回到原参数，形成射影直线上的对合。其不动参数恰满足\(u^THu=0\)，也就是刚才的交点与切线参数。相切时\(H\)退化，此对应不再是可逆对合，应直接使用式\eqref{eq:quadratic-polar-pencil-conjugacy}。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-111}
 对单位圆，取点列\(P(\tau)=(\tau,c)\)。求\(H\)，分别讨论\(|c|<1\)、\(|c|=1\)、\(|c|>1\)时点列与圆的交点及极线束中的实切线。\(H\)可逆时，写出共轭参数之间的对应，并解释不动参数的几何意义。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-61}
 \mbox{}\par\nobreak
 
-（1）直接验证式\eqref{eq:quadratic-polar-pencil-involution}。在换基\(A'=AR\)后，证明\(H'=R^THR\)，说明交点及相切判定不依赖生成点的选取。
+\exerciseitem{quadratic-exercise-61-01}直接验证式\eqref{eq:quadratic-polar-pencil-involution}。在换基\(A'=AR\)后，证明\(H'=R^THR\)，说明交点及相切判定不依赖生成点的选取。
 
-（2）在直线\(y=0\)上取点列\(P(\tau)=(\tau,0)\)，求关于单位圆的共轭参数对应。再将点列改为\(P(\tau)=(1,\tau)\)，解释切点为何没有唯一的共轭参数点。
+\exerciseitem{quadratic-exercise-61-02}在直线\(y=0\)上取点列\(P(\tau)=(\tau,0)\)，求关于单位圆的共轭参数对应。再将点列改为\(P(\tau)=(1,\tau)\)，解释切点为何没有唯一的共轭参数点。
 
-（3）对抛物线\(YZ=X^2\)，取\(U=(0,0,1)^T,V=(1,1,0)^T\)。求\(H\)，求过线束中心的全部实切线，并核对切点。
+\exerciseitem{quadratic-exercise-61-03}对抛物线\(YZ=X^2\)，取\(U=(0,0,1)^T,V=(1,1,0)^T\)。求\(H\)，求过线束中心的全部实切线，并核对切点。
 \end{exercise}
 
 \subsection{弦、切线交点与参数对应}
@@ -142,20 +142,20 @@
 
 这与上一小节的共轭参数对合有区别：那里配对的是一条直线上的共轭点，这里配对的是曲线上同一条过定点弦的两个端点。两者都来自二次关系，但参数所代表的对象不同。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-112}
 取单位圆与\(S=(2,0)\)。由式\eqref{eq:quadratic-circle-chord-involution-final}求弦端点的参数对应、两条切线及切点。再求所有弦的两端切线交点的轨迹，并说明哪些轨迹点可以由两条不同实切线得到。将图形伸缩为椭圆\(x^2/4+y^2=1\)，写出对应的结论。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-62}
 \mbox{}\par\nobreak
 
-（1）推导式\eqref{eq:quadratic-circle-chord-pole-parameters}及其齐次形式，解释两个端点参数相同时各式的含义。
+\exerciseitem{quadratic-exercise-62-01}推导式\eqref{eq:quadratic-circle-chord-pole-parameters}及其齐次形式，解释两个端点参数相同时各式的含义。
 
-（2）分别取\(S=(0,0)\)、\((1,0)\)，研究过\(S\)的弦所给出的参数关系。为何后一情形不再是互换两个自由端点的可逆对应？
+\exerciseitem{quadratic-exercise-62-02}分别取\(S=(0,0)\)、\((1,0)\)，研究过\(S\)的弦所给出的参数关系。为何后一情形不再是互换两个自由端点的可逆对应？
 
-（3）在单位圆上，证明弦\(C(t)C(u)\)过圆心的条件为\(tu=-1\)，并用齐次参数补全含无穷远参数的情形。它与三角参数中的相差\(\pi\)有何联系？
+\exerciseitem{quadratic-exercise-62-03}在单位圆上，证明弦\(C(t)C(u)\)过圆心的条件为\(tu=-1\)，并用齐次参数补全含无穷远参数的情形。它与三角参数中的相差\(\pi\)有何联系？
 
-（4）将圆作可逆仿射变换\(x=K\xi+q\)，证明上述弦、切线交点和定点极线的对应随之保持。若题目还要求两条弦垂直，应在圆化坐标中加入怎样的度量条件？
+\exerciseitem{quadratic-exercise-62-04}将圆作可逆仿射变换\(x=K\xi+q\)，证明上述弦、切线交点和定点极线的对应随之保持。若题目还要求两条弦垂直，应在圆化坐标中加入怎样的度量条件？
 \end{exercise}
 
 \subsection{曲线束与共同自极三角形}
@@ -174,7 +174,7 @@
 
 式\eqref{eq:quadratic-conic-pencil-polar-linear}对退化矩阵仍能计算，但若\(M(\lambda,\mu)P=0\)，所得是恒等式\(0=0\)，不能将它当作一条极线。退化成员可用于计算和构造，极点极线的一一对应则只属于非退化成员。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-113}
 对曲线束\(X^2+Y^2-Z^2+\tau XZ=0\)，固定\(P=(0,1,1)^T\)。求\(P\)的极线束及公共点，找出参数无穷远所对应的成员与极化直线。若将\(P\)改为\((0,1,0)^T\)，极线族有何变化？
 \end{example}
 
@@ -200,14 +200,14 @@
 \end{equation}
 三个点于是组成全体非退化成员的共同自极三角形；三个特殊参数分别使一个对角系数消失，产生退化成员。这里同时化简的是两个二次型，所用坐标基通常并不正交。并非每个实曲线束都满足三个不同实特征值的条件；不满足时，仍使用原来的矩阵束与极线表达。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-63}
 \mbox{}\par\nobreak
 
-（1）取\(M_0=\operatorname{diag}(1,1,-1)\)、\(M_1=\operatorname{diag}(1,2,-3)\)。求共同自极三角形与全部退化成员，并分别判断退化成员的实图形。
+\exerciseitem{quadratic-exercise-63-01}取\(M_0=\operatorname{diag}(1,1,-1)\)、\(M_1=\operatorname{diag}(1,2,-3)\)。求共同自极三角形与全部退化成员，并分别判断退化成员的实图形。
 
-（2）证明共同自极三角形的每个顶点，关于曲线束中所有非退化成员的极线均相同。将它与式\eqref{eq:quadratic-conic-pencil-polar-linear}中的向量成比例情形联系起来。
+\exerciseitem{quadratic-exercise-63-02}证明共同自极三角形的每个顶点，关于曲线束中所有非退化成员的极线均相同。将它与式\eqref{eq:quadratic-conic-pencil-polar-linear}中的向量成比例情形联系起来。
 
-（3）若两条生成曲线有共同点\(P\)，证明其极线束中的每条非零直线都经过\(P\)。对非退化成员，这些直线有怎样的几何意义？
+\exerciseitem{quadratic-exercise-63-03}若两条生成曲线有共同点\(P\)，证明其极线束中的每条非零直线都经过\(P\)。对非退化成员，这些直线有怎样的几何意义？
 \end{exercise}
 
 \subsection{固定直线的极点轨迹}
@@ -236,16 +236,16 @@
 \end{equation*}
 若\(l_1l_2l_3\ne0\)，三个坐标多项式线性无关：分别代入\(\lambda=-\mu\rho_i\)，恰好只有第\(i\)个坐标非零。补全后的极点轨迹因而是一条经过共同自极三角形三个顶点的二次曲线。固定直线经过某个顶点时，相应的\(l_i=0\)，轨迹就出现降为直线等情形。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-114}
 仍取\(M_0=\operatorname{diag}(1,1,-1)\)、\(M_1=\operatorname{diag}(1,2,-3)\)。求直线\(X+Y+Z=0\)关于曲线束各非退化成员的极点参数，并消去参数，写出轨迹方程。分别解释三个退化曲线参数在这条轨迹上补入的点。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-64}
 \mbox{}\par\nobreak
 
-（1）在上例中，将固定直线依次改为\(X+Y=0\)、\(X=0\)，求极点轨迹，说明二次参数如何约去公共因子或退化为常点。
+\exerciseitem{quadratic-exercise-64-01}在上例中，将固定直线依次改为\(X+Y=0\)、\(X=0\)，求极点轨迹，说明二次参数如何约去公共因子或退化为常点。
 
-（2）为什么不能由固定点的极线形成线束，直接断言固定直线的极点也必共线？从矩阵对参数的线性依赖与求逆两个步骤说明。
+\exerciseitem{quadratic-exercise-64-02}为什么不能由固定点的极线形成线束，直接断言固定直线的极点也必共线？从矩阵对参数的线性依赖与求逆两个步骤说明。
 \end{exercise}
 
 \subsection{一般极线族与包络}
@@ -285,18 +285,18 @@
 
 对于一般点轨迹，上述关系依然可以用于构造包络；若轨迹本身是一条直线，其切线恒定，特征点便恒为同一点，恢复为极线束的公共点。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-115}
 以单位圆确定极性。令点\(P\)沿椭圆\(x^2/a^2+y^2/b^2=1\)运动，求其极线族的包络。再取\(a=b=R\)，用圆的极线公式解释包络圆的半径为何是\(1/R\)。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-65}
 \mbox{}\par\nobreak
 
-（1）对直线族\(y=2tx-t^2\)，由式\eqref{eq:quadratic-envelope-contact-equations}求特征点及包络。它与抛物线\(y=x^2\)的切线族有何关系？
+\exerciseitem{quadratic-exercise-65-01}对直线族\(y=2tx-t^2\)，由式\eqref{eq:quadratic-envelope-contact-equations}求特征点及包络。它与抛物线\(y=x^2\)的切线族有何关系？
 
-（2）仍以单位圆确定极性，令点轨迹为\(y=x^2\)。分别用多项式参数和式\eqref{eq:quadratic-polar-envelope-conic}求包络，写出其普通坐标方程。
+\exerciseitem{quadratic-exercise-65-02}仍以单位圆确定极性，令点轨迹为\(y=x^2\)。分别用多项式参数和式\eqref{eq:quadratic-polar-envelope-conic}求包络，写出其普通坐标方程。
 
-（3）证明将\(l(t)\)换为\(c(t)l(t)\)，其中\(c\)可微且\(c(t)\ne0\)，不改变式\eqref{eq:quadratic-envelope-contact-equations}所确定的特征点。在参数作可微换元且导数非零时，同样验证这一点。
+\exerciseitem{quadratic-exercise-65-03}证明将\(l(t)\)换为\(c(t)l(t)\)，其中\(c\)可微且\(c(t)\ne0\)，不改变式\eqref{eq:quadratic-envelope-contact-equations}所确定的特征点。在参数作可微换元且导数非零时，同样验证这一点。
 \end{exercise}
 
 \subsection{参数的选择与综合运用}
@@ -314,7 +314,7 @@
 
 射影坐标处理共线、共点、相切及交比。需要长度、面积、夹角时，再回到普通坐标，使用4.2与4.6的变换及度量关系。参数中的无穷远值、方程的退化值和题目排除的重合配置，也应在解释参数结果时对应到几何对象。
 
-\begin{example}
+\begin{example}\label{q:quadratic-example-116}
 设椭圆\(x^2/a^2+y^2/b^2=1\)，其中\(a>b>0\)，固定圆化坐标中的点\(S'=(h,k)\)，其像为\(S=(ah,bk)\)。过\(S\)作弦\(AB\)，两端切线交于\(T\)。
 
 （1）圆化后用单位圆参数\(t,u\)表示\(A,B,T\)，写出弦过\(S\)的参数关系及\(T\)的轨迹方程。
@@ -324,14 +324,14 @@
 （3）将两条弦\(AB,CD\)所对应的切线交点记为\(T_1,T_2\)。证明\(T_1T_2\)是\(S\)的极线，且\(T_1,T_2\)的极线都经过\(S\)，说明所用结论来自哪一个点线对应。
 \end{example}
 
-\begin{exercise}
+\begin{exercise}\label{q:group-4-66}
 \mbox{}\par\nobreak
 
-（1）对单位圆，给定直线束\(X+\tau Y-2Z=0\)。求极点轨迹、切线参数，以及这些直线与圆的交点参数。比较从直线束直接联立与先转到极点一侧两条路径。
+\exerciseitem{quadratic-exercise-66-01}对单位圆，给定直线束\(X+\tau Y-2Z=0\)。求极点轨迹、切线参数，以及这些直线与圆的交点参数。比较从直线束直接联立与先转到极点一侧两条路径。
 
-（2）对椭圆\(x^2/9+y^2/4=1\)，点\(P\)在\(x+y=3\)上运动。求极线束的公共点及其中的两条实切线，并说明哪些参数对应穿过椭圆的割线。
+\exerciseitem{quadratic-exercise-66-02}对椭圆\(x^2/9+y^2/4=1\)，点\(P\)在\(x+y=3\)上运动。求极线束的公共点及其中的两条实切线，并说明哪些参数对应穿过椭圆的割线。
 
-（3）设\(Q(X)=X^TMX\)，\(P\)不在曲线上。证明曲线束\(Q(X)+\tau(P^TMX)^2=0\)中有一个退化成员，其退化点为\(P\)。求该参数，并说明\(P\)的极线为什么在这个曲线束中具有特殊地位。
+\exerciseitem{quadratic-exercise-66-03}设\(Q(X)=X^TMX\)，\(P\)不在曲线上。证明曲线束\(Q(X)+\tau(P^TMX)^2=0\)中有一个退化成员，其退化点为\(P\)。求该参数，并说明\(P\)的极线为什么在这个曲线束中具有特殊地位。
 
-（4）选取4.11的一个帕斯卡或布里昂雄配置，用本节点线参数表达其关联条件，区分其中的线性关系与二次关系。
+\exerciseitem{quadratic-exercise-66-04}选取4.11的一个帕斯卡或布里昂雄配置，用本节点线参数表达其关联条件，区分其中的线性关系与二次关系。
 \end{exercise}

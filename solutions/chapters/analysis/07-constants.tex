@@ -5,7 +5,7 @@
 \label{sol:sec:analysis:7}
 
 % ITEM: analysis-partition-product
-\solutionitem{analysis-partition-product}{例1.22}
+\notesexample{analysis-partition-product}
 已知正数\(a\)，将其分成若干部分，若要使它们的乘积达到最大，应该怎样分？
 \solutionanswer
 先固定份数，再比较份数变化。设分成\(m\)个正数\(x_1,\ldots,x_m\)，其和为\(a\)。由算术平均与几何平均不等式，
@@ -25,7 +25,7 @@ T_{m-1}\le a\le T_m.
 
 
 % ITEM: analysis-e-properties
-\solutionitem{analysis-e-properties}{研究题：关于数e的基本命题（1.7.2）}
+\solutionitem{analysis-e-properties}{研究题：关于数e的基本命题（\getrefnumber{notes-loc:analysis-e-properties}）}
 设\(e_{n} = {\left( 1 + \frac{1}{n} \right)}^{n} , n \in \mathbb{N}^{*}\)，证明：\(\left\{ e_{n} \right\}\)严格单调递增且收敛.
 
 （1）证明：\(e = \sum _{n = 0}^{\infty} \frac{1}{n !}\).
@@ -38,7 +38,7 @@ T_{m-1}\le a\le T_m.
 
 （5）\(\lim_{n \to \infty} \frac{n}{\sqrt[n]{n !}} = e\).
 \solutionanswer
-\(e_n\)严格递增且收敛已在例1.12证明，这里沿用其二项展开。
+\(e_n\)严格递增且收敛已在例\ref*{notes-q:analysis-e-sequence-convergence}证明，这里沿用其二项展开。
 
 （1）先由\(1/k!\le2^{-(k-1)}\)（\(k\ge2\)）知\(S=\sum_{k=0}^{\infty}1/k!\)收敛。二项展开给出\(e_n\le\sum_{k=0}^n1/k!\le S\)，故\(e\le S\)。对任意固定的\(m\)，当\(n\ge m\)时又有
 \[
@@ -69,7 +69,7 @@ c_{n+1}-c_n=n\ln\left(1+\frac1n\right)=\ln e_n\to1.
 
 
 % ITEM: analysis-euler-constant
-\solutionitem{analysis-euler-constant}{研究题：Euler常数（1.7.3）}
+\solutionitem{analysis-euler-constant}{研究题：Euler常数（\getrefnumber{notes-loc:analysis-euler-constant}）}
 证明：数列\(\left\{ \gamma_{n} \right\}\)收敛，其中\(\gamma_{n} = \sum _{i = 1}^{n} \frac{1}{i} - \ln n , n \in \mathbb{N}^{*}\)。其极限称为{\heiti{}Euler常数}，记为\(\gamma\)。
 
 计算极限：
@@ -96,7 +96,7 @@ c_{n+1}-c_n=n\ln\left(1+\frac1n\right)=\ln e_n\to1.
 
 
 % ITEM: analysis-euler-irrationality-question
-\solutionitem{analysis-euler-irrationality-question}{思考：Euler常数的无理性（1.7.3）}
+\solutionitem{analysis-euler-irrationality-question}{思考：Euler常数的无理性（\getrefnumber{notes-loc:analysis-euler-constant}）}
 Euler常数\(\gamma\)是否是无理数？
 \solutionanswer
 目前尚不知道\(\gamma\)是有理数还是无理数。\footnote{参见Michael R. Powers的论文摘要，\url{https://arxiv.org/abs/2511.01849v7}，核对日期为2026年11月17日。}
@@ -104,7 +104,7 @@ Euler常数\(\gamma\)是否是无理数？
 
 
 % ITEM: analysis-e-limits
-\solutionitem{analysis-e-limits}{例1.23}
+\notesexample{analysis-e-limits}
 计算以下极限：
 
     （1）\(\lim_{n \to \infty} {\left( 1 - \frac{1}{n} \right)}^{n}\),

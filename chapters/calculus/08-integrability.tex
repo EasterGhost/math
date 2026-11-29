@@ -39,7 +39,7 @@
 \end{equation*}
 任意两个分割都可以把分点合在一起，得到共同加细分割。因此一个分割的下和不会超过另一个分割的上和。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-056}
 对\(f(x)=x^2\)，求\([0,1]\)上等分分割的上下和之差。再考察只在\(x=1/2\)处取\(1\)、其余位置为零的函数：哪些小段有非零振幅？说明这些小段的总贡献为何趋零。
 \end{example}
 
@@ -105,14 +105,14 @@
 
 上述估计还控制同一分割上的取样差异。任意两组取样和都在上下和之间，故其差的绝对值不超过\(U-L\)。当\(|f'|\le K\)时，对\([a,b]\)作\(n\)等分，只须\(n>K(b-a)^2/\varepsilon\)，就能使全部取样和之间的差小于\(\varepsilon\)。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-35}
 \mbox{}\par\nobreak
 
-（1）设\(|f(u)-f(v)|\le C\sqrt{|u-v|}\)。给出上下和之差关于\(\|P\|\)的界，并证明可积性。
+\exerciseitem{calculus-exercise-34-01}设\(|f(u)-f(v)|\le C\sqrt{|u-v|}\)。给出上下和之差关于\(\|P\|\)的界，并证明可积性。
 
-（2）用上题的方法处理\(f(x)=\sqrt{x}\)、\(0\le x\le1\)。为什么不能直接在整个区间上使用一个有限的导数上界？
+\exerciseitem{calculus-exercise-34-02}用上题的方法处理\(f(x)=\sqrt{x}\)、\(0\le x\le1\)。为什么不能直接在整个区间上使用一个有限的导数上界？
 
-（3）对\(f(x)=|x-1/2|\)、\(0\le x\le1\)，估计\(n\)等分时的上下和之差，并求使任意两组取样和相差小于\(10^{-3}\)的一个充分条件。
+\exerciseitem{calculus-exercise-34-03}对\(f(x)=|x-1/2|\)、\(0\le x\le1\)，估计\(n\)等分时的上下和之差，并求使任意两组取样和相差小于\(10^{-3}\)的一个充分条件。
 \end{exercise}
 
 \subsection{单调函数的可积性}
@@ -130,7 +130,7 @@
 
 连续函数的证明使每段振幅都小；单调函数的证明则利用各段增量相加后恰为总增量。某些包含跳点的小段振幅并不随段长趋零，但它们对和式的影响仍可控制。
 
-\begin{example}
+\begin{example}\label{q:calculus-example-057}
 对上一节的阶跃函数和无穷阶梯函数\(g\)，分别解释上述估计如何证明可积性。是否需要先数清全部间断点？
 \end{example}
 
@@ -152,12 +152,12 @@
 \end{equation*}
 所以\(q\)可积且积分为零。由线性性，任意可积函数加上这样的\(q\)，积分保持不变。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-36}
 \mbox{}\par\nobreak
 
-（1）对\(f(x)=\sin(1/x)\)、\(x>0\)，零点补零，具体说明怎样先选\([0,\ell]\)，再在\([\ell,1]\)上细分，使上下和之差小于给定误差。
+\exerciseitem{calculus-exercise-35-01}对\(f(x)=\sin(1/x)\)、\(x>0\)，零点补零，具体说明怎样先选\([0,\ell]\)，再在\([\ell,1]\)上细分，使上下和之差小于给定误差。
 
-（2）某函数除有限个点外等于\(x^2\)。证明它在\([0,1]\)上可积并求积分。若改为所有有理点处任意改变取值，原结论是否还必然成立？
+\exerciseitem{calculus-exercise-35-02}某函数除有限个点外等于\(x^2\)。证明它在\([0,1]\)上可积并求积分。若改为所有有理点处任意改变取值，原结论是否还必然成立？
 \end{exercise}
 
 \subsection{可积函数的运算}
@@ -182,12 +182,12 @@
 
 这些结论说明\(\mathcal R[a,b]\)在常用运算下具有稳定的结构。连续函数还有额外性质：对连续\(f\)，\(\int f^2=0\)能推出\(f\equiv0\)；若只要求可积，单点取值的改变就使这一推断失效。
 
-\begin{exercise}
+\begin{exercise}\label{q:group-5-37}
 \mbox{}\par\nobreak
 
-（1）若\(f,g\)可积，证明\(|f-g|\)、\((f+g)^2\)可积。说明积分\(\int fg\)与\((\int f)(\int g)\)一般没有相等关系。
+\exerciseitem{calculus-exercise-36-01}若\(f,g\)可积，证明\(|f-g|\)、\((f+g)^2\)可积。说明积分\(\int fg\)与\((\int f)(\int g)\)一般没有相等关系。
 
-（2）构造不可积函数\(h\)，使\(|h|\)和\(h^2\)都可积。可考虑在有理点、无理点取不同符号。
+\exerciseitem{calculus-exercise-36-02}构造不可积函数\(h\)，使\(|h|\)和\(h^2\)都可积。可考虑在有理点、无理点取不同符号。
 
-（3）对上一节的\(D\)，直接求任意分割的上和与下和，用判据再次说明它不可积。
+\exerciseitem{calculus-exercise-36-03}对上一节的\(D\)，直接求任意分割的上和与下和，用判据再次说明它不可积。
 \end{exercise}
