@@ -7,6 +7,51 @@
 \solutionanswer
 整数解为 \(\{-2,-1,0,1,2\}\)。实数解是 \((-\sqrt5,\sqrt5)\)，例如 \(\tfrac12\) 属于后者而不属于前者。
 
+% ITEM: sets-ascent-steps-gaokao-2026
+\notesexample{sets-ascent-steps-gaokao-2026}
+（2026年高考全国I卷第19题）设函数 \(f\) 的定义域为 \(\mathbb R\)，当 \(x<0\) 时，\(f(x)=2^x\)。对每个 \(x_0\in\mathbb R\)，令
+\[
+ D(x_0)=\{d\in\mathbb R:f(x_0+d)>f(x_0)\}.
+\]
+
+（1）若 \(x\ge0\) 时 \(f(x)=1-x\)，求 \(D(-1)\)。
+
+（2）若 \(f\) 是奇函数，证明：当 \(x_1x_2\ne0\) 且 \(f(x_1)\le f(x_2)\) 时，\(D(x_2)\subseteq D(x_1)\)。
+
+（3）设 \(f\) 满足：对任意 \(u,v\in\mathbb R\)，若 \(f(u)\le f(v)\)，则 \(D(v)\subseteq D(u)\)；且对一切 \(0<x<1\)，有 \(f(x)<f(0)\)。证明：
+
+\exercisesubitem{1}\(f(0)\ge1\)；\quad
+\exercisesubitem{2}\(f\) 在 \((0,+\infty)\) 上严格递增。
+\solutionanswer
+（1）\(f(-1)=\tfrac12\)。解 \(f(x)>\tfrac12\) 得 \(-1<x<\tfrac12\)。集合 \(D(-1)\) 的元素是从 \(-1\) 到 \(x\) 的位移 \(d=x+1\)，故 \(D(-1)=(0,\tfrac32)\)。
+
+（2）由奇性，\(f(0)=0\)，且 \(x>0\) 时 \(f(x)=-2^{-x}\)。函数在两个半轴上分别递增，负半轴上的值为正，正半轴上的值为负。因此
+\[
+ D(x)=\begin{cases}
+ (0,-x),&x<0,\\
+ (-\infty,-x]\cup(0,+\infty),&x>0.
+ \end{cases}
+\]
+两起点在同一半轴时，\(f(x_1)\le f(x_2)\) 给出 \(x_1\le x_2\)，由区间端点即得所需包含关系。若两起点异号，则 \(x_1>0>x_2\)，此时 \(D(x_2)\subseteq(0,+\infty)\subseteq D(x_1)\)。
+
+（3）若同一步长 \(d\) 属于 \(D(v)\) 而不属于 \(D(u)\)，则 \(D(v)\not\subseteq D(u)\)，由题设必有 \(f(u)>f(v)\)。
+
+\exercisesubitem{1}任取 \(a<0\) 和 \(0<h<\min\{1,-a\}\)。从 \(a\) 向右走 \(h\) 仍在负半轴，故 \(h\in D(a)\)；由 \(f(h)<f(0)\) 知 \(h\notin D(0)\)。于是 \(f(0)>f(a)=2^a\)。令 \(a\to0^-\)，得 \(f(0)\ge1\)。
+
+\exercisesubitem{2}先证 \(0<s<1\) 时 \(f(s)\le0\)。由 \(f(0)>f(s)\) 知 \(-s\in D(s)\)，但从任一负数 \(a\) 向左走 \(s\) 都使函数值减小，故 \(-s\notin D(a)\)。于是 \(f(s)<2^a\)，令 \(a\to-\infty\) 即得。
+
+任取 \(x>0\)，固定 \(0<s<\min\{1,x\}\)，记 \(h=x-s\)。取任意 \(a<-h\)，比较同一步长 \(d=s-a\)：
+\[
+ \begin{array}{ccc}
+ a   &\xrightarrow{\ d\ }&s\\
+ a+h &\xrightarrow{\ d\ }&x
+ \end{array}
+ \qquad D(a+h)\subseteq D(a)\quad\bigl(f(a)<f(a+h)\bigr).
+\]
+第一行从正值 \(2^a\) 走到非正值 \(f(s)\)，故 \(d\notin D(a)\)，从而 \(d\notin D(a+h)\)。读第二行便得 \(f(x)\le2^{a+h}\)。令 \(a\to-\infty\)，得整个正半轴上 \(f(x)\le0\)。
+
+最后，任取 \(0<x<y\)，记 \(h=y-x\)。选 \(a<-h\)，则 \(h\in D(a)\)。由 \(f(x)\le0<f(a)\) 得 \(D(a)\subseteq D(x)\)，故 \(h\in D(x)\)，即 \(f(y)>f(x)\)。
+
 % ITEM: sets-logic-1-1
 \notesexercise{sets-logic-1-1}
 设 \(A=\{x\in\mathbb Z:x=2k+1,\ k\in\mathbb Z\}\)，\(B=\{x\in\mathbb Z:x=2k-1,\ k\in\mathbb Z\}\)。证明 \(A=B\)。
