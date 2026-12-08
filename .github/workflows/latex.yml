@@ -9,6 +9,12 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - name: Restore figure PDFs
+        id: figures
+        uses: actions/cache@v4
+        with:
+          path: media/*.pdf
+          key: figures-alpine-tl2025-${{ runner.arch }}-${{ hashFiles('media/*.tex', 'scripts/ci-build-figures.sh') }}
       - name: Build figures, lecture notes and solutions
         uses: xu-cheng/latex-action@v4
         with:
@@ -18,9 +24,7 @@ jobs:
             main.tex
             solutions.tex
           pre_compile: |
-            for fig in media/*.tex; do
-              xelatex -interaction=batchmode -halt-on-error -output-directory=media "$fig" || { cat "media/$(basename "$fig" .tex).log"; exit 1; }
-            done
+            bash scripts/ci-build-figures.sh "${{ steps.figures.outputs.cache-hit }}"
       - uses: actions/upload-artifact@v4
         with:
           name: lecture-pdfs
