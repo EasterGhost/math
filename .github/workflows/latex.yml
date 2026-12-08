@@ -4,30 +4,66 @@ on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 
+concurrency:
+  group: latex-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-24.04
+    env:
+      # Historic TeX Live 2025, including the Fandol fonts; pin for cache compatibility.
+      TEX_IMAGE: ghcr.io/xu-cheng/texlive-historic-alpine@sha256:73a48f4fc1d3ee7357c8ea5d274af161541c0981432da33339eed7ac1f8e083d
     steps:
       - uses: actions/checkout@v4
-      - name: Restore figure PDFs
-        id: figures
+      - name: Identify build inputs
+        id: inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Include filenames as well as object IDs, so renames invalidate the snapshot.
+          prefix="latex-v1-$RUNNER_ARCH-${TEX_IMAGE##*@sha256:}-${{ hashFiles('scripts/ci-build-figures.sh', '.github/workflows/latex.yml') }}-"
+          input=$(git ls-files -s -z -- main.tex solutions.tex '*.cls' '*.sty' chapters solutions media | sha256sum | cut -d' ' -f1)
+          echo "prefix=$prefix" >> "$GITHUB_OUTPUT"
+          echo "key=$prefix$input" >> "$GITHUB_OUTPUT"
+      - name: Restore incremental build
+        id: cache
         uses: actions/cache@v4
         with:
-          path: media/*.pdf
-          key: figures-alpine-tl2025-${{ runner.arch }}-${{ hashFiles('media/*.tex', 'scripts/ci-build-figures.sh') }}
-      - name: Build figures, lecture notes and solutions
-        uses: xu-cheng/latex-action@v4
-        with:
-          texlive_version: 2025
-          latexmk_use_xelatex: true
-          root_file: |
-            main.tex
-            solutions.tex
-          pre_compile: |
-            bash scripts/ci-build-figures.sh "${{ steps.figures.outputs.cache-hit }}"
+          key: ${{ steps.inputs.outputs.key }}
+          restore-keys: ${{ steps.inputs.outputs.prefix }}
+          path: |
+            media/*.pdf
+            .ci-figures/
+            main.pdf
+            solutions.pdf
+            *.aux
+            chapters/*.aux
+            *.out
+            *.toc
+            *.fls
+            *.fdb_latexmk
+            *.xdv
+            main.log
+            solutions.log
+      - name: Build changed figures and documents
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          docker run --rm --volume "$PWD:/work" --workdir /work --entrypoint bash "$TEX_IMAGE" -euo pipefail -c '
+            bash scripts/ci-build-figures.sh
+            for doc in main solutions; do
+              start=$SECONDS
+              latexmk -xelatex -interaction=nonstopmode -halt-on-error -file-line-error "$doc.tex"
+              echo "$doc: $((SECONDS - start))s"
+            done
+          '
+      - name: Verify both PDFs
+        run: test -s main.pdf && test -s solutions.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: lecture-pdfs
+          compression-level: 0
           path: |
             main.pdf
             solutions.pdf
