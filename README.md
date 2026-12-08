@@ -42,7 +42,7 @@
 
 ## 编译
 
-当前排版使用TeX Live与XeLaTeX，并调用Windows中文字体，包括宋体、黑体和楷体。其他系统需相应配置字体；字体变化可能影响分页。
+本地定稿使用 TeX Live、XeLaTeX 和 Windows 的宋体、黑体、楷体。GitHub Actions 在推送、拉取请求或手动运行时，用 TeX Live 2025 和 Fandol 中文字体依次编译插图、正文和解答册。在 Actions 的 “Build lecture PDFs” 成功运行页面下载 `lecture-pdfs` 即可取得两册 PDF。CI 用于检查编译和预览，字体不同可能导致分页与 Windows 定稿不同。
 
 以下命令在仓库根目录的PowerShell中执行，需确保`xelatex`与`latexmk`已加入`PATH`。
 

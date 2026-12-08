@@ -3,7 +3,7 @@ from pathlib import Path
 from math import sin,cos,tan,radians,hypot
 here=Path(__file__).resolve().parent
 alpha=radians(30);h=.6;k=tan(alpha)
-lines=[r'\documentclass[tikz,border=3pt]{standalone}',r'\usepackage[UTF8,fontset=windows]{ctex}',r'\usepackage{amsmath}',r'\definecolor{sectionblue}{HTML}{245C86}',r'\begin{document}',r'\begin{tikzpicture}[line cap=round,line join=round,font=\small]']
+lines=[r'\documentclass[tikz,border=3pt]{standalone}',r'\usepackage[UTF8]{ctex}',r'\usepackage{amsmath}',r'\definecolor{sectionblue}{HTML}{245C86}',r'\begin{document}',r'\begin{tikzpicture}[line cap=round,line join=round,font=\small]']
 def co(x,z):return f'({x:.5f},{z:.5f})'
 for index,(name,beta_deg,zmin,zmax) in enumerate([('椭圆',20,-.2,2.6),('抛物线',60,-.2,2.6),('双曲线',80,-3,2)]):
  beta=radians(beta_deg);scale=4/(zmax-zmin)
