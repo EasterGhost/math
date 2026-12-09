@@ -11,9 +11,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    env:
-      # Historic TeX Live 2025, including the Fandol fonts; pin for cache compatibility.
-      TEX_IMAGE: ghcr.io/xu-cheng/texlive-historic-alpine@sha256:73a48f4fc1d3ee7357c8ea5d274af161541c0981432da33339eed7ac1f8e083d
     steps:
       - uses: actions/checkout@v4
       - name: Identify build inputs
@@ -22,7 +19,7 @@ jobs:
         run: |
           set -euo pipefail
           # Include filenames as well as object IDs, so renames invalidate the snapshot.
-          prefix="latex-v1-$RUNNER_ARCH-${TEX_IMAGE##*@sha256:}-${{ hashFiles('scripts/ci-build-figures.sh', '.github/workflows/latex.yml') }}-"
+          prefix="latex-native-v1-$RUNNER_ARCH-${{ hashFiles('scripts/ci-build-figures.sh', 'scripts/ci-texlive.sh', '.github/workflows/latex.yml') }}-"
           input=$(git ls-files -s -z -- main.tex solutions.tex '*.cls' '*.sty' chapters solutions media | sha256sum | cut -d' ' -f1)
           echo "prefix=$prefix" >> "$GITHUB_OUTPUT"
           echo "key=$prefix$input" >> "$GITHUB_OUTPUT"
@@ -46,18 +43,27 @@ jobs:
             *.xdv
             main.log
             solutions.log
+      - name: Restore compact TeX Live
+        if: steps.cache.outputs.cache-hit != 'true'
+        id: tex
+        uses: actions/cache@v4
+        with:
+          key: native-tex-ubuntu24-x64-${{ hashFiles('scripts/ci-texlive.sh') }}
+          path: ~/.ci-texlive
+      - name: Install compact TeX Live
+        if: steps.cache.outputs.cache-hit != 'true' && steps.tex.outputs.cache-hit != 'true'
+        run: bash scripts/ci-texlive.sh
       - name: Build changed figures and documents
         if: steps.cache.outputs.cache-hit != 'true'
         shell: bash
         run: |
-          docker run --rm --volume "$PWD:/work" --workdir /work --entrypoint bash "$TEX_IMAGE" -euo pipefail -c '
-            bash scripts/ci-build-figures.sh
-            for doc in main solutions; do
-              start=$SECONDS
-              latexmk -xelatex -interaction=nonstopmode -halt-on-error -file-line-error "$doc.tex"
-              echo "$doc: $((SECONDS - start))s"
-            done
-          '
+          export PATH="$HOME/.ci-texlive/bin/x86_64-linux:$PATH"
+          bash scripts/ci-build-figures.sh
+          for doc in main solutions; do
+            start=$SECONDS
+            latexmk -xelatex -interaction=nonstopmode -halt-on-error -file-line-error "$doc.tex"
+            echo "$doc: $((SECONDS - start))s"
+          done
       - name: Verify both PDFs
         run: test -s main.pdf && test -s solutions.pdf
       - uses: actions/upload-artifact@v4
