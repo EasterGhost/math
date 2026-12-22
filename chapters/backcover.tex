@@ -1,0 +1,13 @@
+% 双面印刷时，封底应在最后一张纸的背面。
+\clearpage
+\ifodd\value{page}
+  \thispagestyle{empty}\null\newpage
+\fi
+\thispagestyle{empty}
+\vbox to \textheight{%
+  \kern 24pt
+  \vfil
+  \hbox to \textwidth{\hfil\kaiti\fontsize{12pt}{22pt}\selectfont 纯白即是我对你的期待\hfil}%
+  \vfil
+  \kern -24pt
+}
