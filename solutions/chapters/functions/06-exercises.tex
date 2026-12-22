@@ -345,4 +345,31 @@ B&C&c=\sin C/\sin A\\\hline
 故共有两个三角形。
 
 \exercisesubitem{2}在\((0,\pi)\)内，两个互补的角具有相同正弦，须继续用三角形内角和检查哪些角可取。本题两者都保留。已知两边及夹角时，余弦定理唯一确定第三边，再确定其余角，没有这里的两角选择。
+
+
+% ITEM: functions-horizontal-chords
+\notesexercise{functions-horizontal-chords}
+设\(f\)在\([0,1]\)上连续，且\(f(0)=f(1)\)。证明：对任意正整数\(n\)，\(f\)的图像上都有长为\(1/n\)的水平弦，即存在\(x\in[0,1-1/n]\)，使\(f(x+1/n)=f(x)\)。\optionalexercisepart{任给}\(h\in(0,1)\)，若\(1/h\)不是整数，构造一个满足上述连续性和端点条件的函数，使其图像上没有长为\(h\)的水平弦。
+\solutionanswer
+习题\ref*{notes-q:functions-equal-half-shift}中比较了相距\(1/2\)的两点的函数值。现在令
+\[
+g(x)=f(x+1/n)-f(x),\qquad 0\le x\le 1-1/n.
+\]
+将\([0,1]\)等分成\(n\)段，把每段右端与左端的函数值之差相加，得到
+\[
+\sum_{k=0}^{n-1}g\left(\frac{k}{n}\right)
+=\sum_{k=0}^{n-1}\left[f\left(\frac{k+1}{n}\right)-f\left(\frac{k}{n}\right)\right]
+=f(1)-f(0)=0.
+\]
+若其中一项为零，便得到所求的水平弦；否则必有两项异号，由\(g\)的连续性和零点存在定理，\(g\)在这两个分点之间有零点。
+
+\optionalexercisepart{要使}\(f(x+h)-f(x)\)处处不为零，可以让这个差为非零常数。取周期为\(h\)的函数\(p(x)=\sin^2(\pi x/h)\)，平移\(h\)时它的值不变。由于\(1/h\)不是整数，\(p(0)=0\)而\(p(1)>0\)。连接图像两端点的直线为\(y=xp(1)\)。从\(p(x)\)中减去\(xp(1)\)，令
+\[
+f(x)=\sin^2\frac{\pi x}{h}-x\sin^2\frac{\pi}{h}.
+\]
+于是\(f\)在\([0,1]\)上连续，且\(f(0)=f(1)=0\)。对任意\(x\in[0,1-h]\)，都有
+\[
+f(x+h)-f(x)=-h\sin^2\frac{\pi}{h}<0,
+\]
+故图像上没有长为\(h\)的水平弦。
 \par
