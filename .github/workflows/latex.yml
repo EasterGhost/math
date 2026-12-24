@@ -19,7 +19,8 @@ jobs:
         run: |
           set -euo pipefail
           # Include filenames as well as object IDs, so renames invalidate the snapshot.
-          prefix="latex-native-v1-$RUNNER_ARCH-${{ hashFiles('scripts/ci-build-figures.sh', 'scripts/ci-texlive.sh', '.github/workflows/latex.yml') }}-"
+          fonts=$(fc-list -f '%{family}:%{fontversion}\n' | LC_ALL=C sort | sha256sum | cut -d' ' -f1)
+          prefix="latex-native-v1-$RUNNER_ARCH-$fonts-${{ hashFiles('scripts/ci-build-figures.sh', 'scripts/ci-fonts.sh', 'scripts/ci-texlive.sh', '.github/workflows/latex.yml') }}-"
           input=$(git ls-files -s -z -- main.tex solutions.tex '*.cls' '*.sty' chapters solutions media | sha256sum | cut -d' ' -f1)
           echo "prefix=$prefix" >> "$GITHUB_OUTPUT"
           echo "key=$prefix$input" >> "$GITHUB_OUTPUT"
@@ -58,6 +59,8 @@ jobs:
         shell: bash
         run: |
           export PATH="$HOME/.ci-texlive/bin/x86_64-linux:$PATH"
+          bash scripts/ci-fonts.sh
+          export TEXINPUTS="$PWD/.ci-fonts:" TTFONTS="$PWD/.ci-fonts:"
           bash scripts/ci-build-figures.sh
           for doc in main solutions; do
             start=$SECONDS

@@ -3,7 +3,12 @@
 
 \LoadClass[UTF8,openany]{ctexbook}
 
-\ifdefined\setCJKfamilyfont
+\ifdefined\MathNotesCIFonts
+  \providecommand{\kaiti}{}
+  \renewcommand{\kaiti}{\upshape\CJKfamily{zhkai}}
+  \renewcommand{\kaishu}{\kaiti}
+  \renewcommand{\heiti}{\upshape\CJKfamily{zhhei}}
+\else\ifdefined\setCJKfamilyfont
   \IfFontExistsTF{KaiTi}
     {\setCJKfamilyfont{mathnoteskai}[AutoFakeBold=2]{KaiTi}}
     {\setCJKfamilyfont{mathnoteskai}[AutoFakeBold=2]{FandolKai-Regular.otf}}
@@ -19,7 +24,7 @@
   \renewcommand{\heiti}{\upshape\CJKfamily{mathnoteshei}}
 \else
   \providecommand{\kaiti}{\kaishu}
-\fi
+\fi\fi
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}

@@ -24,6 +24,7 @@ __pycache__/
 .vscode/
 docs/
 tmp/
+/.ci-fonts/
 
 # Local companion-book authoring workflow and review records.
 /solutions/tools/
