@@ -90,13 +90,6 @@ for y,label in [(.25,'1/4'),(.75,'3/4'),(1,'1')]:body+=node(-.04,y,f"${label}$",
 FIGURES['probability-cdf']=body+"\\end{scope}\n"
 
 normal=lambda x:exp(-x*x/2)/sqrt(2*pi)
-body="\\begin{scope}[x=1.4cm,y=6cm]\n"+axes(-3.5,3.6,0,.51,"z","\\varphi(z)")
-points=[(-1,0)]+[(-1+2*i/100,normal(-1+2*i/100)) for i in range(101)]+[(1,0)]
-body+='\\fill[curveblue!15] '+'--'.join(coord(x,y) for x,y in points)+'--cycle;\n'
-body+=curve(normal,-3.3,3.3)
-for x in [-2,-1,1,2]:body+=node(x,-.012,f"${x}$","below")
-body+=node(0,.21,'$P(-1<Z<1)$')
-FIGURES['probability-normal']=body+"\\end{scope}\n"
 
 # Ideal Galton board: eight independent left/right decisions. Bin heights are
 # exact binomial probabilities, rather than an observed or simulated ball pile.
