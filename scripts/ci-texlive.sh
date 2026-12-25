@@ -11,4 +11,4 @@ tlmgr option repository https://texlive.info/historic/systems/texlive/2025/tlnet
 tlmgr option docfiles 0
 tlmgr option srcfiles 0
 tlmgr update --self
-tlmgr install latexmk xetex fandol ctex xecjk standalone pgf adjustbox amscls amsfonts amsmath booktabs capt-of geometry hyperref needspace placeins tools varwidth wrapfig xcolor zapfding
+tlmgr install latexmk xetex fandol cm-unicode ctex xecjk standalone pgf adjustbox amscls amsfonts amsmath booktabs capt-of geometry hyperref needspace placeins tools varwidth wrapfig xcolor zapfding
