@@ -1,0 +1,25 @@
+\section{量词}
+
+% ITEM: sets-logic-4-0
+\notesexample{sets-logic-4-0}
+比较“每个整数都有比它大的整数”和“有一个整数比所有整数都大”。用量词写出两句话，并分别判断真假。
+\solutionanswer
+两句依次为 \(\forall n\in\mathbb Z,\ \exists m\in\mathbb Z,\ m>n\) 和 \(\exists m\in\mathbb Z,\ \forall n\in\mathbb Z,\ m>n\)。第一句为真：给定 \(n\) 后取 \(m=n+1\)。第二句为假：任给 \(m\)，只须取 \(n=m\) 就不满足不等式。
+
+% ITEM: sets-logic-4-1
+\notesexercise{sets-logic-4-1}
+写出“对每个实数 \(x\)，都有 \(x^2\geq x\)”的否定，并给出一个使否定成立的数。
+\solutionanswer
+否定是“存在实数 \(x\)，使 \(x^2<x\)”。例如 \(x=\tfrac12\) 时，\(\tfrac14<\tfrac12\)。
+
+% ITEM: sets-logic-4-2
+\notesexercise{sets-logic-4-2}
+把若干整数放在一起，记为\(S\)，其中至少有一个数。用量词写出“\(S\)中有最大的数”，再把它的否定译成一句话。
+\solutionanswer
+原命题为 \(\exists m\in S,\ \forall n\in S,\ n\le m\)。否定为 \(\forall m\in S,\ \exists n\in S,\ n>m\)：任取 \(S\) 中的一个数，在 \(S\) 中都能找到比它更大的数。这里要求 \(m\in S\)，因为讨论的是最大元素。
+
+% ITEM: sets-logic-3-0
+\notesexample{sets-logic-3-0}
+设 \(x\) 为实数。“\(x>1\)”是“\(x^2>1\)”的什么条件？增加对 \(x\) 的范围限制，使两者等价。
+\solutionanswer
+前者是后者的充分条件；\(x=-2\) 说明它不是必要条件。由于 \(x^2>1\) 等价于 \(x>1\) 或 \(x<-1\)，例如限制 \(x\geq0\)，就只剩 \(x>1\) 这一支。

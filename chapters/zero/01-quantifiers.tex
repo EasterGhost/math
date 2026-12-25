@@ -1,0 +1,129 @@
+\section{量词}\label{sec:zero-quantifiers}
+\subsection{全称量词和存在量词}
+
+阅览室新到了一批书。过了一段时间，有人问：“班上的学生都读过这些书吗？”若只许回答“是”或“否”，我们得先问清楚，他的意思是每人都读过其中的某一本，还是每人都把这批书读完了。
+
+暂且只考虑本班的学生和这批书。用\(\forall\)表示“任意一个”，用\(\exists\)表示“至少有一个”或“存在一个”，我们可以把前一种说法写成
+\begin{equation}\label{eq:zero-each}
+ \forall\,\text{学生 }x,\quad \exists\,\text{书 }y,\quad x\text{ 读过 }y .
+\end{equation}
+后一种说法只须把第二个符号也换成\(\forall\)，即
+\begin{equation}\label{eq:zero-each-2}
+\forall\,\text{学生 }x,\quad \forall\,\text{书 }y,\quad x\text{ 读过 }y .
+\end{equation}
+这两个符号称为{\heiti{}量词}，其中\(\forall\)称为{\heiti{}全称量词}，\(\exists\)称为{\heiti{}存在量词}。
+
+回到式\eqref{eq:zero-each}，将“\(\forall\,\text{学生 }x\)”和“\(\exists\,\text{书 }y\)”交换次序，得到
+\begin{equation}\label{eq:zero-common}
+ \exists\,\text{书 }y,\quad \forall\,\text{学生 }x,\quad x\text{ 读过 }y .
+\end{equation}
+这就要求有一本书，全班每个人都读过。为便于比较，暂且只考虑下面三名学生和三本书。表中的1表示读过，0表示没有读过。
+\begin{center}
+三名学生的阅读记录\\[4pt]
+\begin{tabular}{c@{\qquad}ccc}
+\toprule
+ & 甲书 & 乙书 & 丙书\\
+\midrule
+小周 & 1 & 1 & 0\\
+小林 & 0 & 1 & 1\\
+小陈 & 1 & 0 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+式\eqref{eq:zero-each}要求每行至少有一个1，式\eqref{eq:zero-each-2}要求每一格都是1，式\eqref{eq:zero-common}要求至少有一列全是1。表中只有第一个要求得到满足。
+
+{\kaiti{}思考\quad 若将表中任意一个0改成1，哪一个要求也能得到满足？能否只改一格，使第一个要求不再满足？}
+
+\subsection{命题}
+
+\begin{definition}
+能够判断真假的陈述句称为{\heiti{}命题}。成立的命题称为真命题，不成立的命题称为假命题。
+\end{definition}
+
+“\(6\)是偶数”是真命题，“所有奇数都是质数”是假命题。至于“\(n\)是偶数”，单凭这几个字还不能判断真假。把这个条件记作\(P(n)\)，便可以说\(P(6)\)成立，\(P(7)\)不成立。也可以不指定某一个数，而说“存在整数\(n\)，使\(P(n)\)成立”。这同样是一个命题。
+
+上面三个式子中的“\(x\)读过\(y\)”也可记作\(P(x,y)\)。指定一本书，便得到关于学生的条件；指定一名学生，便得到关于书的条件。字母究竟代表什么，要看事先给定的范围和条件。
+
+对命题\(P,Q\)，常用下列记号：
+\[
+ \neg P\quad\text{非 }P,\qquad P\land Q\quad P\text{ 且 }Q,\qquad
+ P\lor Q\quad P\text{ 或 }Q.
+\]
+\(\neg P\)与\(P\)的真假相反；\(P\land Q\)要求二者都成立；\(P\lor Q\)只要求至少一个成立。例如“\(6\)能被\(2\)或\(3\)整除”是真命题，两个条件都满足，当然也满足其中至少一个。
+
+\subsection{量词的次序}
+
+设\(m,n\)均取正整数。比较下面两个要求：
+\[
+ \forall m,\ \exists n,\quad mn>100;\qquad
+ \exists n,\ \forall m,\quad mn>100.
+\]
+第一式允许先给出\(m\)，再选\(n\)。例如，用\(m\)除\(100\)，将所得的整数商加\(1\)便可取作\(n\)。第二式要求先选定一个\(n\)，无论以后给出怎样的\(m\)，都不能再换。由于\(m\ge1\)，取\(n=101\)就能做到。
+
+若将条件改为\(n>100m\)，给定\(m\)后仍可取\(n=100m+1\)。但若先选定\(n\)，只须取\(m=n\)，便知这个\(n\)不合要求。
+
+后选的量可以依赖于先给的量，也可以恰好用不着这种依赖。例如，给定整数\(a\)，求整数\(b\)使\(a+b=0\)，应取\(b=-a\)；若要求\(a+b=a\)，则对一切\(a\)都可以取同一个\(b=0\)。
+
+两个全称量词连用，交换次序仍要逐一考察所有的搭配；两个存在量词连用，只须有一对符合条件的对象。因而在各自的取值范围已经固定时，同类量词的次序可以交换。
+
+\begin{example}\label{q:sets-logic-4-0}
+比较“每个整数都有比它大的整数”和“有一个整数比所有整数都大”。用量词写出两句话，并分别判断真假。
+\end{example}
+
+\subsection{命题的否定}
+
+要否定“每人都读过这批书中的某一本”，只要找到一名学生，他一本也没有读过。要否定“有一本书全班都读过”，则须对每一本书都找出一个没读过它的人。这几个人可以不同，正如表中三个0分属三行。
+
+\begin{proposition}
+在给定的范围内，
+\[
+ \neg\big(\forall x,\ P(x)\big)\ \Longleftrightarrow\
+ \exists x,\ \neg P(x),\qquad
+ \neg\big(\exists x,\ P(x)\big)\ \Longleftrightarrow\
+ \forall x,\ \neg P(x).
+\]
+其中\(\Longleftrightarrow\)表示两边的说法等价，即在相同的条件下总是同真同假。
+\end{proposition}
+
+几个量词连用时，从外到内逐次使用上述关系。例如，
+\[
+ \neg\big(\exists y,\ \forall x,\ P(x,y)\big)
+ \ \Longleftrightarrow\ \forall y,\ \exists x,\ \neg P(x,y).
+\]
+量词的次序并没有颠倒。类似地，否定“两个条件都成立”得到“至少一个不成立”，否定“至少一个成立”得到“两个都不成立”。
+
+否定是对命题的操作。写出一个命题的否定，同判断这个否定是否成立，是两件事。譬如“所有整数的平方都是非负数”的否定是“有一个整数的平方为负数”。这句话虽然是假的，却正是我们要写的否定。
+
+\begin{exercise}\label{q:group-A-4}
+\mbox{}\par\nobreak
+
+\exerciseitem{sets-logic-4-1}写出“对每个实数 \(x\)，都有 \(x^2\geq x\)”的否定，并给出一个使否定成立的数。
+
+\exerciseitem{sets-logic-4-2}把若干整数放在一起，记为\(S\)，其中至少有一个数。用量词写出“\(S\)中有最大的数”，再把它的否定译成一句话。
+\end{exercise}
+
+\subsection{充分条件和必要条件}
+
+说“若一个整数是4的倍数，则它是偶数”，对于那些不是4的倍数的整数，并没有作出任何断言。要推翻这句话，必须找出一个是4的倍数而又不是偶数的整数。这样一个使前提成立而结论不成立的例子称为{\heiti{}反例}。
+
+\begin{definition}
+若条件\(P\)成立时\(Q\)必成立，记作\(P\Rightarrow Q\)，称\(P\)是\(Q\)的{\heiti{}充分条件}，\(Q\)是\(P\)的{\heiti{}必要条件}。若\(P\Rightarrow Q\)与\(Q\Rightarrow P\)均成立，则称二者互为{\heiti{}充要条件}，记作\(P\Leftrightarrow Q\)。
+\end{definition}
+
+交换前提与结论得到{\heiti{}逆命题}。上例的逆命题不成立，\(2\)就是一个反例。若将前提与结论分别否定，再交换位置，则得到{\heiti{}逆否命题}\(\neg Q\Rightarrow\neg P\)。它和原命题的反例所要满足的条件完全相同，都是\(P\)真而\(Q\)假，故两者等价。
+
+\begin{example}\label{q:sets-logic-3-0}
+设 \(x\) 为实数。“\(x>1\)”是“\(x^2>1\)”的什么条件？增加对 \(x\) 的范围限制，使两者等价。
+\end{example}
+
+“有且只有一个”也值得拆开来看。证明有一个满足条件的对象，还没有排除另有一个的可能。反过来，证明任意两个满足条件的对象一定相等，也只说明至多有一个。例如，若整数\(m,n\)都满足\(2x=3\)，则由\(2m=2n\)得\(m=n\)。然而这个方程根本没有整数解。
+
+\begin{exercise}\label{q:group-zero-logic}
+\mbox{}\par\nobreak
+
+\exerciseitem{zero-reading-table}在本节的阅读记录表中，最少将几个1改成0，才会有人一本书也没读过？若要求有一本书谁都没读过呢？两问各从原表出发。
+
+\exerciseitem{zero-quant-negate}写出“任给正整数\(n\)，都存在整数\(m\)，使\(n<m<2n\)”的否定，判断原命题的真假。
+
+\exerciseitem{zero-quant-uniform}对每个正整数\(n\)，是否都有正数\(h\)使\(nh<1\)？若只考虑不超过100的正整数，能否先选定同一个\(h\)？
+\end{exercise}

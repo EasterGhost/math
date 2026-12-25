@@ -1,0 +1,198 @@
+\chapter{立体几何综合法}\label{app:solid-geometry}
+\newcommand{\sgcube}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.8,0);
+  \coordinate (C) at (5.35,1.25);
+  \coordinate (D) at (1.55,1.25);
+  \coordinate (E) at (0,3.3);
+  \coordinate (F) at (3.8,3.3);
+  \coordinate (G) at (5.35,4.55);
+  \coordinate (H) at (1.55,4.55);
+  \draw[dashed] (A)--(D)--(C) (D)--(H);
+  \draw (A)--(B)--(C)--(G)--(H)--(E)--cycle (E)--(F)--(G) (B)--(F);
+  \foreach \p/\t/\pos in {A/A/below left,B/B/below right,C/C/right,D/D/above left,E/A_1/left,F/B_1/above left,G/C_1/right,H/D_1/above}
+    \node[\pos] at (\p) {\(\t\)};
+}
+\begingroup
+\fontsize{12pt}{20pt}\selectfont
+\setlength{\parskip}{4pt}
+\section{点、直线和平面}
+
+\paragraph{记号} 点\(P\)在直线\(l\)上或平面\(\alpha\)内，分别记作\(P\in l\)、\(P\in\alpha\)。直线\(l\)在平面\(\alpha\)内，记作\(l\subset\alpha\)。两直线交于点\(P\)，记作\(a\cap b=\{P\}\)；两平面交于直线\(l\)，记作\(\alpha\cap\beta=l\)。
+
+\paragraph{基本事实} \mbox{}\nopagebreak[4]
+
+（1）过不在同一直线上的三点，有且只有一个平面。
+
+（2）若直线上有两个不同的点在一个平面内，则整条直线都在这个平面内。
+
+（3）两个不同的平面若有公共点，则它们的公共点组成一条经过该点的直线。
+
+（4）平行于同一条直线的两条不同直线互相平行。
+
+\paragraph{确定平面} 不共线的三点、一条直线及其外一点、两条相交直线、两条平行直线，都能唯一确定一个平面。过不共线的三点\(A,B,C\)的平面记作平面\(ABC\)。
+
+\begin{center}
+\begin{tikzpicture}[scale=.78]
+\sgcube
+\fill[blue!10,opacity=.6] (A)--(F)--(C)--cycle;
+\draw[thick] (A)--(F)--(C);
+\draw[thick,dashed] (A)--(C);
+\end{tikzpicture}
+\captionof{figure}{平面\(AB_1C\)与底面所在平面的交线为\(AC\)}
+\end{center}
+
+\paragraph{求交线} 找出两个不同平面的两个公共点，过这两点的直线即为交线。若交线的方向已知，只须再找一个公共点。
+
+\paragraph{证明共线} 证明各点都在两个不同平面内，则它们都在这两个平面的交线上。
+
+\paragraph{证明共面} 先用部分点或直线确定一个平面，再证明其余各点、各直线都在该平面内。证明一条直线在平面内，只须找出直线上两个不同的点在平面内。
+
+\newpage
+\section{空间几何体及其截面}
+
+\paragraph{棱柱、棱锥和棱台} 棱柱的两个底面平行且全等，侧棱互相平行且相等，侧面都是平行四边形。侧棱垂直于底面的棱柱称为直棱柱。
+
+棱锥的各条侧棱交于一点。底面为正多边形，且顶点在底面上的射影为底面中心的棱锥称为正棱锥。正棱锥的侧面是全等的等腰三角形，底边上的高称为斜高。
+
+用平行于底面的平面截棱锥，截面与底面之间的部分称为棱台。延长棱台的侧棱，可还原原来的棱锥。
+
+\paragraph{圆柱、圆锥和圆台} 过轴的平面所截得的图形称为轴截面。圆柱、圆锥和圆台的轴截面依次为矩形、等腰三角形和等腰梯形。底面半径、母线长和高的关系可在轴截面内由勾股定理求得。
+
+\paragraph{平行于底面的截面} 柱体的截面与底面全等。锥体的截面与底面相似。设截面和底面到锥顶的距离分别为\(h,H\)，则
+\[
+ \frac{\text{截面面积}}{\text{底面积}}=\left(\frac hH\right)^2,\qquad
+ \frac{\text{截得的小锥体体积}}{\text{原锥体体积}}=\left(\frac hH\right)^3.
+\]
+
+\paragraph{多面体截面的作法} 截平面与各面所在平面的交线落在该面内的部分，给出截面的边。已知同一个面上的两个截点，可直接连线；若须延长棱或截线求交点，作图完成后只保留多面体内的部分。截平面与两个平行平面相交，所得交线平行。
+
+\begin{center}
+\begin{tikzpicture}[scale=.74]
+\coordinate (A) at (1.5,4);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.9,.3);
+\coordinate (D) at (2.45,1.05);
+\path (A)--(B) coordinate[pos=.5](M)
+ (A)--(C) coordinate[pos=.5](N)
+ (D)--(C) coordinate[pos=.5](P)
+ (D)--(B) coordinate[pos=.5](Q);
+\fill[blue!10] (M)--(N)--(P)--(Q)--cycle;
+\draw (A)--(B)--(C)--cycle;
+\draw[dashed] (A)--(D)--(B) (D)--(C);
+\draw[thick] (M)--(N);
+\draw[thick,dashed] (N)--(P)--(Q)--(M);
+\foreach \p/\pos in {A/above,B/below,C/right,D/above right,M/left,N/right,P/right,Q/left}
+ \node[\pos] at (\p){\(\p\)};
+\end{tikzpicture}
+\captionof{figure}{四面体过四条棱中点的截面}\label{fig:sg-section}
+\end{center}
+
+如图\ref{fig:sg-section}，\(M,N,P,Q\)分别是棱\(AB,AC,DC,DB\)的中点，则\(MN\parallel QP\parallel BC\)，\(MQ\parallel NP\parallel AD\)。故截面为平行四边形，两邻边长分别为\(BC/2,AD/2\)。
+
+\newpage
+\section{平行关系}
+
+\paragraph{位置关系} 两条不同直线共面时，或相交，或平行；不共面时，称为异面直线。直线与平面有且只有一个公共点时相交，没有公共点时平行，有两个不同的公共点时直线在平面内。两个不同平面或交于一条直线，或互相平行。
+
+\paragraph{异面直线的判定} 若\(A\in\alpha,\ B\notin\alpha,\ l\subset\alpha\)，且\(A\notin l\)，则\(AB\)与\(l\)异面。否则，过\(l\)及\(A\)的平面还应包含\(B\)，与\(B\notin\alpha\)矛盾。
+
+\paragraph{直线与平面平行} \mbox{}\nopagebreak[4]
+
+（1）判定：平面外一条直线与平面内一条直线平行，则该直线与此平面平行。
+
+（2）性质：过这条直线的平面若与原平面相交，则交线与这条直线平行。即
+\[
+ l\parallel\alpha,\quad l\subset\beta,\quad\alpha\cap\beta=m
+ \quad\Longrightarrow\quad l\parallel m.
+\]
+\begin{center}
+\begin{tikzpicture}[scale=.88]
+\draw (-.9,-.85)--(4.8,-.85)--(6.3,.85)--(.6,.85)--cycle;
+\draw (1,0)--(1,2.55)--(4.6,2.55)--(4.6,0);
+\draw[thick] (1,0)--(4.6,0) node[pos=.78,below]{\(m\)};
+\draw[thick] (1.3,1.7)--(4.3,1.7) node[pos=.83,above]{\(l\)};
+\node at (.05,-.47){\(\alpha\)};
+\node at (1.4,2.2){\(\beta\)};
+\end{tikzpicture}
+\captionof{figure}{过\(l\)作辅助平面\(\beta\)，在\(\alpha\)内得到平行线\(m\)}
+\end{center}
+
+\paragraph{两个平面平行} \mbox{}\nopagebreak[4]
+
+（1）判定：一个平面内有两条相交直线都平行于另一个平面，则两平面平行。若两平面相交，这两条直线就都平行于交线，与它们相交矛盾。
+
+（2）性质：两个平面平行，则一个平面内的任意直线都平行于另一个平面。第三个平面与它们相交所得的两条交线互相平行。
+
+（3）两个平行平面截一组平行直线，所得的线段等长。
+
+\paragraph{常用作法} 过点\(P\)作平面平行于已知平面\(\alpha\)，可在\(\alpha\)内选两条相交直线，过\(P\)分别作它们的平行线。若\(a,b\)异面，过\(a\)作平面平行于\(b\)，只须在\(a\)上取一点，过该点作\(b\)的平行线，它与\(a\)确定所求平面。
+
+\newpage
+\section{垂直关系}
+
+\paragraph{两条直线垂直} 两直线所成的角为直角，称两直线垂直。空间中两条互相垂直的直线可以相交，也可以异面。
+
+\paragraph{直线与平面垂直} 若直线\(l\)垂直于平面\(\alpha\)内的每一条直线，则称\(l\)垂直于\(\alpha\)，记作\(l\perp\alpha\)。交点称为垂足。
+
+（1）判定：一条直线垂直于平面内两条相交直线，则它垂直于这个平面。
+
+（2）性质：垂直于同一平面的两条不同直线平行；垂直于同一直线的两个不同平面平行。
+
+（3）过一点有且只有一条直线垂直于已知平面，有且只有一个平面垂直于已知直线。
+
+\paragraph{三垂线定理及其逆定理} 设\(P\notin\alpha,\ PH\perp\alpha\)，垂足为\(H\)。点\(H\)称为\(P\)在\(\alpha\)上的正射影，简称射影。取\(A\in\alpha,\ A\ne H\)，则斜线段\(PA\)在\(\alpha\)上的射影为\(HA\)。对直线\(l\subset\alpha\)，有
+\[
+ l\perp HA\quad\Longleftrightarrow\quad l\perp PA.
+\]
+\begin{center}
+\begin{tikzpicture}[scale=.89]
+\draw (-1,-1)--(4.6,-1)--(6,1.35)--(.4,1.35)--cycle;
+\draw (1,3) node[above]{\(P\)}--(1,0) node[below]{\(H\)}--(4,0) node[below right]{\(A\)}--cycle;
+\draw (1,.22)--(1.22,.22)--(1.22,0);
+\draw (3.5,-.84)--(4.7,1.175) node[right]{\(l\)};
+\node at (-.36,-.65){\(\alpha\)};
+\end{tikzpicture}
+\captionof{figure}{斜线\(PA\)及其在平面内的射影\(HA\)}\label{fig:sg-projection}
+\end{center}
+
+事实上，已有\(l\perp PH\)。若\(l\)再垂直于\(HA,PA\)中的一条，就垂直于平面\(PHA\)，从而也垂直于另一条。
+
+\paragraph{两个平面垂直} 两个平面相交成直二面角，称这两个平面垂直。
+
+（1）判定：一个平面经过另一个平面的一条垂线，则两平面垂直。
+
+（2）性质：两个平面垂直，在一个平面内垂直于交线的直线，垂直于另一个平面。即
+\[
+ \alpha\perp\beta,\quad\alpha\cap\beta=m,\quad l\subset\beta,\quad l\perp m
+ \quad\Longrightarrow\quad l\perp\alpha.
+\]
+（3）两个相交平面都垂直于第三个平面，则它们的交线垂直于第三个平面。
+
+\newpage
+\section{空间中的度量关系}
+
+\paragraph{两条直线的夹角} 过同一点分别作两条直线，与已知两直线分别平行或重合，取所得的锐角或直角；若重合，夹角为\(0^\circ\)。求异面直线所成的角时，常用中位线或平行四边形将两条直线的方向集中到同一个三角形中。
+
+\paragraph{直线与平面的夹角} 斜线与它在平面上的射影所成的锐角称为斜线与平面的夹角。沿用图\ref{fig:sg-projection}的记号，设\(\theta=\angle PAH\)，则
+\[
+ \sin\theta=\frac{PH}{PA},\qquad
+ \cos\theta=\frac{AH}{PA},\qquad
+ \tan\theta=\frac{PH}{AH}.
+\]
+直线与平面平行或在平面内时，夹角为\(0^\circ\)；垂直时，夹角为\(90^\circ\)。
+
+\paragraph{二面角} 从一条直线出发的两个半平面组成一个二面角，公共的边界直线称为棱。在棱上任取一点\(O\)，在两个半平面内分别作射线\(OA,OB\)垂直于棱，\(\angle AOB\)即二面角的平面角。若其大小为\(\varphi\)，则
+\[
+ \cos\varphi=\frac{OA^2+OB^2-AB^2}{2\,OA\cdot OB}.
+\]
+两相交平面的夹角为\(\min\{\varphi,180^\circ-\varphi\}\)。求指定的二面角时，应按给定的两个半平面选取射线，所得的角可以是钝角。
+
+\paragraph{点到平面的距离} 垂线段的长就是所求距离。若以\(\triangle ABC\)为底的三棱锥体积为\(V\)，则顶点到底面的距离为\(3V/S_{\triangle ABC}\)。换底计算体积，常可免去作垂线的步骤。
+
+\paragraph{平行时的距离} 两直线平行，取一条直线上任一点到另一条直线的距离。直线与平面平行，取直线上任一点到平面的距离。两平面平行，取一个平面内任一点到另一平面的距离。
+
+\paragraph{异面直线间的距离} 连接两条异面直线上的点且与两直线都垂直的线段称为公垂线段，其长为两直线间的距离。过其中一条直线作平面平行于另一条直线，可将所求距离化为直线到平面的距离。
+
+\paragraph{球的截面} 半径为\(R\)的球被平面所截，球心在截平面上的射影是截面圆心。设球心到截平面的距离为\(d<R\)，则截面半径为\(\sqrt{R^2-d^2}\)。求过四个不共面点的球心时，可先取其中三点的外接圆，再在过圆心且垂直于圆面的直线上找出到四点距离相等的点。
+\endgroup

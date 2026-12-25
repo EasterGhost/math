@@ -1,0 +1,182 @@
+\newpage
+\section{集合}\label{sec:zero-sets}
+\subsection{集合的表示}
+
+上节表中，读过甲书的是小周和小陈。若把这两人的名字倒过来写，所说的仍是同一批人。若小周读过两遍，也用不着把他的名字写两次。只要关心哪些人读过甲书，原来的阅读记录就可以简化为一份名单。
+
+\begin{definition}
+把所讨论的一些确定的对象看成一个整体，称为一个{\heiti{}集合}，简称集。其中的每一个对象称为该集合的{\heiti{}元素}。若\(a\)是集合\(A\)的元素，就说\(a\)属于\(A\)，记作\(a\in A\)；否则记作\(a\notin A\)。
+\end{definition}
+
+把元素逐个列在花括号内，叫作{\heiti{}列举法}。例如，小周、小林和小陈各自读过的书组成的集合依次为
+\[
+ A=\{\text{甲},\text{乙}\},\qquad B=\{\text{乙},\text{丙}\},\qquad
+ C=\{\text{甲},\text{丙}\}.
+\]
+这里的甲、乙、丙各表示一本书。有限集\(A\)的元素个数记作\(|A|\)，上例中\(|A|=2\)。
+
+有些集合不便列举。譬如，正整数中所有7的倍数，单是把它们写完就已办不到。不过，给出一个正整数，判断它是否在内却很容易。给出元素的范围和它在这一范围内所应满足的条件，便得到集合的另一种表示，称为{\heiti{}描述法}。
+
+本书用\(\mathbb N,\mathbb N^*,\mathbb Z,\mathbb Q,\mathbb R\)依次表示非负整数集、正整数集、整数集、有理数集和实数集。于是上述集合可以写成
+\[
+ \{n\in\mathbb N^*:7\text{ 整除 }n\}
+ =\{7k:k\in\mathbb N^*\}.
+\]
+左边说明怎样检验一个数，右边说明怎样得到这些数。改变范围，所得集合也可能改变。
+
+\begin{example}\label{q:sets-logic-1-0}
+写出所有既是整数又满足 \(x^2<5\) 的数。若把“整数”改为“实数”，所得集合还相同吗？
+\end{example}
+
+在数轴上，常将一段取值范围写成{\heiti{}区间}。若\(a<b\)，则
+\[
+ [a,b]=\{x\in\mathbb R:a\le x\le b\},\qquad
+ (a,b)=\{x\in\mathbb R:a<x<b\}
+\]
+依次称为闭区间和开区间。方括号表示取到相应端点，圆括号表示不取，因而也有\([a,b)\)和\((a,b]\)。例如，\((-\infty,b]\)表示所有不大于\(b\)的实数，\((a,+\infty)\)表示所有大于\(a\)的实数。
+
+\subsection{集合之间的关系}
+
+\begin{definition}
+若\(A\)的每个元素都是\(B\)的元素，则称\(A\)是\(B\)的{\heiti{}子集}，记作\(A\subseteq B\)，也可记作\(B\supseteq A\)。若\(A,B\)的元素完全相同，称两集合相等，记作\(A=B\)。若\(A\subseteq B\)且\(A\ne B\)，则称\(A\)是\(B\)的{\heiti{}真子集}，记作\(A\subsetneq B\)。
+\end{definition}
+
+由定义，
+\[
+ A\subseteq B\quad\Longleftrightarrow\quad
+ \forall x,\ (x\in A\Rightarrow x\in B).
+\]
+因此，当\(A\subseteq B\)时，属于\(A\)是属于\(B\)的充分条件。证明两个集合相等，可以分别证明\(A\subseteq B\)和\(B\subseteq A\)。例如，证明两种写法给出同一个数集，通常要说明由任一种写法得到的数都能写成另一种形式。
+
+把上节量词的取值范围写在符号后面，有两种常用的简写：
+\[
+\begin{aligned}
+ \forall x\in A,\ P(x)&\ \Longleftrightarrow\ \forall x,\ (x\in A\Rightarrow P(x)),\\
+ \exists x\in A,\ P(x)&\ \Longleftrightarrow\ \exists x,\ (x\in A\land P(x)).
+\end{aligned}
+\]
+注意右边两个式子中的联结词不同。说班上每个人都读过甲书，对于别班的学生无须作出任何要求。要举出班上的一个人读过甲书，则须同时核对两件事：他是本班的学生，他读过甲书。
+
+没有元素的集合叫作{\heiti{}空集}，记作\(\varnothing\)。空集是每一个集合的子集。事实上，要使\(\varnothing\subseteq B\)不成立，须在空集中找出一个不属于\(B\)的元素，这当然办不到。另一方面，\(\{\varnothing\}\)中恰有一个元素，这个元素就是空集。
+
+\begin{exercise}\label{q:group-A-1}
+\mbox{}\par\nobreak
+
+\exerciseitem{sets-logic-1-1}设\(A=\{2k+1:k\in\mathbb Z\}\)，\(B=\{2k-1:k\in\mathbb Z\}\)。证明\(A=B\)。
+
+\exerciseitem{sets-logic-1-2}列出 \(\{0,1\}\) 的全部子集。其中哪些以 \(0\) 为元素？
+\end{exercise}
+\newpage
+\subsection{集合的运算}
+
+小周和小林都读过的是乙书，至少一人读过的有甲、乙、丙三本书，小周读过而小林没读过的是甲书。由两人的书目便得到了三份新的书目。
+
+\begin{definition}
+集合\(A,B\)的{\heiti{}交集}、{\heiti{}并集}与{\heiti{}差集}分别为
+\[
+\begin{aligned}
+ A\cap B&=\{x:x\in A\ \text{且}\ x\in B\},\\
+ A\cup B&=\{x:x\in A\ \text{或}\ x\in B\},\\
+ A\setminus B&=\{x:x\in A\ \text{且}\ x\notin B\}.
+\end{aligned}
+\]
+所讨论的全体对象组成的集合\(\Omega\)，称为{\heiti{}全集}。对\(A\subseteq\Omega\)，称\(\Omega\setminus A\)为\(A\)在\(\Omega\)中的{\heiti{}补集}。
+\end{definition}
+
+图\ref{fig:zero-sets}是{\heiti{}文氏图}，矩形表示全集，两个圆内的部分分别表示\(A,B\)。
+\begin{center}
+\begin{tikzpicture}[scale=.8]
+\foreach \x/\lab in {0/{A\cap B},5/{A\cup B},10/{A\setminus B}}{
+\begin{scope}[xshift=\x cm]
+\ifnum\x=0
+ \begin{scope}\clip(-.6,0) circle(1);\fill[blue!18](.6,0) circle(1);\end{scope}
+\else
+ \fill[blue!18](-.6,0) circle(1);
+ \ifnum\x=5 \fill[blue!18](.6,0) circle(1);\else \fill[white](.6,0) circle(1);\fi
+\fi
+\draw(-2,-1.3)rectangle(2,1.3) (-.6,0) circle(1) (.6,0) circle(1);
+\node at (-1,0){\(A\)};\node at (1,0){\(B\)};\node at (0,-1.65){\(\lab\)};
+\end{scope}}
+\end{tikzpicture}
+\captionof{figure}{集合的交、并、差}\label{fig:zero-sets}
+\end{center}
+
+\begin{example}\label{q:sets-logic-2-0}
+设 \(A=(-2,1]\)，\(B=[1,3)\)。求 \(A\cap B,\ A\cup B,\ A\setminus B\)，并说明 \(1\) 在三个集合中分别是否出现。
+\end{example}
+
+在整数集中，偶数集的补集是奇数集；在实数集中，它的补集还含有\(\tfrac12\)等数。
+
+\begin{proposition}
+设\(A,B,C\subseteq\Omega\)，则
+\begin{align*}
+ \Omega\setminus(A\cup B)&=(\Omega\setminus A)\cap(\Omega\setminus B),\\
+ \Omega\setminus(A\cap B)&=(\Omega\setminus A)\cup(\Omega\setminus B),\\
+ A\cap(B\cup C)&=(A\cap B)\cup(A\cap C).
+\end{align*}
+\end{proposition}
+\begin{proof}
+任取\(x\in\Omega\)。由\(x\notin A\cup B\)当且仅当\(x\notin A\)且\(x\notin B\)，得第一式。第二式留作习题。
+
+第三式两边对\(x\)的要求相同：它须属于\(A\)，且至少属于\(B,C\)之一。
+\end{proof}
+
+交和并也可对许多个集合来作。全班每人各列一份读过的书目，交集由全班都读过的书组成，并集由至少一人读过的书组成。设这些书目组成集合\(\mathcal A\)，则
+\[
+ x\in\bigcup_{A\in\mathcal A}A\quad\Longleftrightarrow\quad
+ \exists A\in\mathcal A,\ x\in A .
+\]
+这里\(A\)是一份书目，\(x\)是一本书。这个说法也适用于无穷多个集合。例如，将所有正整数\(n\)对应的区间\((0,1-1/(n+1))\)取并集，\(1\)不在其中。小于\(1\)的正数是否都在其中？留到实数一节再看。
+
+\subsection{有序对与笛卡尔积}
+
+要在阅读记录表中找到一格，须先指定一行，再指定一列。这就要依次给出两个对象。按先后次序把\(a,b\)配成一对，记作\((a,b)\)，称为{\heiti{}有序对}。规定
+\[
+ (a,b)=(c,d)\quad\Longleftrightarrow\quad a=c\ \text{且}\ b=d .
+\]
+所以\(\{1,2\}=\{2,1\}\)，而\((1,2)\ne(2,1)\)。有序对与开区间的记号相同，其意义由上下文确定。
+
+\begin{definition}
+所有第一项取自\(A\)、第二项取自\(B\)的有序对组成的集合
+\[
+ A\times B=\{(a,b):a\in A,\ b\in B\}
+\]
+称为\(A\)与\(B\)的{\heiti{}笛卡尔积}。
+\end{definition}
+
+若\(A,B\)分别为学生和书的集合，表中各格便与\(A\times B\)的元素一一对应，填有1的格子对应其中一个子集。类似地，平面上的点与\(\mathbb R\times\mathbb R\)中的有序实数对一一对应，后者简记为\(\mathbb R^2\)。
+
+\begin{exercise}\label{q:group-A-2}
+\mbox{}\par\nobreak
+
+\exerciseitem{sets-logic-2-1}设 \(A,B\subseteq\Omega\)。证明 \(\Omega\setminus(A\cap B)=(\Omega\setminus A)\cup(\Omega\setminus B)\)。
+
+\exerciseitem{sets-logic-2-2}设 \(A=\{0,1\}\)，\(B=\{1,2\}\)。列出 \(A\times B\) 的元素，并求 \((A\times B)\cap(B\times A)\)。
+\end{exercise}
+
+\begin{exercise}\label{q:group-A-3}
+\mbox{}\par\nobreak
+
+\exerciseitem{sets-logic-3-1}设 \(a,b\) 是整数。写出“若 \(a+b\) 是奇数，则 \(a,b\) 中至少一个是奇数”的逆命题与逆否命题，并判断真假。
+
+\exerciseitem{sets-logic-3-2}对于两个集合 \(A,B\)，证明 \(A\subseteq B\) 的一个充要条件是 \(A\cap B=A\)。
+\end{exercise}
+
+\newpage
+{\kaiti{}下面的例题用到了第二章的函数知识，建议在学过指数函数、函数的单调性与奇偶性后回看。考察两个集合之间的包含关系时，先试着把属于其中一个集合的条件写出来。}
+
+\begin{example}\label{q:sets-ascent-steps-gaokao-2026}
+（2026年高考全国I卷第19题）设函数 \(f\) 的定义域为 \(\mathbb R\)，当 \(x<0\) 时，\(f(x)=2^x\)。对每个 \(x_0\in\mathbb R\)，令
+\[
+ D(x_0)=\{d\in\mathbb R:f(x_0+d)>f(x_0)\}.
+\]
+
+（1）若 \(x\ge0\) 时 \(f(x)=1-x\)，求 \(D(-1)\)。
+
+（2）若 \(f\) 是奇函数，证明：当 \(x_1x_2\ne0\) 且 \(f(x_1)\le f(x_2)\) 时，\(D(x_2)\subseteq D(x_1)\)。
+
+（3）设 \(f\) 满足：对任意 \(u,v\in\mathbb R\)，若 \(f(u)\le f(v)\)，则 \(D(v)\subseteq D(u)\)；且对一切 \(0<x<1\)，有 \(f(x)<f(0)\)。证明：
+
+\exercisesubitem{1}\(f(0)\ge1\)；\quad
+\exercisesubitem{2}\(f\) 在 \((0,+\infty)\) 上严格递增。
+\end{example}

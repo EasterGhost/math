@@ -1,0 +1,37 @@
+\begingroup
+\renewcommand{\thefigure}{\thechapter.\arabic{figure}}
+\renewcommand{\theequation}{\thechapter.\arabic{equation}}
+\renewcommand{\proofname}{\textnormal{\textbf{证明}}}
+\chapter{从数字到数学}\label{chap:zero}
+
+在等式
+\[
+  2+3=5
+\]
+中，若把\(3\)擦去，便得到一道求未知数的题。若把三个数字都擦去，留下
+\[
+  \square+\square=\square,
+\]
+可以填进去的数就相当多了。尽管如此，有些话我们还是说得很有把握。例如，前两个空格中的数交换位置，第三个空格中的数不必改变。
+
+这句话中，前两个数具体指的是哪两个数呢？若先填上一对数，验算一次，我们只知道这一次可以交换。刚才那句话却说，任意填上一对数都可以交换。算出\(2+3\)时，换不换位置并不十分要紧。到了计算\(37+56+63\)时，先把\(37\)与\(63\)加起来就方便得多。我们很早就学会了利用这种方便。
+
+现在改问：任意给出两个数，分别填在第一个和第三个空格中，中间的空格总有数可填吗？若只许填非负整数，先填\(2\)和\(5\)，中间可以填\(3\)；把\(2\)和\(5\)对调，就没有数可填了。允许填入负数以后，后一种情形也就没有困难了。
+
+把加号改为乘号，仍旧问这个问题。即使允许填入负整数，若第一个空格中填\(2\)，第三个空格中填\(3\)，仍没有合适的整数可填。读者当然知道，这时可以填入一个分数。若再要求前两个空格中填同一个数，第三个空格中填\(2\)，即
+\[
+  \square\times\square=2
+\]
+分数还够用吗？
+
+本章有许多问题，读者已经知道结果。我们还要问，原来使用的那些算法为什么行得通？数的范围扩大以后，哪些性质还能够保留下来？为了说清楚这些问题，先从两个常用的词说起：任意，存在。
+
+\newpage
+\input{chapters/zero/01-quantifiers}
+\input{chapters/zero/02-sets}
+\input{chapters/zero/03-operations}
+\input{chapters/zero/04-real-numbers}
+\input{chapters/zero/05-computation}
+\input{chapters/zero/06-equations}
+\clearpage
+\endgroup
