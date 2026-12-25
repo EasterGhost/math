@@ -1,0 +1,185 @@
+\section{实数}
+
+% ITEM: zero-cut-square
+\notesexample{zero-cut-square}
+设正整数\(c\)不是整数的平方。证明它也不是有理数的平方。令
+\[
+ S_c=\{q\in\mathbb Q:q<0\ \text{或}\ q^2<c\},\qquad T_c=\mathbb Q\setminus S_c.
+\]
+证明\(S_c\)没有最大元，\(T_c\)没有最小元。若将\(c\)改为正有理数，原来的条件应怎样修改？
+\solutionanswer
+若既约分数\(m/n\)的平方为整数\(c\)，则\(m^2=cn^2\)。若\(n>1\)，取\(n\)的一个素因数，它也整除\(m^2\)，因而整除\(m\)，矛盾。故\(n=1\)，这与\(c\)不是整数的平方矛盾。
+
+取\(M=c+1\)。对正有理数\(q\)，令
+\[
+ r=\frac{Mq+c}{q+M},\qquad
+ r-q=\frac{c-q^2}{q+M},\qquad
+ r^2-c=\frac{(M^2-c)(q^2-c)}{(q+M)^2}.
+\]
+后两式分别决定移动的方向和移动后所在的一侧。若\(q\in S_c\)且\(q>0\)，则\(r>q\)且\(r\in S_c\)；若\(q\in T_c\)，则\(0<r<q\)且\(r\in T_c\)。又\(1\in S_c\)，故左边没有最大元，右边没有最小元。
+
+对正有理数\(c\)，条件应改为\(c\)不是有理数的平方，即约成最简分数后，分子、分母不全是完全平方数。仍可取\(M=c+1\)，且\(c/(1+c)\)是左边的正数。若\(c=u^2\)，其中\(u\)为正有理数，则\(u\)就是右边的最小元。
+
+% ITEM: zero-cut-cube
+\notesexample{zero-cut-cube}
+把满足\(q^3<2\)的有理数\(q\)归入左边，其余有理数归入右边。证明左边没有最大元，右边没有最小元。这里为什么无须另将负有理数归入左边？
+\solutionanswer
+若既约分数\(m/n\)满足\(m^3=2n^3\)，则\(m\)为偶数。代入\(m=2k\)得\(n^3=4k^3\)，故\(n\)也是偶数，矛盾。
+
+由于\(1\)在左边，\(2\)在右边，只须对\(1\le q\le2\)寻找同侧更靠近分界处的有理数。令
+\[
+ r=q+\frac{2-q^3}{24}.
+\]
+若\(q^3<2\)，则\(q<r<2\)，因为\(2-q^3<8-q^3\le12(2-q)\)。若\(q^3>2\)，则\(1<r<q\)，因为\(q^3-2<q^3-1\le12(q-1)\)。两种情形都有
+\[
+ |r^3-q^3|\le12|r-q|=\tfrac12|2-q^3|.
+\]
+故\(r^3\)不会越过\(2\)，而\(r\)已向所需方向移动。负数的立方仍为负数，自然满足\(q^3<2\)。
+
+{\heiti{}另解}\quad 也可用一个式子同时控制方向和符号。令\(r=q+(2-q^3)/(q^2+2q+4)\)，则\(0<r<2\)。由
+\[
+ r^3-2=(q^3-2)\left(1-\frac{r^2+rq+q^2}{4+2q+q^2}\right)
+\]
+知\(r^3-2\)与\(q^3-2\)同号。这里分母取自\(2^3-q^3\)的分解。
+
+% ITEM: zero-cut-arithmetic
+\notesexample{zero-cut-arithmetic}
+沿用例\ref*{notes-q:zero-cut-square}的记号，证明：
+
+\exercisesubitem{1}\(S_2\)与\(S_8\)中的数各取一个相加，所得的和恰好组成\(S_{18}\)；
+
+\exercisesubitem{2}\(S_2\)与\(S_3\)中的正数各取一个相乘，所得的积恰好组成\(S_6\)中的全体正数。
+
+说明上述两个结论分别与等式\(\sqrt2+\sqrt8=\sqrt{18}\)、\(\sqrt2\,\sqrt3=\sqrt6\)的关系。
+\solutionanswer
+\exercisesubitem{1}若\(u\in S_2,\ v\in S_8\)，则\(u,v/2\)都在\(S_2\)中。取\(w=\max\{u,v/2\}\)，有\(u+v\le3w\in S_{18}\)，故\(u+v\in S_{18}\)。反过来，对每个\(q\in S_{18}\)，取
+\[
+ u=q/3,\qquad v=2q/3,
+\]
+便有\(u\in S_2,\ v\in S_8\)且\(u+v=q\)。
+
+\exercisesubitem{2}若\(u,v\)分别是\(S_2,S_3\)中的正数，则\((uv)^2<6\)。反过来，给定正有理数\(q\)满足\(q^2<6\)。要使\(v=q/u\)满足\(v^2<3\)，只须在\(S_2\)中选到一个正数\(u\)，使\(2-u^2<2-q^2/3\)。
+
+由有理数的稠密性，选有理数\(u\)使
+\[
+ 0<\sqrt2-u<\frac{2-q^2/3}{4}.
+\]
+此时\(u>0\)，且\(2-u^2=(\sqrt2-u)(\sqrt2+u)<2-q^2/3\)，故\(v=q/u\in S_3\)，所求分解成立。
+
+最后说明为什么这就确定了和与积。对正实数\(a,b\)，若有理数\(q<a+b\)，在\(q-b\)与\(a\)之间取有理数\(u\)，则\(q=u+(q-u)\)，且\(u<a,\ q-u<b\)。同样，若\(0<q<ab\)，在\(q/b\)与\(a\)之间取有理数\(u\)，就有\(q=u(q/u)\)，且两个正因子分别小于\(a,b\)。反向包含显然成立。
+
+因此第一问给出的就是\(\sqrt2+\sqrt8\)的左类，第二问给出的是\(\sqrt2\,\sqrt3\)的左类中的全部正数。补入所有非正有理数，后者就是\(S_6\)。左类相同，所表示的数相等，故两个等式成立。
+
+% ITEM: zero-sup-open
+\notesexample{zero-sup-open}
+分别求\((0,1)\)与\((0,1]\)的全体上界和上确界，判断它们有无最大元。
+\solutionanswer
+两个区间都以\(1\)为上界。若\(b<1\)，则\((1+\max\{b,0\})/2\)在两个区间中且大于\(b\)。所以两者的上界集都是\([1,+\infty)\)，上确界都是\(1\)。只有\((0,1]\)含有\(1\)，故它有最大元\(1\)，而\((0,1)\)没有最大元。
+
+% ITEM: zero-sup-pairs
+\notesexample{zero-sup-pairs}
+设\(E,F\)为非空有上界的实数集。证明：\(\sup(E\cup F)=\max\{\sup E,\sup F\}\)。
+\solutionanswer
+一个数是\(E\cup F\)的上界，当且仅当它同时是\(E,F\)的上界，即不小于\(\sup E\)且不小于\(\sup F\)。其中最小的数便是\(\max\{\sup E,\sup F\}\)。
+
+% ITEM: zero-abs-diff
+\notesexercise{zero-abs-diff}
+证明：\(\bigl||x|-|y|\bigr|\le |x-y|\)。
+\solutionanswer
+由\(x=(x-y)+y\)得\(|x|-|y|\le|x-y|\)。交换\(x,y\)，得\(|y|-|x|\le|x-y|\)。合并即得结论。
+
+% ITEM: zero-cut-test
+\notesexercise{zero-cut-test}
+判断下列有理数集是否为左类，并说明理由：\(\{q:q\le0\}\)，\(\{q:q^2<2\}\)，\(\{q:q^3<8\}\)。
+\solutionanswer
+第一集有最大元\(0\)，不是左类。第二集含\(0\)却不含比\(0\)小的\(-2\)，不是左类。第三集恰是所有小于\(2\)的有理数组成的集合，是表示\(2\)的左类。
+
+% ITEM: zero-sup-shift
+\notesexercise{zero-sup-shift}
+设\(E\)为非空有上界的实数集，\(c\)为常数。证明：\(\sup\{x+c:x\in E\}=\sup E+c\)。
+\solutionanswer
+记\(s=\sup E\)。由\(x\le s\)得\(x+c\le s+c\)。任给\(\varepsilon>0\)，取\(x\in E\)使\(x>s-\varepsilon\)，则\(x+c>s+c-\varepsilon\)。故上确界为\(s+c\)。
+
+{\heiti{}另解}\quad \(b\)是新集合的上界当且仅当\(b-c\)是\(E\)的上界，故全部上界也平移了\(c\)，其中最小的一个随之平移。
+
+% ITEM: zero-sup-n
+\notesexercise{zero-sup-n}
+求集合\(\{n/(n+1):n\in\mathbb N^*\}\)的上、下确界，判断它有无最大元和最小元。
+\solutionanswer
+将通项写成\(1-1/(n+1)\)，可知它随\(n\)严格增大，故最小元及下确界均为\(1/2\)，无最大元。又各项小于\(1\)，且任给\(\varepsilon>0\)，取\(n>1/\varepsilon\)即可使该项大于\(1-\varepsilon\)，所以上确界为\(1\)。
+
+% ITEM: zero-grid
+\notesexercise{zero-grid}
+设\(x<y\)，正整数\(n\)满足\(n(y-x)>1\)。证明存在整数\(m\)，使\(x<m/n<y\)。
+\solutionanswer
+取整数\(k\)使\(k\le nx<k+1\)。令\(m=k+1\)，则
+\[
+ nx<m\le nx+1<ny.
+\]
+同除以\(n\)即得。取紧接在\(k\)后面的整数，保证即使\(nx\)恰为整数也不会取到左端点。
+
+% ITEM: zero-root-rules
+\notesexample{zero-root-rules}
+化简\(\displaystyle\frac{\sqrt[3]{a^2b}\sqrt[6]{ab^4}}{\sqrt a}\ (a,b>0)\)，并说明各步所用的运算律。
+\solutionanswer
+先用积的乘方与幂的乘方公式拆开两个根式，再用同底数幂的乘除法合并指数：
+\[
+ \frac{a^{2/3}b^{1/3}a^{1/6}b^{4/6}}{a^{1/2}}
+ =a^{2/3+1/6-1/2}b^{1/3+4/6}=b\sqrt[3]a.
+\]
+
+% ITEM: zero-log-val
+\notesexample{zero-log-val}
+已知\(\lg2=u,\ \lg3=v\)，用\(u,v\)表示\(\lg 45\)及\(\log_6 12\)。
+\solutionanswer
+由\(45=3^2\cdot10/2,\ 12=2^2\cdot3\)，用对数的运算法则及换底公式得
+\[
+ \lg45=2v+1-u,\qquad \log_6 12=\frac{\lg12}{\lg6}=\frac{2u+v}{u+v}.
+\]
+
+% ITEM: zero-same-root
+\notesexercise{zero-same-root}
+比较\(\sqrt[3]5\)与\(\sqrt[5]{15}\)的大小。
+\solutionanswer
+两数均为正，取十五次幂后分别为\(5^5\)和\(15^3=3^3\cdot5^3\)。因\(5^2<3^3\)，故\(\sqrt[3]5<\sqrt[5]{15}\)。
+
+% ITEM: zero-inverse-order
+\notesexercise{zero-inverse-order}
+设\(0<a<1\)，比较\(a^{\sqrt2},a^{1.41},a^{10/7}\)的大小。
+\solutionanswer
+由\(1.41^2<2<100/49\)，知\(1.41<\sqrt2<10/7\)。底数介于\(0\)与\(1\)之间，故\(a^{1.41}>a^{\sqrt2}>a^{10/7}\)。
+
+% ITEM: zero-pow-prod
+\notesexercise{zero-pow-prod}
+证明\((ab)^x=a^xb^x\ (a,b>0)\)。提示：将\(a,b\)写成同一底数的幂。
+\solutionanswer
+令\(u=\log_2 a,\ v=\log_2 b\)。只需同底数幂相乘及幂的乘方两个公式：
+\[
+ (ab)^x=(2^{u+v})^x=2^{ux+vx}=2^{ux}2^{vx}=a^xb^x.
+\]
+
+% ITEM: zero-log-recip
+\notesexercise{zero-log-recip}
+对于不等于\(1\)的正数\(a,b,c\)，求\(\log_a b\cdot\log_b c\cdot\log_c a\)。
+\solutionanswer
+换成同一底数，得
+\[
+ \frac{\lg b}{\lg a}\cdot\frac{\lg c}{\lg b}\cdot\frac{\lg a}{\lg c}=1.
+\]
+
+% ITEM: zero-log-test
+\notesexercise{zero-log-test}
+是否存在正数\(x,y\)，使\(\lg(x+y)=\lg x+\lg y\)？若存在，求出所有这样的数对。
+\solutionanswer
+由\(\lg x+\lg y=\lg(xy)\)及对数的严格单调性，原式等价于\(x+y=xy\)。于是\(y(x-1)=x>0\)，必有\(x>1\)。反过来，任取\(t>1\)，令\(x=t,\ y=t/(t-1)\)，即得一组解。故全部解为
+\[
+ \left\{\left(t,\frac{t}{t-1}\right):t>1\right\}.
+\]
+
+% ITEM: zero-sup-log
+\notesexercise{zero-sup-log}
+设\(a>1\)。把定义\(a^x\)时的\(q\le x\)改为\(q<x\)，所得上确界会改变吗？若把确定\(\log_a M\)时的\(a^q\le M\)改为\(a^q<M\)呢？
+\solutionanswer
+两者都不变。第一问中，\(a^x\)仍为上界。若\(0<b<a^x\)，则\(\log_a b<x\)，可在二者之间取有理数\(q\)，于是\(b<a^q<a^x\)。非正数显然也不是上界。因此最小上界仍是\(a^x\)。
+
+第二问中，\(a^q<M\)等价于\(q<\log_a M\)。小于\(\log_a M\)的任意实数和它之间都有有理数，故所求上确界正是\(\log_a M\)。

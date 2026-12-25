@@ -1,0 +1,72 @@
+\section{运算律}
+
+% ITEM: zero-operations-domain
+\notesexample{zero-operations-domain}
+下列法则在哪些集合上给出二元运算？分别考虑\(\mathbb N,\mathbb Z,\mathbb Q\)。\[\quad a*b=|a-b|,\qquad a*b=\frac{a+b}{2},\qquad a*b=\frac{a}{b+1}.\]
+\solutionanswer
+\(a,b\)为非负整数、整数或有理数时，\(|a-b|\)仍分别属于相应的数集，故第一种在三个集合上都是二元运算。
+
+第二种只在\(\mathbb Q\)上是二元运算。取\(a=0,b=1\)，平均数为\(1/2\)，即可排除另外两个集合。
+
+第三种在三个集合上都不是二元运算。在\(\mathbb N\)中，取\(a=b=1\)，结果为\(1/2\)；在\(\mathbb Z,\mathbb Q\)中允许取\(b=-1\)，此时根本没有运算结果。
+
+% ITEM: zero-clock-add
+\notesexercise{zero-clock-add}
+在本节左表中找出零元和每一个元素的相反数。若只知道运算满足交换律且0是零元，表中还有哪几格需要另外给定？
+\solutionanswer
+第0行与第0列依次都是\(0,1,2\)，故零元为\(0\)。逐行查找结果为\(0\)的那一列，得\(0,1,2\)的相反数依次为\(0,2,1\)。
+
+若只给定交换律与零元，则第0行和第0列已定，其余部分关于主对角线对称。只须另给\(1*1,\ 1*2,\ 2*2\)三格，其中\(1*2\)也可换成\(2*1\)。
+
+% ITEM: zero-average-weights
+\notesexercise{zero-average-weights}
+三个数先后两次取平均。若第一次取\(a,b\)的平均，第二次将所得的数与\(c\)取平均，结果何时等于三个数的算术平均？
+\solutionanswer
+第一次所得的平均数在第二次计算中只占一半，故最后\(a,b,c\)所占的比重分别为\(1/4,1/4,1/2\)。于是
+\[
+ \frac{a+b+2c}{4}=\frac{a+b+c}{3}
+ \quad\Longleftrightarrow\quad a+b=2c.
+\]
+即\(c\)恰好等于前两数的平均数。
+
+% ITEM: zero-difference-solve
+\notesexercise{zero-difference-solve}
+在非负整数中，方程\(x+b=a\)在什么条件下有解？有解时是否唯一？
+\solutionanswer
+若有解，则\(a=x+b\ge b\)。反过来，若\(a\ge b\)，整数\(a-b\)非负，且满足方程。由加法消去律，解唯一。
+
+% ITEM: zero-unit-unique
+\notesexercise{zero-unit-unique}
+不使用乘法交换律，证明乘法单位元唯一，并证明若\(a,b\)均可逆，则\(ab\)的逆元为\(b^{-1}a^{-1}\)。
+\solutionanswer
+设\(e,f\)均为单位元，则\(e=ef=f\)。再由结合律，
+\[
+ (ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=1,\qquad
+ (b^{-1}a^{-1})(ab)=b^{-1}(a^{-1}a)b=1.
+\]
+两次消去的都是相邻的因子，未曾交换次序。
+
+% ITEM: zero-set-switch
+\notesexercise{zero-set-switch}
+若以集合的交为加法，以并为乘法，找出零元和乘法单位元，验证零的吸收律。
+\solutionanswer
+设全集为\(\Omega\)。由\(A\cap\Omega=A\)和\(A\cup\varnothing=A\)，零元为\(\Omega\)，乘法单位元为\(\varnothing\)。又\(A\cup\Omega=\Omega\cup A=\Omega\)，即\(A0=0A=0\)。
+
+% ITEM: zero-negative-powers
+\notesexercise{zero-negative-powers}
+对非零有理数\(a\)，证明\((a^m)^n=a^{mn}\)对任意整数\(m,n\)成立。
+\solutionanswer
+由整数指数的加法公式，\(n>0\)时将\(n\)个\(a^m\)相乘，得\(a^{mn}\)，这里\(m\)可以是任意整数。\(n=0\)时两边都为1。若\(n=-k<0\)，则
+\[
+ (a^m)^n=\frac1{(a^m)^k}=\frac1{a^{mk}}=a^{-mk}=a^{mn}.
+\]
+
+% ITEM: zero-binomial-order
+\notesexercise{zero-binomial-order}
+不使用乘法交换律，将\((a+b)^3\)逐项展开。若再给出\(ab=ba\)，结果怎样简化？
+\solutionanswer
+按原次序从三个括号中各取一项，由左右分配律得
+\[
+ (a+b)^3=a^3+a^2b+aba+ab^2+ba^2+bab+b^2a+b^3.
+\]
+若\(ab=ba\)，含一个\(b\)的三项都等于\(a^2b\)，含两个\(b\)的三项都等于\(ab^2\)，故得\(a^3+3a^2b+3ab^2+b^3\)。

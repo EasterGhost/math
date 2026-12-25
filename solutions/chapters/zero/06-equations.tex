@@ -1,0 +1,146 @@
+\section{一次方程}
+
+% ITEM: zero-param-linear
+\notesexample{zero-param-linear}
+设\(a\)为实数，解关于\(x\)的方程\((a-1)x=a^2-1\)。将两边约去\(a-1\)会漏掉什么情形？
+\solutionanswer
+将方程写成\((a-1)(x-a-1)=0\)。若\(a\ne1\)，则\(x=a+1\)；若\(a=1\)，原式为\(0=0\)，解集为\(\mathbb R\)。直接约去\(a-1\)便漏掉了后一种情形。
+
+% ITEM: zero-integer-pair
+\notesexample{zero-integer-pair}
+对方程\(2x+3y=1\)，每给定一个实数\(x\)，是否恰有一个实数\(y\)与它配成一组解？若要求\(x,y\)都是整数，哪些\(x\)仍可选取？写出全部整数解。
+\solutionanswer
+对每个实数\(x\)，唯一相配的数为\(y=(1-2x)/3\)。若要求整数解，则\(2x-1\)应为\(3\)的倍数。把\(x\)写成\(3k,\ 3k+1,\ 3k+2\)逐一代入，只有最后一种合适。因此全部整数解为
+\[
+ (x,y)=(3k+2,-2k-1),\qquad k\in\mathbb Z.
+\]
+
+% ITEM: zero-two-points
+\notesexample{zero-two-points}
+求过\(A(2,-1),B(2,3)\)及过\(A(2,-1),C(-1,3)\)的两条直线的方程。若先设\(y=kx+b\)，哪一条直线会被排除在外？
+\solutionanswer
+设直线的一般式为\(ux+vy+w=0\)。将点\(A,B\)的坐标代入，两式相减得\(4v=0\)，故\(AB\)的方程为\(x=2\)。这是竖直直线，不能写成\(y=kx+b\)。
+
+改用点\(A,C\)，相减得\(3u-4v=0\)。取\(u=4,v=3\)，由点\(A\)求得\(w=-5\)，故\(AC\)的方程为\(4x+3y-5=0\)。
+
+% ITEM: zero-line-family
+\notesexample{zero-line-family}
+讨论直线\(2x-y=1\)与\(4x+ty=t+4\)的位置关系。若相交，求交点。
+\solutionanswer
+保留第一式，从第二式中减去第一式的两倍，得
+\[
+ (t+2)y=t+2.
+\]
+若\(t\ne-2\)，则\(y=1,\ x=1\)，两直线交于\((1,1)\)。若\(t=-2\)，第二式恰为第一式的两倍，两直线重合。
+
+{\heiti{}另解}\quad 第二式可写成\(4(x-1)+t(y-1)=0\)。这一族直线都经过\((1,1)\)，而第一条直线也经过此点。只须比较系数，找出重合时的参数即可。
+
+% ITEM: zero-line-distance
+\notesexample{zero-line-distance}
+求点\(P(u,v)\)到直线\(l:Ax+By+C=0\)的距离。
+\solutionanswer
+沿直线的横、纵坐标改变量可取\((-B,A)\)，旋转直角得垂直方向\((A,B)\)。令垂足为\(H(u-At,v-Bt)\)，代入直线方程得
+\[
+ Au+Bv+C=(A^2+B^2)t.
+\]
+因此
+\[
+ |PH|=|t|\sqrt{A^2+B^2}=\frac{|Au+Bv+C|}{\sqrt{A^2+B^2}}.
+\]
+
+{\heiti{}另解}\quad 若\(AB\ne0\)且\(P\)不在直线上，过\(P\)作水平线、竖直线分别交已知直线于\(M,N\)。记\(s=|Au+Bv+C|\)，则两直角边长为\(s/|A|,s/|B|\)。由三角形面积的两种算法，
+\[
+ |PH|=\frac{|PM|\cdot|PN|}{\sqrt{|PM|^2+|PN|^2}}=\frac{s}{\sqrt{A^2+B^2}}.
+\]
+若直线水平或竖直，直接取相应坐标之差的绝对值即可；点在线上时距离为零。
+
+% ITEM: zero-shift-solve
+\notesexercise{zero-shift-solve}
+解关于\(x\)的方程\(a(x+1)=2x+b\)，并指出解集为\(\mathbb R\)的条件。
+\solutionanswer
+原方程等价于\((a-2)x=b-a\)。若\(a\ne2\)，唯一解为\(x=(b-a)/(a-2)\)。若\(a=2\)，余下\(0=b-2\)，故\(b=2\)时解集为\(\mathbb R\)，否则为空集。因此解集为\(\mathbb R\)的充要条件是\(a=b=2\)。
+
+% ITEM: zero-line-intercept
+\notesexercise{zero-line-intercept}
+一条直线经过\((2,3)\)，且在两坐标轴上的截距相等。求它的方程。若要求两个截距均不为零，答案有何变化？
+\solutionanswer
+记相等的截距为\(t\)。若\(t\ne0\)，两截点\((t,0),(0,t)\)不同，所得直线为\(x+y=t\)。代入\((2,3)\)得\(t=5\)。
+
+若\(t=0\)，两截点同为原点，连接原点与\((2,3)\)得\(3x-2y=0\)。故原题有两条直线，要求截距非零时只剩\(x+y=5\)。
+
+% ITEM: zero-line-foot
+\notesexercise{zero-line-foot}
+求点\((3,1)\)到直线\(2x-y=0\)的距离及垂足的坐标。
+\solutionanswer
+直线的斜率为\(2\)，故垂线方程为\(y-1=-(x-3)/2\)。与\(y=2x\)联立，得垂足\(H(1,2)\)，距离为\(\sqrt{(3-1)^2+(1-2)^2}=\sqrt5\)。
+
+% ITEM: zero-line-cross
+\notesexercise{zero-line-cross}
+求过直线\(x+2y=3,\ 2x-y=1\)的交点且与直线\(3x+4y=5\)垂直的直线方程。
+\solutionanswer
+由\(x+2y=3,\ 2x-y=1\)得交点\((1,1)\)。所求直线的系数可取\(4,-3\)，因为\(4\cdot3+(-3)\cdot4=0\)。代入交点得\(4x-3y=1\)。
+
+% ITEM: zero-parallel-dist
+\notesexercise{zero-parallel-dist}
+求与直线\(3x-4y=1\)平行且距离为\(2\)的直线的方程。
+\solutionanswer
+设所求直线为\(3x-4y=k\)，则\(|k-1|/5=2\)，即\(k=11\)或\(k=-9\)。故有两条直线\(3x-4y=11,\ 3x-4y=-9\)。
+
+% ITEM: zero-three-rows
+\notesexample[〔选做〕]{zero-three-rows}
+解方程组
+\[
+ \begin{cases}
+ x+y+z=3,\\
+ x-y+z=1,\\
+ 2x+2z=4.
+ \end{cases}
+\]
+若将第三式右端改为\(5\)，或将原第三式换成\(x-z=0\)，解集各有怎样的变化？
+\solutionanswer
+将第三式减去前两式之和，得到\(0=0\)，故只须解前两式。相加、相减分别得\(x+z=2,\ y=1\)。令\(z=t\)，全部解为\((2-t,1,t)\)，其中\(t\in\mathbb R\)。
+
+若第三式右端改为\(5\)，同样消元得到\(0=1\)，方程组无解。若改为\(x-z=0\)，由\(x+z=2\)得\(x=z=1\)，唯一解为\((1,1,1)\)。
+
+% ITEM: zero-elim-swap
+\notesexercise[〔选做〕]{zero-elim-swap}
+用高斯消元法解方程组
+\[
+ \begin{cases}y+z=5,\\ x-y+z=2,\\ 2x+y-z=1.\end{cases}
+\]
+\solutionanswer
+交换第一、二式，再由第三式减去第一式的两倍，得
+\[
+ \begin{cases}x-y+z=2,\\y+z=5,\\3y-3z=-3.\end{cases}
+\]
+第三式再减去第二式的三倍，得\(-6z=-18\)。依次回代得\(z=3,\ y=2,\ x=1\)，故解为\((1,2,3)\)。
+
+% ITEM: zero-elim-free
+\notesexercise[〔选做〕]{zero-elim-free}
+求方程组\(x+y+z+w=2,\ x-y+z-w=0\)的全部解。若先给定\(x,z\)，是否一定能求出\(y,w\)？若先给定\(x,y\)呢？
+\solutionanswer
+将两式的和与差各除以\(2\)，得到同解方程组
+\[
+ x+z=1,\qquad y+w=1.
+\]
+故全部解为\((s,t,1-s,1-t)\)，其中\(s,t\)可任取实数。先给定\(x,z\)时，若二者之和不是\(1\)，则无解；若和为\(1\)，仍有无穷多组\(y,w\)。先给定\(x,y\)时，总能唯一确定\(z,w\)。
+
+% ITEM: zero-elim-poly
+\notesexercise[〔选做〕]{zero-elim-poly}
+求实数\(a,b,c\)，使\(ax^2+bx+c\)在\(x=-1,1,2\)时的值依次为\(4,2,7\)。这里所解的方程组为什么仍是一次的？
+\solutionanswer
+代入三个已知的\(x\)值，得到
+\[
+ a-b+c=4,\qquad a+b+c=2,\qquad4a+2b+c=7.
+\]
+第二式减第一式得\(2b=-2\)，第三式减第二式得\(3a+b=5\)，故\(b=-1,\ a=2,\ c=1\)。方程组的未知数是\(a,b,c\)，其中\(x^2\)只是\(a\)的已知系数。
+
+% ITEM: zero-elim-params
+\notesexercise[〔选做〕]{zero-elim-params}
+设\(a,b\)为实数。讨论方程组\(x+y+z=1,\ x-y+z=3,\ 2x+az=b\)何时无解，何时有唯一解，何时有无穷多解。
+\solutionanswer
+由前两式得\(x+z=2,\ y=-1\)。从第三式减去\(x+z=2\)的两倍，得到
+\[
+ (a-2)z=b-4.
+\]
+若\(a\ne2\)，唯一解为\((2-t,-1,t)\)，其中\(t=(b-4)/(a-2)\)。若\(a=2,\ b=4\)，同一表达式中的\(t\)可以取任意实数，故有无穷多解。若\(a=2,\ b\ne4\)，方程组无解。
